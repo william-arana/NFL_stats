@@ -1,5 +1,401 @@
 [
  {
+  "id": "CAR:dave-canales-previews-monday-night-football-against-buccaneers",
+  "team": "CAR",
+  "url": "https://www.panthers.com/video/dave-canales-previews-monday-night-football-against-buccaneers",
+  "title": "Dave Canales previews Monday Night Football against Buccaneers",
+  "date": "2026-11-28",
+  "duration": 733,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/panthers/m6nqxnxkf7ynnkpqv472.jpg",
+  "kind": "final_practice",
+  "after_week": 11,
+  "coach": "Dave Canales",
+  "words": 2357,
+  "model": "claude-sonnet-5-5",
+  "headline": "Tetairoa McMillan has no limitations for Monday night at Tampa, while Patrick Jones II is out and Trevis Gipson, Princely Umanmielen and Nick Hampton absorb his edge snaps.",
+  "summary": "Canales framed the Monday night division game at Tampa Bay as another \"championship opportunity\" and said the team needs to sharpen its situational football: special teams, the red zone, and end-of-half and end-of-game situations. Patrick Jones II is out, so the edge rotation opposite Jaelan Phillips will lean on Trevis Gipson, Princely Umanmielen and Nick Hampton, with Thomas Incoom possibly returning. Canales said it is a group effort and that he trusts those players. Tetairoa McMillan had a strong week, has no limitations and no game designation, and Canales described him as ready to go. Xavier Legette keeps progressing and will get a role in the game plan, but Canales did not commit to how big it will be. Canales called Bucky Irving one of the league's best backs and said the defense has a scheme and a tackling plan for him, noting Tampa Bay's heavy run commitment (325 rushing yards the week after they played Carolina). He praised Feleipe Franks' energy and detail work and said his impact can't be replaced, though his availability was not clearly addressed. He also covered Tampa's weather, field conditions and footwear, and said one wet-ball practice on Wednesday was enough.",
+  "injuries": [
+   {
+    "player": "Patrick Jones II",
+    "status": "out",
+    "detail": "Ruled out for Monday night; the edge rotation will cover for him.",
+    "player_id": ""
+   },
+   {
+    "player": "Tetairoa McMillan",
+    "status": "full",
+    "detail": "Listed limited with a foot injury, but Canales said he has no limitations, no designation, and looked \"bouncy\" and \"poppy\" in practice.",
+    "player_id": "00-0040124"
+   },
+   {
+    "player": "Thomas Incoom",
+    "status": "questionable",
+    "detail": "Canales said they have a chance to get him back and hope he can help in some way, but it is not confirmed.",
+    "player_id": ""
+   },
+   {
+    "player": "Feleipe Franks",
+    "status": "unclear",
+    "detail": "Listed limited with a wrist injury. A reporter asked how to fill the void if he can't play, and Canales said his impact can't be replaced without confirming his status.",
+    "player_id": "00-0036825"
+   }
+  ],
+  "signals": [
+   {
+    "player": "Tetairoa McMillan",
+    "topic": "injury",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Will play Monday night without limitations in his usage.",
+    "note": "His foot issue appears behind him, so he should resume his full WR1 role.",
+    "quote": "looked bouncy, looked poppy. He's ready to rock.",
+    "player_id": "00-0040124",
+    "t": 470,
+    "t_exact": true
+   },
+   {
+    "player": "Xavier Legette",
+    "topic": "role",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Will get some involvement in the game plan Monday night, with the size of the role unclear.",
+    "note": "He is progressing and led off passing drills, but Canales gave no specifics on his snaps or targets.",
+    "quote": "Xavier just keeps progressing every day",
+    "player_id": "00-0039342",
+    "t": 103,
+    "t_exact": true
+   },
+   {
+    "player": "Patrick Jones II",
+    "topic": "injury",
+    "signal": "down",
+    "tone": "neutral",
+    "claim": "Will not play Monday night.",
+    "note": "The pass-rush and run-defense rotation changes for the Bucs game, which matters for IDP and defense streaming.",
+    "quote": "the rest of the guys are guys that we trust",
+    "player_id": "",
+    "t": 499,
+    "t_exact": true
+   },
+   {
+    "player": "Trevis Gipson",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Will step into Jones' edge role and take much of his snap share.",
+    "note": "He is the primary replacement on the edge for IDP purposes.",
+    "quote": "Travis will step in there.",
+    "player_id": "",
+    "t": 45,
+    "t_exact": true
+   },
+   {
+    "player": "Princely Umanmielen",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Will contribute heavily in the edge rotation with Jones out.",
+    "note": "His snap share should rise this week.",
+    "quote": "Prince Lee Travis will take care of most of that.",
+    "player_id": "",
+    "t": 483,
+    "t_exact": true
+   },
+   {
+    "player": "Nick Hampton",
+    "topic": "depth_chart",
+    "signal": "up",
+    "tone": "neutral",
+    "claim": "Will be active and part of the edge rotation again.",
+    "note": "A rotational role with some added opportunity.",
+    "quote": "Nick Hampton will be up as well.",
+    "player_id": "",
+    "t": 486,
+    "t_exact": true
+   },
+   {
+    "player": "Thomas Incoom",
+    "topic": "role",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "May return and help in some capacity, mainly special teams with a possible pass-rush role.",
+    "note": "His status is uncertain, and any pass-rush role would be limited and not a lock.",
+    "quote": "we're hoping to get T. Thomas back out there",
+    "player_id": "",
+    "t": 488,
+    "t_exact": true
+   },
+   {
+    "player": "Feleipe Franks",
+    "topic": "other",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "",
+    "note": "Canales praised him heavily, but his wrist injury makes his Monday availability unclear.",
+    "quote": "There's no replacing Felipe Franks.",
+    "player_id": "00-0036825",
+    "t": 314,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Bucky Irving and Tampa run game",
+    "detail": "Canales called Irving as good as any back in the league and said the defense has a scheme and tackling plan for him. He noted the Bucs ran for 325 yards the week after the first meeting and average about 170 per game, so Carolina must be committed to the run too."
+   },
+   {
+    "topic": "Weather and field conditions",
+    "detail": "Rain is possible in Tampa. The team did wet-ball drills on Wednesday and considers that enough. The staff will check the field pregame and choose footwear, aware the turf can loosen late in the season."
+   },
+   {
+    "topic": "Roster and special teams",
+    "detail": "Canales said practice-squad elevations are driven by special teams needs and what gives the best chance to win, and he acknowledged the frustration of players kept inactive."
+   },
+   {
+    "topic": "Championship opportunity mindset",
+    "detail": "Canales wants the team to treat the division game as a championship opportunity, learn from key situations like two-minute, four-minute, red zone and special teams, and sharpen them for the stretch run."
+   }
+  ],
+  "opponent": "Tampa Bay Buccaneers (Monday night)"
+ },
+ {
+  "id": "LA:sean-mcvay-injury-updates-konata-mumpfield-takeaways-from-week-12-win-vs-green-bay-packers",
+  "team": "LA",
+  "url": "https://www.therams.com/video/sean-mcvay-injury-updates-konata-mumpfield-takeaways-from-week-12-win-vs-green-bay-packers",
+  "title": "Sean McVay talks injury updates, WR Konata Mumpfield's recent performances & more takeaways from Week 12",
+  "date": "2026-11-28",
+  "duration": 1109,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/rams/dgtrfhalivao4vel9igl.jpg",
+  "kind": "first_practice",
+  "after_week": 12,
+  "coach": "Sean McVay",
+  "words": 4144,
+  "model": "claude-sonnet-5-5",
+  "headline": "Rams TEs are decimated: Davis Allen goes to IR and Tyler Higbee (pulmonary contusion) can't practice this week. Blake Corum is getting more work next to Kyren Williams, and Konata Mumpfield keeps rising.",
+  "summary": "McVay opened with the injuries from the Packers game. An offensive lineman he called \"Bill Murray\" (a garbled caption) ruptured his Achilles and is out for the year. Davis Allen rolled his ankle and will go on IR, with a possible designation to return. Tyler Higbee has a pulmonary contusion, will be limited in practice this week, and likely won't have a decision until a Wednesday rescan. With the tight end room thin, the Rams are working out how to reallocate the workload. David Quessenberry played jumbo tight end and may be used there more, and they plan to sign a veteran named Jack Stoll. McVay said Kyren Williams has had some toe soreness but remains a core player, and that Blake Corum will keep getting more opportunities alongside him. Ronnie Rivers is trusted, and Xavier Smith earned the punt-return job. McVay said Matthew Stafford's elbow does not limit play-calling. He praised Konata Mumpfield for consistent practice work and a growing rapport with Stafford. Davante Adams' practice window won't open this week, and Myles Garrett's snaps are still being managed. The Chiefs visit on Thursday.",
+  "injuries": [
+   {
+    "player": "Tyler Higbee",
+    "status": "questionable",
+    "detail": "Pulmonary contusion, a condition he has had before. He won't practice this week or will have a modified workload. The Rams will rescan him Wednesday and likely won't know his status until then.",
+    "player_id": "00-0033110"
+   },
+   {
+    "player": "Davis Allen",
+    "status": "ir",
+    "detail": "Ankle injury from the game. He will go on IR, possibly with a designation to return, and will be out for a while.",
+    "player_id": "00-0039074"
+   },
+   {
+    "player": "Bill Murray (name garbled in captions; offensive lineman, unclear who)",
+    "status": "ir",
+    "detail": "Ruptured Achilles, needs surgery and is out for the season.",
+    "player_id": ""
+   },
+   {
+    "player": "Steve Avila",
+    "status": "questionable",
+    "detail": "The Rams expect him back on the practice field this week, hoping he'll be ready to play.",
+    "player_id": "00-0039058"
+   },
+   {
+    "player": "Coleman Shelton",
+    "status": "out",
+    "detail": "Still dealing with a hamstring injury.",
+    "player_id": "00-0034114"
+   },
+   {
+    "player": "Davante Adams",
+    "status": "out",
+    "detail": "McVay won't open his practice window this week. It was a significant injury and he isn't yet at his usual level, though McVay said it's not a setback.",
+    "player_id": "00-0031381"
+   },
+   {
+    "player": "Kyren Williams",
+    "status": "full",
+    "detail": "Toe soreness, which limited him earlier in the week. He played well and McVay called him tough.",
+    "player_id": "00-0037840"
+   },
+   {
+    "player": "Myles Garrett",
+    "status": "returning",
+    "detail": "Feeling good with no setbacks. The Rams have managed his workload for three weeks, and he played about 70% of snaps in the last game.",
+    "player_id": ""
+   },
+   {
+    "player": "Matthew Stafford",
+    "status": "full",
+    "detail": "Elbow condition does not affect how McVay calls games.",
+    "player_id": "00-0026498"
+   }
+  ],
+  "signals": [
+   {
+    "player": "Tyler Higbee",
+    "topic": "injury",
+    "signal": "down",
+    "tone": "hedged",
+    "claim": "Higbee will not practice fully this week and his availability for Thursday is uncertain until the Wednesday rescan.",
+    "note": "Treat Higbee as a risky start with a contingency plan, since TE snaps are scarce.",
+    "quote": "But he will not be able to kind of practice this week.",
+    "player_id": "00-0033110",
+    "t": 74,
+    "t_exact": true
+   },
+   {
+    "player": "Davis Allen",
+    "topic": "injury",
+    "signal": "down",
+    "tone": "negative",
+    "claim": "Allen will be placed on IR and miss multiple games.",
+    "note": "Allen is off the fantasy radar and TE snaps shift to others.",
+    "quote": "He's going to be an IR guy",
+    "player_id": "00-0039074",
+    "t": 49,
+    "t_exact": true
+   },
+   {
+    "player": "David Quessenberry",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Quessenberry will see more snaps as a jumbo tight end.",
+    "note": "He's mostly a blocker, but his role could move touchdown chances away from other TEs.",
+    "quote": "maybe that's something that we'll lean into a little bit more",
+    "player_id": "00-0030097",
+    "t": 407,
+    "t_exact": true
+   },
+   {
+    "player": "Colby Parkinson",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Parkinson will keep a key TE role alongside Quessenberry in multi-TE sets.",
+    "note": "With Allen out and Higbee in doubt, Parkinson is the likeliest TE to get a bigger share of targets.",
+    "quote": "he and Colby, they look pretty good in combination",
+    "player_id": "00-0036244",
+    "t": 397,
+    "t_exact": true
+   },
+   {
+    "player": "Blake Corum",
+    "topic": "usage",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Corum will receive more carries and opportunities going forward.",
+    "note": "Corum is a stronger flex option, though Kyren Williams keeps his role.",
+    "quote": "to continue to give Blake more opportunities. Yes",
+    "player_id": "00-0039738",
+    "t": 584,
+    "t_exact": true
+   },
+   {
+    "player": "Kyren Williams",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "Williams has been playing through toe soreness but remains a heavy-usage back, and his role isn't being reduced.",
+    "note": "There's no sign of a snap cut, but monitor practice reports for the toe.",
+    "quote": "he has had some toe soreness",
+    "player_id": "00-0037840",
+    "t": 482,
+    "t_exact": true
+   },
+   {
+    "player": "Ronnie Rivers",
+    "topic": "role",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "Rivers will continue to be involved as a runner and kick returner.",
+    "note": "He's a depth back with some trust, but his fantasy value remains limited behind Williams and Corum.",
+    "quote": "Ronnie Rivers is a guy I have a ton of trust in as well.",
+    "player_id": "00-0037557",
+    "t": 629,
+    "t_exact": true
+   },
+   {
+    "player": "Xavier Smith",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Smith will continue as the Rams' punt returner.",
+    "note": "Only matters in return-yardage formats, but he looks secure there.",
+    "quote": "Trust him to do it.",
+    "player_id": "00-0038359",
+    "t": 697,
+    "t_exact": true
+   },
+   {
+    "player": "Matthew Stafford",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "Stafford's elbow won't restrict what plays the Rams call.",
+    "note": "His play-calling flexibility isn't a concern despite the elbow issue.",
+    "quote": "but not limited in any regard",
+    "player_id": "00-0026498",
+    "t": 850,
+    "t_exact": true
+   },
+   {
+    "player": "Konata Mumpfield",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Mumpfield will keep an expanded receiving role.",
+    "note": "He's trending up as a WR option while Davante Adams is out.",
+    "quote": "he and Matthew are getting a good rapport",
+    "player_id": "00-0040590",
+    "t": 1100,
+    "t_exact": true
+   },
+   {
+    "player": "Davante Adams",
+    "topic": "injury",
+    "signal": "down",
+    "tone": "negative",
+    "claim": "Adams will not have his practice window opened this week.",
+    "note": "He's not returning soon; keep him on the bench or IR in fantasy.",
+    "quote": "I don't think so. Yeah we're not there yet.",
+    "player_id": "00-0031381",
+    "t": 206,
+    "t_exact": true
+   },
+   {
+    "player": "Myles Garrett",
+    "topic": "usage",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "Garrett will continue to have his snaps managed through a rotation.",
+    "note": "For IDP, he won't be an every-down player but is healthy and productive.",
+    "quote": "I think he's feeling good.",
+    "player_id": "",
+    "t": 312,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "tight end reshuffle",
+    "detail": "With Davis Allen on IR and Higbee in doubt, the Rams are working out new personnel groupings. They're bringing in veteran Jack Stoll and leaning on Quessenberry, Parkinson and the other tight ends. They ran only the jumbo package last week and may use it to throw off tendencies."
+   },
+   {
+    "topic": "offensive line",
+    "detail": "A tackle went down mid-game and an interior lineman tore his Achilles. Dedich filled in for the injured lineman, and Avila is expected back at practice."
+   },
+   {
+    "topic": "special teams",
+    "detail": "The Rams' kick and punt return units have improved, with Rivers on kicks and Xavier Smith on punts."
+   },
+   {
+    "topic": "defense",
+    "detail": "McVay is pleased with the defense, which has played fewer snaps because the offense has held possession."
+   }
+  ],
+  "opponent": "Kansas City Chiefs (Thursday)"
+ },
+ {
   "id": "PIT:watch-mccarthy-on-the-win-over-the-broncos",
   "team": "PIT",
   "url": "https://www.steelers.com/video/watch-mccarthy-on-the-win-over-the-broncos",
@@ -48,5 +444,90 @@
    }
   ],
   "opponent": ""
+ },
+ {
+  "id": "TB:todd-bowles-player-availability-monday-night-press-conference",
+  "team": "TB",
+  "url": "https://www.buccaneers.com/video/todd-bowles-player-availability-monday-night-press-conference",
+  "title": "Todd Bowles on Player Availability For Monday Night | Press Conference",
+  "date": "2026-11-28",
+  "duration": 88,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/buccaneers/ow3arw1xxyo0lbj9edgp.jpg",
+  "kind": "final_practice",
+  "after_week": 11,
+  "coach": "Todd Bowles",
+  "words": 260,
+  "model": "claude-sonnet-5-5",
+  "headline": "Bucs rookie CB Benjamin Morrison's hamstring could mean an IR stint, and Jacob Parrish looks set to step in for Monday night vs. Carolina.",
+  "summary": "Bowles gave only brief injury updates after Friday's practice. He said two players are definitely out, but the captions don't make clear who. For everyone else he said the team will see, and a decision is due after an afternoon discussion. One player who did a bit more in practice is still undecided. Bowles said a player the captions call Josh Hayes is in his second week of working back into shape and making progress, but the name doesn't match the roster cleanly. Asked whether Benjamin Morrison's hamstring could mean an IR stint, he said it's possible but the team is weighing other options. He praised a special teams standout, named in the captions as Kevin Knowles, for effort, speed and feel for the game. He said Jacob Parrish has shown enough to be trusted. Ayden Garnes may still be active, depending on numbers.",
+  "injuries": [
+   {
+    "player": "Benjamin Morrison",
+    "status": "unclear",
+    "detail": "Hamstring injury. Asked about a multi-week absence and IR, Bowles said it's possible but the team is discussing other options.",
+    "player_id": ""
+   },
+   {
+    "player": "Josh Williams",
+    "status": "unclear",
+    "detail": "The captions say 'Josh Hayes', which doesn't clearly match a roster name. Bowles said he is in his second week of working back into shape and is making progress.",
+    "player_id": "00-0040429"
+   },
+   {
+    "player": "Unclear",
+    "status": "unclear",
+    "detail": "Bowles said two players are definitely out and others are to be determined after an afternoon discussion. The captions don't make clear who he meant.",
+    "player_id": ""
+   }
+  ],
+  "signals": [
+   {
+    "player": "Benjamin Morrison",
+    "topic": "injury",
+    "signal": "down",
+    "tone": "hedged",
+    "claim": "Morrison may be placed on IR or otherwise miss multiple weeks with his hamstring injury.",
+    "note": "A multi-week hamstring injury means he is unlikely to help the Bucs' pass defense soon, which matters for matchups against Tampa Bay.",
+    "quote": "Possibly it's possibly something else we discussing.",
+    "player_id": "",
+    "t": 36,
+    "t_exact": true
+   },
+   {
+    "player": "Jacob Parrish",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Parrish is trusted to play and is expected to fill a larger defensive role with Morrison hurt.",
+    "note": "He is in line for more snaps in the secondary, which adds to Carolina's passing-game matchups.",
+    "quote": "Yeah, he's good.",
+    "player_id": "",
+    "t": 71,
+    "t_exact": true
+   },
+   {
+    "player": "Ayden Garnes",
+    "topic": "depth_chart",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Garnes may or may not be active Monday, depending on roster numbers.",
+    "note": "He is a depth defensive back whose game-day status hinges on who is available.",
+    "quote": "It's going to be a numbers thing.",
+    "player_id": "",
+    "t": 79,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "special teams",
+    "detail": "Bowles praised a special teams player, named in the captions as Kevin Knowles, as one of the league's best in tackles. He cited his effort, speed, athleticism and nose for the ball."
+   },
+   {
+    "topic": "injury decisions",
+    "detail": "Several availability calls were left open pending an afternoon discussion, so final Monday-night statuses come later."
+   }
+  ],
+  "opponent": "Carolina Panthers"
  }
 ]
