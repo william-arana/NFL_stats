@@ -430,6 +430,127 @@
   "opponent": ""
  },
  {
+  "id": "MIA:hc-jeff-hafley-nov-25-press-conference",
+  "team": "MIA",
+  "url": "https://www.miamidolphins.com/video/hc-jeff-hafley-nov-25-press-conference",
+  "title": "HC Jeff Hafley - Nov 25 | Press Conference",
+  "date": "2026-11-26",
+  "duration": 1200,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/dolphins/dntskesmpfnzbvemuiyd.jpg",
+  "kind": "first_practice",
+  "after_week": 11,
+  "coach": "Jeff Hafley",
+  "words": 4296,
+  "model": "claude-sonnet-5-5",
+  "headline": "Austin Jackson (elbow) is expected to start at right tackle despite limited practice; Kyle McCord is trending up in his second game, and a 'JuJu' injury is day-to-day.",
+  "summary": "Hafley opened with injuries. A player he called 'JuJu' is day-to-day and sat out Wednesday, with Friday the next checkpoint. Dante Trader will practice. He expects Austin Jackson to be limited in practice but still the right tackle starter. He said a tackle named Caden would not change positions this week, though the idea has been discussed internally. He praised Kyle McCord's growth after two games, citing reps, chemistry and timing, and described the Jets as an improved team: Breece Hall is back, the O-line is playing better, and they have an elite receiver and tight end. He said his defense was beaten in the first matchup by communication and execution errors, not scheme. He was glad to see Keith Cooper Jr. play heavy snaps and said Jason Marshall is developing in his first full year at outside corner. He expects to carry two punters again this week while Bradley Pinion is hurt, and said that is not a sign of a long-term injury.",
+  "injuries": [
+   {
+    "player": "JuJu (unclear which player)",
+    "status": "unclear",
+    "detail": "Day-to-day; will not practice Wednesday, and Friday is the next check on whether he can practice. The roster has no obvious JuJu, so the player is unclear.",
+    "player_id": ""
+   },
+   {
+    "player": "Austin Jackson",
+    "status": "limited",
+    "detail": "Elbow. Expected to be limited Wednesday but remains the expected right tackle starter.",
+    "player_id": "00-0036248"
+   },
+   {
+    "player": "Dante Trader",
+    "status": "returning",
+    "detail": "Will practice.",
+    "player_id": ""
+   },
+   {
+    "player": "Chris (unclear which player)",
+    "status": "unclear",
+    "detail": "Hafley said 'Chris will practice'. It is unclear whether this means Chris Bell or Chris Johnson.",
+    "player_id": ""
+   },
+   {
+    "player": "Bradley Pinion",
+    "status": "unclear",
+    "detail": "Punter injury. Hafley expects to carry two punters against the Jets but does not anticipate it being long term; it is partly a roster-management decision.",
+    "player_id": ""
+   }
+  ],
+  "signals": [
+   {
+    "player": "Austin Jackson",
+    "topic": "depth_chart",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "Will be the starting right tackle against the Jets despite being limited in practice with an elbow issue.",
+    "note": "He keeps the right tackle job, but his elbow status through the week is worth monitoring for the offensive line.",
+    "quote": "I expect Austin he'll be limited today.",
+    "player_id": "00-0036248",
+    "t": 76,
+    "t_exact": true
+   },
+   {
+    "player": "Kyle McCord",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "McCord will keep starting at QB and should keep improving with more reps and chemistry.",
+    "note": "Hafley is publicly backing McCord's growth, which points to continued starting QB work.",
+    "quote": "I think the experience I think the reps that he's getting in practice",
+    "player_id": "00-0040014",
+    "t": 493,
+    "t_exact": true
+   },
+   {
+    "player": "Keith Cooper Jr.",
+    "topic": "usage",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Cooper, who was promoted from the practice squad, will keep seeing meaningful defensive snaps after playing a ton last week.",
+    "note": "A defensive-line rotation role for an IDP-relevant depth player, though the impact is small.",
+    "quote": "the guy played a ton of snaps against a really good team",
+    "player_id": "",
+    "t": 762,
+    "t_exact": true
+   },
+   {
+    "player": "Jason Marshall",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Marshall is the full-time outside corner and continues to improve in that role.",
+    "note": "He is trending up as a young outside CB, which matters for IDP and matchup considerations.",
+    "quote": "this is really his first full time year of playing outside",
+    "player_id": "",
+    "t": 443,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Jets offense",
+    "detail": "Hafley called the Jets improved. Breece Hall is back alongside another good back, giving them a strong one-two punch with big-play ability. The O-line has found its identity, and they also have an elite receiver and tight end and a quarterback playing well."
+   },
+   {
+    "topic": "Miami defense / first Jets game",
+    "detail": "The Jets hit passes in the first meeting because Miami blew coverages and left receivers open. He credited cumulative reps for improved communication since then."
+   },
+   {
+    "topic": "Offensive line / Caden",
+    "detail": "A tackle named Caden will not move positions this week. Hafley confirmed the idea has been discussed but declined to speculate, so it is unclear whether he meant Caedan Wallace or Kadyn Proctor."
+   },
+   {
+    "topic": "Defensive line rotation",
+    "detail": "Hafley liked Eric Watts, who played three-technique and big-end roles, and said he will keep using him. He also said Max Llewellyn has been sprinkled in and has a lot of tools."
+   },
+   {
+    "topic": "Team approach",
+    "detail": "Hafley refused to treat the 3-8 Jets as an easier opponent and said he prepares the same for everyone. The team has a short week around Thanksgiving, with Thursday off."
+   }
+  ],
+  "opponent": "New York Jets"
+ },
+ {
   "id": "PIT:watch-mike-mccarthy-media-availability-nov-25",
   "team": "PIT",
   "url": "https://www.steelers.com/video/watch-mike-mccarthy-media-availability-nov-25",

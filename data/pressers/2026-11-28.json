@@ -396,6 +396,75 @@
   "opponent": "Kansas City Chiefs (Thursday)"
  },
  {
+  "id": "NO:kellen-moore-previews-saints-bengals-2026",
+  "team": "NO",
+  "url": "https://www.neworleanssaints.com/video/kellen-moore-previews-saints-bengals-2026",
+  "title": "Exclusive: Kellen Moore previews Week 12 at Bengals",
+  "date": "2026-11-28",
+  "duration": 74,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/saints/m3vcsg0hwxlc4ph1assa.jpg",
+  "kind": "final_practice",
+  "after_week": 11,
+  "coach": "Kellen Moore",
+  "words": 328,
+  "model": "claude-sonnet-5-5",
+  "headline": "Erik McCoy is back at center after practicing fully, but the Saints' line is still patched together and a weather game at Cincinnati points to a ball-security focus.",
+  "summary": "Coach Moore opened by praising center Erik McCoy, who returned to practice this week, and stressed how much the leadership at center matters to the offensive line and the team. Asked about the line's injuries (Kelvin Banks, Taliese Fuaga and others), he gave no specific status updates and said the fix is communication, since the line has to work as a unit. He said the defense has played its best football of the season over the last three games since the bye and is excited to face Cincinnati. He called the Bengals as talented as anyone in the league and capable of scoring as many points as anyone. He said Burrow, Chase and Higgins can play every aspect of the game, and that their ability to turn any completion into a touchdown makes them hard to defend. With weather expected to be a factor, he pointed to ball security, protecting the football and situational football as the main concerns. He did not discuss any skill-position roles, snap counts or depth chart changes.",
+  "injuries": [
+   {
+    "player": "Erik McCoy",
+    "status": "returning",
+    "detail": "Back at practice this week (full participant on the injury report); Moore called him a really good player whose leadership at center matters to the line.",
+    "player_id": "00-0035242"
+   },
+   {
+    "player": "Kelvin Banks",
+    "status": "unclear",
+    "detail": "Moore grouped him with the offensive line injuries but gave no status or timeline.",
+    "player_id": "00-0040125"
+   },
+   {
+    "player": "Taliese Fuaga",
+    "status": "questionable",
+    "detail": "Listed questionable with a knee injury; Moore gave no specific update beyond the line needing to communicate well.",
+    "player_id": "00-0039339"
+   }
+  ],
+  "signals": [
+   {
+    "player": "Erik McCoy",
+    "topic": "injury",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "McCoy is back practicing and is expected to help stabilize the offensive line at center.",
+    "note": "A healthy center helps pass protection and run blocking, which is a modest boost for the Saints' offense in a game with bad weather.",
+    "quote": "Obviously he means a lot to our team and certainly our offensive line",
+    "player_id": "00-0035242",
+    "t": 9,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Offensive line",
+    "detail": "With several injuries along the line, Moore said the key is communication and working together at a high level. He gave no specifics on who will play."
+   },
+   {
+    "topic": "Defense",
+    "detail": "The defense is in its best stretch of the season over the last three games since the bye and is excited for the challenge of Cincinnati's offense."
+   },
+   {
+    "topic": "Bengals offense",
+    "detail": "Moore described Cincinnati as talented as anyone in the league, with Burrow, Chase and Higgins able to turn any completion into a touchdown."
+   },
+   {
+    "topic": "Weather",
+    "detail": "Expected poor weather makes ball security, protecting the football and situational football the main priorities."
+   }
+  ],
+  "opponent": "Cincinnati Bengals"
+ },
+ {
   "id": "PIT:watch-mccarthy-on-the-win-over-the-broncos",
   "team": "PIT",
   "url": "https://www.steelers.com/video/watch-mccarthy-on-the-win-over-the-broncos",
