@@ -313,6 +313,141 @@
   "opponent": ""
  },
  {
+  "id": "HOU:demeco-ryans-postgame-media-availability-vs-ravens-full-q-a",
+  "team": "HOU",
+  "url": "https://www.houstontexans.com/video/demeco-ryans-postgame-media-availability-vs-ravens-full-q-a",
+  "title": "DeMeco Ryans postgame media availability vs. Ravens | Full Q&A",
+  "date": "2026-11-29",
+  "duration": 600,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/texans/fra7slyhemb1wafumcli.jpg",
+  "kind": "postgame",
+  "after_week": 12,
+  "coach": "DeMeco Ryans",
+  "words": 2150,
+  "model": "claude-sonnet-5-5",
+  "headline": "Houston beat Baltimore in overtime but has several defensive injuries to watch, led by Will Anderson's eye injury. Nico Collins made the key overtime catch and Stroud was sacked 8 times.",
+  "summary": "Ryans opened by crediting his team for finding a way to win a game that swung back and forth. He said special teams made the difference, citing the overtime kickoff and punt work and Dominique Robinson's late field-goal block that sent the game to overtime. The injury list was long. Will Anderson went to the hospital with an eye injury and is still there pending updates. Wade Woodaz has an ankle sprain, Ed Ingram left with stingers, and Jake Hansen left with a back injury. Despite those losses, Danielle Hunter-side depth held up: Jadeveon Clowney played his most snaps of the year, and Hansen, who had not played linebacker all season, played most of the game before leaving. Ryans was frustrated that the offensive line allowed eight sacks, and Wyatt Teller had to move to right guard when Ingram went down. He praised C.J. Stroud's grit and decision-making under pressure, including checkdowns to the running back, and called Nico Collins a playmaker after his 31-yard catch in overtime. He also addressed Blake Fisher's inactive status after an off-field video surfaced, saying Fisher hurt the team and that the team is still gathering information.",
+  "injuries": [
+   {
+    "player": "Will Anderson",
+    "status": "unclear",
+    "detail": "Left with an eye injury and went to the hospital for evaluation. He was still there after the game, and Ryans will wait for updates this week.",
+    "player_id": ""
+   },
+   {
+    "player": "Wade Woodaz",
+    "status": "unclear",
+    "detail": "Left the game with an ankle sprain and will still be evaluated.",
+    "player_id": ""
+   },
+   {
+    "player": "Ed Ingram",
+    "status": "unclear",
+    "detail": "Left the game with a couple of stingers. Wyatt Teller moved to right guard in his place.",
+    "player_id": "00-0038131"
+   },
+   {
+    "player": "Jake Hansen",
+    "status": "unclear",
+    "detail": "Left the game with a back injury and will be monitored this week.",
+    "player_id": ""
+   }
+  ],
+  "signals": [
+   {
+    "player": "Nico Collins",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Collins remains the go-to target in critical moments, even when defenses know the ball is going to him.",
+    "note": "Ryans called him a playmaker the team looks to when it needs a play, which supports his WR1 usage.",
+    "quote": "one of the best players I've been able to coach",
+    "player_id": "00-0036554",
+    "t": 289,
+    "t_exact": true
+   },
+   {
+    "player": "Jadeveon Clowney",
+    "topic": "usage",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Clowney played the most snaps of his season and was effective against the run and as a pass rusher.",
+    "note": "He may keep a heavy workload if the defense stays thin, which helps his IDP value.",
+    "quote": "played probably the most snaps he's played all year",
+    "player_id": "",
+    "t": 175,
+    "t_exact": true
+   },
+   {
+    "player": "Jake Hansen",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "neutral",
+    "claim": "Hansen played most of the game at linebacker but left with a back injury. His status this week is unknown.",
+    "note": "He stepped into a big role without having played linebacker snaps all year, so his availability matters for linebacker depth.",
+    "quote": "he has to play the majority of the game",
+    "player_id": "",
+    "t": 189,
+    "t_exact": true
+   },
+   {
+    "player": "C.J. Stroud",
+    "topic": "other",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "Stroud kept making plays and good decisions despite heavy pressure and about eight sacks.",
+    "note": "Ryans praised his toughness, but the protection problems remain a risk for his fantasy output.",
+    "quote": "CJ has tremendous grit, tremendous resiliency",
+    "player_id": "00-0039163",
+    "t": 490,
+    "t_exact": true
+   },
+   {
+    "player": "Wyatt Teller",
+    "topic": "depth_chart",
+    "signal": "watch",
+    "tone": "neutral",
+    "claim": "Teller moved to right guard after Ed Ingram left the game.",
+    "note": "If Ingram misses time, the line shuffles again, which affects pass protection for Stroud.",
+    "quote": "Wyatt had to step in at right guard",
+    "player_id": "00-0034399",
+    "t": 450,
+    "t_exact": true
+   },
+   {
+    "player": "Blake Fisher",
+    "topic": "other",
+    "signal": "down",
+    "tone": "negative",
+    "claim": "Fisher was inactive after an off-field video surfaced, and the team is still gathering information.",
+    "note": "His availability and role are uncertain while the team looks into the situation.",
+    "quote": "Blake knows he hurt the team, put everybody in a bad spot",
+    "player_id": "00-0039857",
+    "t": 414,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Special teams",
+    "detail": "Ryans credited special teams for the win, including the overtime kickoff and punt coverage and Dominique Robinson's field-goal block that forced overtime."
+   },
+   {
+    "topic": "Offensive line",
+    "detail": "Ryans said eight sacks allowed is not good enough and that the line needs to protect better and finish better. The team will take a deep look at it."
+   },
+   {
+    "topic": "Linebacker depth",
+    "detail": "With linebackers going down, Ryans said they could not lose another one. Caleb Johnson had been called up and would have played linebacker if needed."
+   },
+   {
+    "topic": "Game flow",
+    "detail": "A big explosive play allowed after halftime drained the team's energy while trailing by 14. Ryans said the team stayed the course and finished."
+   }
+  ],
+  "opponent": ""
+ },
+ {
   "id": "IND:indianapolis-colts-head-coach-media-availability-press-conference-shane-steichen-colts-vs-new-york-giants-postgame",
   "team": "IND",
   "url": "https://www.colts.com/video/indianapolis-colts-head-coach-media-availability-press-conference-shane-steichen-colts-vs-new-york-giants-postgame",
