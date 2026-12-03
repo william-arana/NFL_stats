@@ -435,6 +435,171 @@
   "opponent": "Los Angeles Rams"
  },
  {
+  "id": "LA:sean-mcvay-myles-garrett-preview-thursday-night-football-vs-chiefs-week-13-discuss-versatility-on-offense-press-conference",
+  "team": "LA",
+  "url": "https://www.therams.com/video/sean-mcvay-myles-garrett-preview-thursday-night-football-vs-chiefs-week-13-discuss-versatility-on-offense-press-conference",
+  "title": "Sean McVay & Myles Garrett preview Thursday Night Football vs. the Chiefs, discuss versatility on offense & more",
+  "date": "2026-12-01",
+  "duration": 890,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/rams/sm9r5yf1dyhx9so0xsc4.jpg",
+  "kind": "final_practice",
+  "after_week": 12,
+  "coach": "Sean McVay",
+  "words": 3130,
+  "model": "claude-sonnet-5-5",
+  "headline": "Higbee limited and awaiting a scan, with Kyren Williams limited and Shelton out. McVay expects the limited players to play Thursday night vs. KC, and Avila is back.",
+  "summary": "McVay opened with the injury report. Tyler Higbee, Kyren Williams (toe), Myles Garrett (knee) and Kamren Curl (toe) are limited, and he expects all of them to play. Higbee will get a scan tomorrow. McVay said nothing has visibly restricted him, but the team wants to confirm he is safe to play after he was coughing up blood. Coleman Shelton is out for the game, and Steve Avila is back and ready to go. McVay walked through last week's in-game injury chaos: Warren McClendon, Higbee, Davis Allen and Bill Murray (Achilles) all went down, and Quessenberry, Trost, Dedich and Parkinson were shuffled across new spots. He credited the assistants and players for staying prepared, and Matthew Stafford for helping make that possible. He praised Blake Corum's consistency and confidence and highlighted Kyren Williams' key block on Corum's third-and-one run. He also said Ronnie Rivers does a good job. McVay said the rain won't change much beyond added focus on Friday's slowed-down practice, and that Trent McDuffie and Jaylen Watson are aware of facing their former team, the Chiefs.",
+  "injuries": [
+   {
+    "player": "Tyler Higbee",
+    "status": "limited",
+    "detail": "Limited this week and will get a scan tomorrow after coughing up blood. McVay said he felt really good and nothing has visibly restricted him, but the scan must show he is safe to play.",
+    "player_id": "00-0033110"
+   },
+   {
+    "player": "Kyren Williams",
+    "status": "limited",
+    "detail": "Limited with a toe issue. McVay expects him to play.",
+    "player_id": "00-0037840"
+   },
+   {
+    "player": "Myles Garrett",
+    "status": "limited",
+    "detail": "Limited with a knee issue. McVay expects him to play.",
+    "player_id": ""
+   },
+   {
+    "player": "Kamren Curl",
+    "status": "limited",
+    "detail": "Limited with a toe issue. McVay expects him to play.",
+    "player_id": ""
+   },
+   {
+    "player": "Coleman Shelton",
+    "status": "out",
+    "detail": "Will be a DNP and is out for the game.",
+    "player_id": "00-0034114"
+   },
+   {
+    "player": "Steve Avila",
+    "status": "returning",
+    "detail": "McVay said he will be back and ready to go. The injury context listed him as out with a hamstring injury.",
+    "player_id": "00-0039058"
+   },
+   {
+    "player": "Bill Murray",
+    "status": "unclear",
+    "detail": "Went down with an Achilles injury in last week's game. No update was given.",
+    "player_id": "00-0036093"
+   },
+   {
+    "player": "Warren McClendon",
+    "status": "unclear",
+    "detail": "Went out of last week's game. No update was given on his status.",
+    "player_id": "00-0039077"
+   },
+   {
+    "player": "Davis Allen",
+    "status": "unclear",
+    "detail": "Lost during last week's game. No update was given on his status.",
+    "player_id": "00-0039074"
+   }
+  ],
+  "signals": [
+   {
+    "player": "Tyler Higbee",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Higbee's availability for Thursday depends on tomorrow's scan, though he is expected to play if the scan is clean.",
+    "note": "The tight end's status hinges on a scan, so check for news before kickoff.",
+    "quote": "Tyler Higbee will be limited. He'll get the scan tomorrow",
+    "player_id": "00-0033110",
+    "t": 0,
+    "t_exact": true
+   },
+   {
+    "player": "Kyren Williams",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "neutral",
+    "claim": "Williams will be limited with his toe in practice but is expected to play Thursday.",
+    "note": "The lead back is expected to play, but a toe issue is worth monitoring for workload.",
+    "quote": "Kyren Williams will be limited with his toe.",
+    "player_id": "00-0037840",
+    "t": 9,
+    "t_exact": true
+   },
+   {
+    "player": "Blake Corum",
+    "topic": "usage",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "",
+    "note": "McVay praised Corum's consistency and confidence, which keeps him a useful RB option, especially while Williams is limited.",
+    "quote": "he's playing with a lot of confidence.",
+    "player_id": "00-0039738",
+    "t": 389,
+    "t_exact": true
+   },
+   {
+    "player": "Myles Garrett",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "neutral",
+    "claim": "Garrett is limited with a knee issue but is expected to play Thursday.",
+    "note": "The pass rusher's knee is worth watching for IDP managers.",
+    "quote": "Myles will be limited with his knee.",
+    "player_id": "",
+    "t": 12,
+    "t_exact": true
+   },
+   {
+    "player": "Steve Avila",
+    "topic": "injury",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Avila will return to the lineup for Thursday's game.",
+    "note": "His return helps stabilize an offensive line that has been shuffled by injuries.",
+    "quote": "Steve Avila will be back and, uh, and ready to go.",
+    "player_id": "00-0039058",
+    "t": 24,
+    "t_exact": true
+   },
+   {
+    "player": "Coleman Shelton",
+    "topic": "injury",
+    "signal": "down",
+    "tone": "negative",
+    "claim": "Shelton will not play Thursday.",
+    "note": "He is out, which keeps the offensive line short on depth.",
+    "quote": "Coleman will be a DNP. He'll be out for the game.",
+    "player_id": "00-0034114",
+    "t": 14,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Offensive line and TE depth",
+    "detail": "Last week McVay had to shuffle in real time. David Quessenberry finished as the jumbo tight end, Keagen Trost played right tackle, and Justin Dedich played many snaps at left guard. Colby Parkinson also moved around."
+   },
+   {
+    "topic": "Weather",
+    "detail": "Rain is expected and McVay said it will mostly mean extra focus on Friday's slowed-down practice, with the team not wasting energy on it."
+   },
+   {
+    "topic": "McDuffie vs. former team",
+    "detail": "McVay said everyone knows Trent McDuffie and Jaylen Watson are facing their former team, the Chiefs, and that the group wants to do right by both. He has not made a public point of it."
+   },
+   {
+    "topic": "RB room",
+    "detail": "McVay praised the running back room under Ron Gould. He singled out Kyren Williams' block on Corum's third-and-one run and said Ronnie Rivers does a good job."
+   }
+  ],
+  "opponent": "Kansas City Chiefs"
+ },
+ {
   "id": "TB:todd-bowles-message-to-the-team-following-mnf-press-conference",
   "team": "TB",
   "url": "https://www.buccaneers.com/video/todd-bowles-message-to-the-team-following-mnf-press-conference",

@@ -111,6 +111,191 @@
   "opponent": ""
  },
  {
+  "id": "ARI:hc-mike-lafleur-press-conference-november-30-2026",
+  "team": "ARI",
+  "url": "https://www.azcardinals.com/video/hc-mike-lafleur-press-conference-november-30-2026",
+  "title": "HC Mike LaFleur Press Conference: November 30, 2026",
+  "date": "2026-11-30",
+  "duration": 804,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/cardinals/t0jltomeovrmxfj6rrwk.jpg",
+  "kind": "day_after",
+  "after_week": 12,
+  "coach": "Mike LaFleur",
+  "words": 3081,
+  "model": "claude-sonnet-5-5",
+  "headline": "Carson Beck is day to day and Kedon Slovis starts if he can't go. Bam Knight is likely out, so Evan Hull should get more RB work, and Jeremiyah Love won't practice Wednesday.",
+  "summary": "LaFleur said several players left the loss hurt. Cody Simon will miss this week, Bam Knight most likely will too, and Zaven Collins will be monitored through the week. A quad contusion to one of the players the reporter grouped as \"Trey Wallace\" was described as day to day, but the transcript doesn't make clear who it is. At quarterback, Carson Beck is day to day and will start if he is available. If not, Kedon Slovis starts, which could make him the fifth different starting QB this season. LaFleur praised Slovis' late-game relief work, saying he played fast, was accurate and looked sturdy. He blamed the late interception on a cover-zero look that needed a protection check the offense didn't get. Jeremiyah Love (the name was garbled in the question) worked out Monday and will again Tuesday, but he won't practice Wednesday and will be reevaluated for Thursday. If Knight is out and Love isn't ready, Evan Hull will see more work. LaFleur liked the front seven and both lines in the first game under the new defensive play-caller, despite six turnovers. He called Walter Nolen disruptive even though the sack and pressure numbers don't show it. He also said the team has a bye after this week and that the Max Melton benching was a communication misstep that has been corrected.",
+  "injuries": [
+   {
+    "player": "Cody Simon",
+    "status": "out",
+    "detail": "Coach said he will not play this week; the bye after that gives him an extra week.",
+    "player_id": ""
+   },
+   {
+    "player": "Bam Knight",
+    "status": "doubtful",
+    "detail": "Most likely out this week, then the bye follows. Coach later called it day to day.",
+    "player_id": "00-0037157"
+   },
+   {
+    "player": "Zaven Collins",
+    "status": "unclear",
+    "detail": "Left the game hurt. Coach said they will know more as the week goes on.",
+    "player_id": ""
+   },
+   {
+    "player": "Trey McBride",
+    "status": "unclear",
+    "detail": "The reporter's \"Trey Wallace\" could mean McBride or Harrison Wallace III. One of them has a quad contusion, described as day to day. It is unclear who.",
+    "player_id": "00-0037744"
+   },
+   {
+    "player": "Harrison Wallace III",
+    "status": "unclear",
+    "detail": "The reporter's \"Trey Wallace\" could mean Wallace or Trey McBride. One has a quad contusion, described as day to day. It is unclear who.",
+    "player_id": "00-0041368"
+   },
+   {
+    "player": "Carson Beck",
+    "status": "questionable",
+    "detail": "Day to day with a back issue. He starts if available; otherwise Kedon Slovis starts.",
+    "player_id": "00-0041561"
+   },
+   {
+    "player": "Jeremiyah Love",
+    "status": "returning",
+    "detail": "Worked out Monday and will Tuesday, but won't practice Wednesday given the workload. He will be reevaluated Thursday.",
+    "player_id": "00-0041027"
+   }
+  ],
+  "signals": [
+   {
+    "player": "Kedon Slovis",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Will start at QB this week if Carson Beck is not available.",
+    "note": "Slovis is the fallback starter, and the coach showed a lot of confidence in him after his relief outing.",
+    "quote": "I know myself, I have a lot of confidence in him.",
+    "player_id": "00-0039577",
+    "t": 406,
+    "t_exact": true
+   },
+   {
+    "player": "Carson Beck",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Will start if he is available this week; his status will be clearer after Wednesday.",
+    "note": "His availability decides the QB for the whole offense, and he is currently listed out with a back injury.",
+    "quote": "If Carson's obviously available then he'll be starting.",
+    "player_id": "00-0041561",
+    "t": 55,
+    "t_exact": true
+   },
+   {
+    "player": "Evan Hull",
+    "topic": "usage",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Will see more RB work if Bam Knight is out and Jeremiyah Love isn't ready.",
+    "note": "Hull is a possible RB fill-in if both Knight and Love are out.",
+    "quote": "you'll see more of Evan.",
+    "player_id": "00-0038397",
+    "t": 550,
+    "t_exact": true
+   },
+   {
+    "player": "Bam Knight",
+    "topic": "injury",
+    "signal": "down",
+    "tone": "negative",
+    "claim": "Will most likely miss this week's game.",
+    "note": "Knight is a poor fantasy option this week, and the bye follows.",
+    "quote": "most likely bam as well.",
+    "player_id": "00-0037157",
+    "t": 34,
+    "t_exact": true
+   },
+   {
+    "player": "Cody Simon",
+    "topic": "injury",
+    "signal": "down",
+    "tone": "negative",
+    "claim": "Will not play this week.",
+    "note": "Simon is out for IDP purposes this week.",
+    "quote": "Cody I know will not be going this week",
+    "player_id": "",
+    "t": 34,
+    "t_exact": true
+   },
+   {
+    "player": "Jeremiyah Love",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Will not practice Wednesday and will be reevaluated for Thursday.",
+    "note": "Love's return is not confirmed, and his workload will be gradual if he comes back.",
+    "quote": "we'll reevaluate for Thursday.",
+    "player_id": "00-0041027",
+    "t": 80,
+    "t_exact": true
+   },
+   {
+    "player": "Max Melton",
+    "topic": "role",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "",
+    "note": "The coach framed the benching as a miscommunication that has been corrected, but he gave no detail on Melton's role.",
+    "quote": "big fan of Max Melton",
+    "player_id": "",
+    "t": 481,
+    "t_exact": true
+   },
+   {
+    "player": "Walter Nolen",
+    "topic": "other",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "",
+    "note": "The coach says Nolen is improving and disruptive even without sack numbers, which is a mild positive for IDP.",
+    "quote": "I see him being disruptive back there.",
+    "player_id": "",
+    "t": 756,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Defense",
+    "detail": "LaFleur liked the first game under the new defensive play-caller. The safeties and corners were better in run fits, and the front seven created havoc with TFLs and short gains."
+   },
+   {
+    "topic": "Offensive and defensive lines",
+    "detail": "He said both lines played winning football, the best up front all year, and that more production was available. The team still lost because of six turnovers."
+   },
+   {
+    "topic": "Late-game interception",
+    "detail": "The late pick came against cover zero, which required a protection check the offense didn't get. The team needed chunk plays, a field goal and an onside kick."
+   },
+   {
+    "topic": "Quarterback turnover",
+    "detail": "The team may start its fifth different QB in five weeks. LaFleur said the changing voices and cadences are a real challenge."
+   },
+   {
+    "topic": "Schedule",
+    "detail": "A bye follows this week, which is why Cody Simon and Bam Knight get extra recovery time."
+   },
+   {
+    "topic": "Team standard",
+    "detail": "He said the professional standard doesn't change regardless of record, and compared the season to the lean early years in San Francisco."
+   }
+  ],
+  "opponent": "Washington Commanders"
+ },
+ {
   "id": "ATL:head-coach-kevin-stefanski-week-13-media-availability-monday-november-30th-press-conference",
   "team": "ATL",
   "url": "https://www.atlantafalcons.com/video/head-coach-kevin-stefanski-week-13-media-availability-monday-november-30th-press-conference",
