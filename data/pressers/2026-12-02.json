@@ -2946,5 +2946,128 @@
    }
   ],
   "opponent": ""
+ },
+ {
+  "id": "WAS:hc-dan-quinn-12-03-26",
+  "team": "WAS",
+  "url": "https://www.commanders.com/video/hc-dan-quinn-12-03-26",
+  "title": "HC Dan Quinn | 12/03/26",
+  "date": "2026-12-02",
+  "duration": 895,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/commanders/s9pwuveuizao4tvftkp5.jpg",
+  "kind": "day_after",
+  "after_week": 12,
+  "coach": "Dan Quinn",
+  "words": 3106,
+  "model": "claude-sonnet-5-5",
+  "headline": "WR Antonio Williams had a meniscus trim and is out 'weeks, not months', which opens more targets for Van Jefferson, and Quinn says the offense is still searching for answers after Arizona.",
+  "summary": "Quinn opened by saying Antonio Williams' meniscus surgery went as expected. The recovery is 'weeks, not months', so a return this season is possible, but he said it is too early to decide on IR. Williams and Luke McCaffrey are both banged up, so punt return duties are a concern, and Trey Amos is one option. With Laremy Tunsil, Terry McLaurin and now Williams out, Quinn still thinks the offense has another level to reach through better execution, and he pointed to the Stefon Diggs–Jayden Daniels connection. He called the Arizona game, including the run game, below standard. The offense has not scored in the first quarter in three games, so the staff is revisiting its openers and looking for a better rhythm. He said using Daniels' legs more in the run game has been discussed but gave no commitment. He praised Van Jefferson's professionalism and said more opportunities are now coming his way. He also said Brandon Coleman has a 21-day practice window open and will be evaluated through the weekend with no set timeline. He praised play caller David Blough's growth and prepared for a Titans team that is giving up lots of points but scoring a lot too, led by Cam Ward.",
+  "injuries": [
+   {
+    "player": "Antonio Williams",
+    "status": "out",
+    "detail": "Had a meniscus trim yesterday that went as expected. Quinn put the recovery at weeks, not months, and said it is too early to decide on IR. He was a DNP on the injury report (knee).",
+    "player_id": "00-0041040"
+   },
+   {
+    "player": "Brandon Coleman",
+    "status": "returning",
+    "detail": "His 21-day practice window opened and he is working into practice. Quinn will assess him through the weekend with no timeline and said 'he's ready when he is.'",
+    "player_id": "00-0039913"
+   },
+   {
+    "player": "Luke McCaffrey",
+    "status": "unclear",
+    "detail": "Quinn's punt-return answer implied he might be out along with Williams. He was a DNP on the injury report (neck).",
+    "player_id": "00-0039355"
+   },
+   {
+    "player": "Terry McLaurin",
+    "status": "out",
+    "detail": "Quinn's reporter listed him with Tunsil as injured 'a long time ago' and still down, and Quinn did not dispute it. No new update was given.",
+    "player_id": "00-0035659"
+   }
+  ],
+  "signals": [
+   {
+    "player": "Antonio Williams",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Williams will miss time but could return during the regular season rather than going to IR; the decision comes after this week.",
+    "note": "The injury is less serious than feared, but he is a bench or stash candidate with no immediate return date.",
+    "quote": "the fact that weeks, not months gives us a much better option",
+    "player_id": "00-0041040",
+    "t": 861,
+    "t_exact": true
+   },
+   {
+    "player": "Van Jefferson",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Jefferson will get more playing opportunities with Williams out.",
+    "note": "He should see more snaps and targets with the WR group thin, though he is still a depth option.",
+    "quote": "more opportunities are now presenting themselves for them for him",
+    "player_id": "00-0036415",
+    "t": 826,
+    "t_exact": true
+   },
+   {
+    "player": "Jayden Daniels",
+    "topic": "usage",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "The staff has discussed using Daniels' legs more in the designed run game, but no commitment was made.",
+    "note": "More designed QB runs would raise his rushing floor, but Quinn described them as only something discussed.",
+    "quote": "it's definitely things that we've discussed.",
+    "player_id": "00-0039910",
+    "t": 107,
+    "t_exact": true
+   },
+   {
+    "player": "Stefon Diggs",
+    "topic": "usage",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "The Diggs–Daniels connection should improve as the offense tightens its execution.",
+    "note": "Diggs is a likely beneficiary of a thin WR group, though he was a DNP this week for rest.",
+    "quote": "I could see that elevating as well.",
+    "player_id": "00-0031588",
+    "t": 485,
+    "t_exact": true
+   },
+   {
+    "player": "Trey Amos",
+    "topic": "role",
+    "signal": "watch",
+    "tone": "neutral",
+    "claim": "Amos is a candidate to return punts if Williams and McCaffrey are both out.",
+    "note": "A minor special-teams role that matters only for deep return-yardage formats.",
+    "quote": "Trey has some experience doing that.",
+    "player_id": "",
+    "t": 878,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Offensive struggles",
+    "detail": "Quinn called the Arizona game below standard, with third down roughly 7 of 14 once the kneel-down is excluded. The offense has not scored in the first quarter in three games, and the staff is digging into openers and execution. He said the answers 'lie within' the existing system."
+   },
+   {
+    "topic": "Run game",
+    "detail": "Quinn wants more balance, so play action works better, and said he liked the run game against Cincinnati more than against Arizona. He likes his backs and sees chances for more explosive plays on first and second down."
+   },
+   {
+    "topic": "Play calling",
+    "detail": "David Blough is calling plays and has grown quickly, with Quinn praising how open he is to feedback. Opening scripts are collaborative, with the quarterbacks having the most input, and the staff will adjust if the plan isn't working."
+   },
+   {
+    "topic": "Titans preparation",
+    "detail": "Tennessee has allowed a lot of points recently but has an experienced staff and has played many one-score games. Quinn praised Cam Ward's off-schedule playmaking, Tony Pollard's role in explosive plays, and the offense's weapons."
+   }
+  ],
+  "opponent": "Tennessee Titans"
  }
 ]
