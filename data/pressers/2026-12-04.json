@@ -1,5 +1,180 @@
 [
  {
+  "id": "ARI:hc-mike-lafleur-press-conference-december-4-week-13-vs-philadelphia-eagles",
+  "team": "ARI",
+  "url": "https://www.azcardinals.com/video/hc-mike-lafleur-press-conference-december-4-week-13-vs-philadelphia-eagles",
+  "title": "HC Mike LaFleur Press Conference: December 4 | Week 13 vs. Philadelphia Eagles",
+  "date": "2026-12-04",
+  "duration": 668,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/cardinals/rvf38qt0kmqgr4yl7t0p.jpg",
+  "kind": "final_practice",
+  "after_week": 12,
+  "coach": "Mike LaFleur",
+  "words": 2573,
+  "model": "claude-sonnet-5-5",
+  "headline": "Arizona starts Kedon Slovis with Josh Johnson as backup against Philly. Tyler Allgeier is the lead back with Jeremiyah Love, Bam Knight and Carson Beck out. Love is expected back after the Week 14 bye.",
+  "summary": "LaFleur ruled out Carson Beck, Bam Knight and Jeremiyah Love for Philadelphia. Love moved around in front of the team for the first time, looked good, and the plan is to get him back after the bye. Beck is day to day, wasn't close to practicing this week, and will throw to moving targets in practice today. LaFleur said the bye is not the reason he is sitting. Slovis (the name is garbled in the captions) is the starting QB, with Josh Johnson backing up after a full week of practice reps. The offensive line stays the same five even if Jon Gaines returns, because LaFleur values the continuity, which is now about three weeks old. He praised Isaiah Adams for bouncing back from a rough Rams game. Allgeier has carried the backfield load since the Dallas game, and LaFleur said he will be needed again, with Evan Hull and another back also getting a chance. Asked about leaning more on outside zone than duo, he declined to say. Budda Baker's defensive play-calling continues for a second week.",
+  "injuries": [
+   {
+    "player": "Carson Beck",
+    "status": "out",
+    "detail": "Out vs. Philadelphia with a back injury. LaFleur called it day to day and said the bye has nothing to do with the decision. He will throw to moving targets in practice today, and he was not close to practicing this week.",
+    "player_id": "00-0041561"
+   },
+   {
+    "player": "Bam Knight",
+    "status": "out",
+    "detail": "Ruled out for the Philadelphia game (back, per the injury report).",
+    "player_id": "00-0037157"
+   },
+   {
+    "player": "Jeremiyah Love",
+    "status": "out",
+    "detail": "Out this week with an ankle injury. He moved around in practice for the first time and looked good, and the team is excited to get him back after the bye.",
+    "player_id": "00-0041027"
+   },
+   {
+    "player": "Jon Gaines",
+    "status": "questionable",
+    "detail": "Questionable with an ankle injury. Even if he is healthy, the starting line stays the same five.",
+    "player_id": "00-0038571"
+   },
+   {
+    "player": "Marvin Harrison Jr.",
+    "status": "questionable",
+    "detail": "The injury report lists him as questionable (hamstring). The coach's opening list is garbled in the captions, so his status is not clearly confirmed.",
+    "player_id": "00-0039849"
+   },
+   {
+    "player": "Cody Simon",
+    "status": "unclear",
+    "detail": "He appears in the coach's opening list, but the captions are garbled. It is unclear whether he is out or questionable, and he is not on the injury report.",
+    "player_id": ""
+   }
+  ],
+  "signals": [
+   {
+    "player": "Kedon Slovis",
+    "topic": "role",
+    "signal": "watch",
+    "tone": "neutral",
+    "claim": "Will start at QB vs. Philadelphia.",
+    "note": "He is another fill-in starter in a QB room that has had five starters this season, so treat him as a risky streaming option.",
+    "quote": "",
+    "player_id": "00-0039577",
+    "t": 31,
+    "t_exact": false
+   },
+   {
+    "player": "Josh Johnson",
+    "topic": "depth_chart",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "Will be the backup QB vs. Philadelphia.",
+    "note": "He is one injury away from playing, and the full week of practice reps with the receivers helps him.",
+    "quote": "",
+    "player_id": "00-0026300",
+    "t": 31,
+    "t_exact": false
+   },
+   {
+    "player": "Tyler Allgeier",
+    "topic": "usage",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Will carry the main backfield workload again with Love and Knight out.",
+    "note": "He is the lead back against Philadelphia, and LaFleur praised how he has handled the load.",
+    "quote": "put on that cape again, man, we're going to need it",
+    "player_id": "00-0037263",
+    "t": 329,
+    "t_exact": true
+   },
+   {
+    "player": "Evan Hull",
+    "topic": "usage",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "Will get a chance to contribute at RB behind Allgeier.",
+    "note": "He is a secondary backfield piece; his role is unspecified, so he is a deep-league handcuff at best.",
+    "quote": "",
+    "player_id": "00-0038397",
+    "t": 300,
+    "t_exact": false
+   },
+   {
+    "player": "Jeremiyah Love",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "Is expected to return to the field after the bye week.",
+    "note": "He is out for Week 13, but his progress points to a return after the bye.",
+    "quote": "good, good first step",
+    "player_id": "00-0041027",
+    "t": 27,
+    "t_exact": true
+   },
+   {
+    "player": "Carson Beck",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Is day to day, ramping up to throwing to moving targets in practice, and is out vs. Philadelphia.",
+    "note": "There is no firm return timeline, so he is not a reliable QB option soon.",
+    "quote": "It's again, it's day to day.",
+    "player_id": "00-0041561",
+    "t": 537,
+    "t_exact": true
+   },
+   {
+    "player": "Jon Gaines",
+    "topic": "depth_chart",
+    "signal": "down",
+    "tone": "neutral",
+    "claim": "Will not start even if healthy; the same five linemen stay in.",
+    "note": "He is not an immediate fix for the line, and the stable five should help the run game.",
+    "quote": "sticking with the same.",
+    "player_id": "00-0038571",
+    "t": 229,
+    "t_exact": true
+   },
+   {
+    "player": "Isaiah Adams",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Remains a starting offensive lineman after bouncing back from a rough game.",
+    "note": "The line is stable and improving, which supports the run game and protection.",
+    "quote": "played better ball as of late",
+    "player_id": "00-0039808",
+    "t": 263,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Offensive line continuity",
+    "detail": "The same five starters up front for about three weeks. LaFleur credited the continuity for the improved run game and expects a big challenge from Philadelphia's front."
+   },
+   {
+    "topic": "Run scheme",
+    "detail": "Asked about more outside zone and less duo, he declined to explain, saying the calls are based on what moves the ball best."
+   },
+   {
+    "topic": "Defensive play-calling",
+    "detail": "Second straight week of new defensive play-calling after bumps last week. Budda Baker was praised, and they expect improvement with another week of tape."
+   },
+   {
+    "topic": "Return timing",
+    "detail": "A question about someone's return after the bye got the answer 'high' with a week to improve. The captions are unclear whether it meant Beck or Love, so verify. Arizona plays the Jets after the bye."
+   },
+   {
+    "topic": "QB turnover",
+    "detail": "Two players have made their first career starts this season. LaFleur said the QB changes make weekly continuity hard and the team is just executing what it is capable of."
+   }
+  ],
+  "opponent": "Philadelphia Eagles"
+ },
+ {
   "id": "ATL:head-coach-kevin-stefanski-on-final-preparations-for-the-atlanta-falcons-vs-detroit-lions-matchup-press-conference",
   "team": "ATL",
   "url": "https://www.atlantafalcons.com/video/head-coach-kevin-stefanski-on-final-preparations-for-the-atlanta-falcons-vs-detroit-lions-matchup-press-conference",
