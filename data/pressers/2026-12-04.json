@@ -2758,5 +2758,160 @@
    }
   ],
   "opponent": ""
+ },
+ {
+  "id": "WAS:hc-dan-quinn-12-03-26-x2783",
+  "team": "WAS",
+  "url": "https://www.commanders.com/video/hc-dan-quinn-12-03-26-x2783",
+  "title": "HC Dan Quinn | 12/03/26",
+  "date": "2026-12-04",
+  "duration": 824,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/commanders/jvneroemsbkwim5bhvfa.jpg",
+  "kind": "first_practice",
+  "after_week": 12,
+  "coach": "Dan Quinn",
+  "words": 2973,
+  "model": "claude-sonnet-5-5",
+  "headline": "Washington will be short-handed at WR and punt returner for Tennessee: McCaffrey and Antonio Williams are out, Diggs rested, and a wet, windy game points to a run-heavy plan, with 12 personnel and Chig Okonkwo flexing out.",
+  "summary": "Quinn said Washington is back on the road for a December game in Tennessee and liked the week of practice. Luke McCaffrey, Antonio Williams, Amik Robertson and a fourth player whose name the captions garble will not travel, and none of them is an IR candidate right now. A new punt returner is coming because McCaffrey and Williams are out, and Quinn would not name him. Quinn said Brandon, who had a good week of practice, is being considered for activation, with a decision coming after meetings Thursday night and Friday. With few healthy receivers, he pointed to 12 personnel and using tight ends like Chig Okonkwo who can flex out. Treylon Burks, facing his former team, had his first normal week after being limited by a foot issue and a hip issue. Weather is a concern (a wet ball, possible wind), which Quinn said puts more emphasis on the run game and the kicking game. He wants the offensive line to finish runs and drives better after last week, when protection was solid but the run game lacked finish. Defensively he said communication has improved against throws over the middle but it remains a work in progress, and the team is doing well on takeaways.",
+  "injuries": [
+   {
+    "player": "Luke McCaffrey",
+    "status": "out",
+    "detail": "Will not travel to Tennessee; he is also out on the injury report with a neck issue.",
+    "player_id": "00-0039355"
+   },
+   {
+    "player": "Antonio Williams",
+    "status": "out",
+    "detail": "Will not travel to Tennessee; he is also out on the injury report with a knee issue.",
+    "player_id": "00-0041040"
+   },
+   {
+    "player": "Amik Robertson",
+    "status": "out",
+    "detail": "Named among the players who won't travel; no reason given.",
+    "player_id": ""
+   },
+   {
+    "player": "Brandon Coleman",
+    "status": "returning",
+    "detail": "Practiced well this week and is being considered for activation. Quinn said the decision comes after meetings Thursday night and Friday.",
+    "player_id": "00-0039913"
+   },
+   {
+    "player": "Treylon Burks",
+    "status": "full",
+    "detail": "Was limited by a foot issue for a while and came back from a hip issue. He had a normal full week and is listed as a full practice participant.",
+    "player_id": "00-0037742"
+   },
+   {
+    "player": "Unclear (transcribed as 'Al Kehoe')",
+    "status": "unclear",
+    "detail": "A fourth player who won't travel was named, but the captions garble it. It could be Austin Ekeler, though he practiced fully, so it is not confirmed.",
+    "player_id": ""
+   }
+  ],
+  "signals": [
+   {
+    "player": "Treylon Burks",
+    "topic": "injury",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Will be a normal, healthy participant in the game plan against his former team after a full week of practice.",
+    "note": "A clean full week after foot and hip issues makes him more likely to play a role while the WR group is thin.",
+    "quote": "I loved his week because he's been limited with the foot for a while.",
+    "player_id": "00-0037742",
+    "t": 249,
+    "t_exact": true
+   },
+   {
+    "player": "Chig Okonkwo",
+    "topic": "usage",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Will be used flexed out in 12 personnel because of the thin receiver group.",
+    "note": "Short on healthy receivers, Washington is expected to lean on tight ends in two-TE sets, which raises Okonkwo's pass-catching usage.",
+    "quote": "also has the ability to flex out and go like Chig does",
+    "player_id": "00-0037809",
+    "t": 108,
+    "t_exact": true
+   },
+   {
+    "player": "Brandon Coleman",
+    "topic": "trade_or_roster",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "May be activated for Sunday, with the decision made after meetings Thursday night and Friday.",
+    "note": "Whether he is active is still open, so check Friday and Saturday news and the inactives before relying on him.",
+    "quote": "I liked the week that he had",
+    "player_id": "00-0039913",
+    "t": 37,
+    "t_exact": true
+   },
+   {
+    "player": "Luke McCaffrey",
+    "topic": "injury",
+    "signal": "down",
+    "tone": "neutral",
+    "claim": "Will not travel and will miss Sunday's game at Tennessee.",
+    "note": "He is out, which opens up depth at WR and punt returner for Washington.",
+    "quote": "",
+    "player_id": "00-0039355",
+    "t": 0,
+    "t_exact": false
+   },
+   {
+    "player": "Antonio Williams",
+    "topic": "injury",
+    "signal": "down",
+    "tone": "neutral",
+    "claim": "Will not travel and will miss Sunday's game at Tennessee.",
+    "note": "He is out, which opens up depth at WR and punt returner for Washington.",
+    "quote": "",
+    "player_id": "00-0041040",
+    "t": 0,
+    "t_exact": false
+   },
+   {
+    "player": "Jayden Daniels",
+    "topic": "other",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "Daniels and the offense should bounce back from last week's stagnant game by leaning on their practice work.",
+    "note": "Quinn described a bounce-back week, but with weather likely, the offense may lean more on the run game than on volume passing.",
+    "quote": "I like the work that he and the guys have put in",
+    "player_id": "00-0039910",
+    "t": 692,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Weather and kicking game",
+    "detail": "Quinn expects a wet ball and has not seen a wind forecast, which he said can affect kicking decisions and which way to kick. Both teams' kicking games get more important in those conditions."
+   },
+   {
+    "topic": "Punt returner",
+    "detail": "Washington will use a new punt returner because Luke McCaffrey and Antonio Williams are out. Quinn declined to name him. Tennessee is also changing, as its regular returner had surgery."
+   },
+   {
+    "topic": "Run game and offensive line",
+    "detail": "Quinn said pass protection was solid last week but wants better finishing on runs and drives. If the weather turns, the plan will lean toward the run game."
+   },
+   {
+    "topic": "Defense over the middle",
+    "detail": "Communication has improved over the last month, but Quinn said defending in-breaking routes in the middle of the field is still a work in progress."
+   },
+   {
+    "topic": "Takeaways",
+    "detail": "The team is emphasizing and tracking takeaway opportunities in practice, and Quinn said it is paying off in games. He noted Rasul Douglas as a natural ball-hawk, and the team's turnover margin is around double digits."
+   },
+   {
+    "topic": "Tennessee personnel",
+    "detail": "Quinn said Tennessee uses 13 personnel and mixes one-back and two-back looks, with different personnel groups from game to game."
+   }
+  ],
+  "opponent": "Tennessee Titans"
  }
 ]
