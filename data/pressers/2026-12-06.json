@@ -1240,5 +1240,78 @@
    }
   ],
   "opponent": ""
+ },
+ {
+  "id": "WAS:hc-dan-quinn-12-06-26",
+  "team": "WAS",
+  "url": "https://www.commanders.com/video/hc-dan-quinn-12-06-26",
+  "title": "HC Dan Quinn | 12/06/26",
+  "date": "2026-12-06",
+  "duration": 481,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/commanders/hramr5ynmqwpwufyxbhw.jpg",
+  "kind": "postgame",
+  "after_week": 13,
+  "coach": "Dan Quinn",
+  "words": 1742,
+  "model": "claude-sonnet-5-5",
+  "headline": "Jayden Daniels left early with an ankle injury; X-rays were negative and he returned, but more scans Monday will set a timeline. Marcus Mariota is the trusted backup.",
+  "summary": "Dan Quinn said Washington came out slow in both phases and lost on the road. The defense gave up a big play on the first or second snap, and the offense could not stay on the field. He cited poor third-down and time-of-possession numbers and a minus-one turnover margin with no takeaways. Daniels was hurt early (Quinn later said on the third play). X-rays were normal and he went back in, but he will get more scans tomorrow, and Quinn declined to guess at the length of the injury. Quinn said losing Daniels' mobility hurt the offense because using his legs is part of his game. He praised Marcus Mariota as an asset the team believes in and does not flinch at turning to. Defensively, the first big play came against Cover 3, where the defense over-pursued toward the run and left a void on the backside slant. Quinn also pointed to a second big play on a double move. With five games left and a missed chance to gain ground, he said the team has its back against the wall. He also talked through a couple of fourth-down challenges and late-half clock decisions.",
+  "injuries": [
+   {
+    "player": "Jayden Daniels",
+    "status": "unclear",
+    "detail": "Hurt early in the game (an ankle issue, per the question). X-rays were normal and he returned, but he gets more scans tomorrow. Quinn will have a timeline after that and would not comment on the length of the injury before then.",
+    "player_id": "00-0039910"
+   }
+  ],
+  "signals": [
+   {
+    "player": "Jayden Daniels",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Daniels will have more scans on his injury on Monday, and the team will give a timeline after that.",
+    "note": "His availability is uncertain and tied to scan results. His rushing is a big part of his fantasy value, and Quinn said losing it hurt the offense's rhythm.",
+    "quote": "The X-rays came back normal, so he was able to go back.",
+    "player_id": "00-0039910",
+    "t": 64,
+    "t_exact": true
+   },
+   {
+    "player": "Marcus Mariota",
+    "topic": "role",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "Mariota is the backup QB the team trusts if Daniels is sidelined.",
+    "note": "If Daniels misses time, Mariota would likely start, so he is a speculative QB pickup to monitor.",
+    "quote": "We're extremely fortunate that he is here.",
+    "player_id": "00-0032268",
+    "t": 337,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Slow starts",
+    "detail": "Quinn called slow starts a significant, recurring issue. He said both sides started slowly, and the early Daniels injury was a factor but not the whole story."
+   },
+   {
+    "topic": "Defensive big plays",
+    "detail": "Washington gave up two big plays, a long slant against Cover 3 on the first play and a double move down the field. Quinn said the first came from over-pursuing toward the run and leaving a void on the backside."
+   },
+   {
+    "topic": "Turnovers and third downs",
+    "detail": "Washington finished minus-one in turnover margin with no takeaways, and Quinn called third-down conversion and time of possession poor. He liked how the team ran the ball to open the second half."
+   },
+   {
+    "topic": "Officiating and challenges",
+    "detail": "Quinn would stand by one fourth-down challenge. On another, the ball was ruled short and then overturned, which he said he could not challenge. He wants to review both again."
+   },
+   {
+    "topic": "Season outlook",
+    "detail": "With five games left, Quinn said the team has its back against the wall and has to take advantage of its chances. He said a missed opportunity in this game was highlighted by a Giants loss."
+   }
+  ],
+  "opponent": ""
  }
 ]
