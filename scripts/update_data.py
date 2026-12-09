@@ -352,6 +352,14 @@ def main() -> None:
         flat = df.select([c for c, t in df.schema.items() if not isinstance(t, (pl.List, pl.Struct, pl.Array))])
         flat.write_csv(CSV_DIR / f"{name}.csv")
         written[name] = flat
+    # one wide table (every dataset on one row per player per game); CSV only, too wide for the workbook
+    try:
+        from build_player_game import build as build_player_game
+        wide = build_player_game(written, players)
+        wide.write_csv(CSV_DIR / "player_game_all.csv")
+        log(f"player_game_all: {wide.height:,} rows x {wide.width} cols")
+    except Exception as e:  # never let the extra file break the main refresh
+        log(f"player_game_all skipped: {e}")
     import xlsxwriter  # noqa: F401  (polars uses it)
 
     with xlsxwriter.Workbook(XLSX) as wb:
