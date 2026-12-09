@@ -59,6 +59,7 @@ Each run commits the small site files in `data/site/` (the site redeploys itself
 
 - `master.xlsx`: every dataset as its own tab
 - one CSV per dataset: `player_week`, `team_week`, `schedule`, `snap_counts`, `ff_opportunity`, `pfr_pass/rush/rec/def`, `ngs_passing/rushing/receiving`, `injuries`, `depth_charts`
+- `player_game_all.csv`: all of the above on one sheet, one row per player per game. Columns are prefixed by source (`xfp_`, `snap_`, `pfr_pass_`…, `ngs_rec_`…, `inj_`, `game_` = team-side spread/implied total/weather, `team_` = team totals, `depth_now_` = current depth chart). Built by `scripts/build_player_game.py`.
 
 ### Excel hookup (Power Query)
 
