@@ -4089,5 +4089,104 @@
    }
   ],
   "opponent": ""
+ },
+ {
+  "id": "WAS:hc-dan-quinn-12-06-26-x4669",
+  "team": "WAS",
+  "url": "https://www.commanders.com/video/hc-dan-quinn-12-06-26-x4669",
+  "title": "HC Dan Quinn | 12/06/26",
+  "date": "2026-12-07",
+  "duration": 1101,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/commanders/wqflixyg9jy8gpdzwn4p.jpg",
+  "kind": "postgame",
+  "after_week": 13,
+  "coach": "Dan Quinn",
+  "words": 3716,
+  "model": "claude-sonnet-5-5",
+  "headline": "Jayden Daniels' MRI came back clean and he is expected to practice this week ahead of Houston, though Dan Quinn said there could be limitations. Antonio Williams also got good news.",
+  "summary": "Quinn opened by saying Daniels' MRI was clean. The plan is for him to practice this week in preparation for Houston, though soreness could limit him early in the week. He said Daniels was stepped on and twisted, and he rejected the idea that Daniels is injury prone. Quinn said Marcus Mariota gave the team a fortunate fallback option while the MRI result was pending. He also had good news on Antonio Williams, saying the injury was more significant but not long term, and that Williams could practice and play with some limits. Most of the rest of the session was about the struggling offense. Quinn blamed third-down failures and inconsistent blocking, and said execution is a shared responsibility of players and coaches. He said he is open to rotating more people on the offensive line, at tight end and at running back, but not to wholesale changes. He was pleased the offense took deep shots, and he wants a stronger run game against a physical, desperate Houston team coming to town Sunday.",
+  "injuries": [
+   {
+    "player": "Jayden Daniels",
+    "status": "returning",
+    "detail": "MRI came back clean after he was stepped on and twisted in the game. He is expected to practice this week with possible limitations and the plan is for him to play at Houston, but it depends on soreness over the next 48 hours.",
+    "player_id": "00-0039910"
+   },
+   {
+    "player": "Antonio Williams",
+    "status": "returning",
+    "detail": "Quinn said the injury was more significant but he would not be out long term. His clean result means he could practice and play, possibly with some limits.",
+    "player_id": "00-0041040"
+   }
+  ],
+  "signals": [
+   {
+    "player": "Jayden Daniels",
+    "topic": "injury",
+    "signal": "up",
+    "tone": "hedged",
+    "claim": "Daniels will practice this week and is planned to play against Houston, possibly with some limitations.",
+    "note": "A clean MRI makes Daniels likely to start in Week 14, but monitor his practice participation and soreness.",
+    "quote": "the plan is to practice this week in preparation for Houston",
+    "player_id": "00-0039910",
+    "t": 32,
+    "t_exact": true
+   },
+   {
+    "player": "Antonio Williams",
+    "topic": "injury",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Williams avoided a long-term injury and may practice and play, possibly with limits.",
+    "note": "He is listed as out now, but Quinn's comments suggest a short absence, so watch his practice status.",
+    "quote": "he wasn't going to be out long term",
+    "player_id": "00-0041040",
+    "t": 844,
+    "t_exact": true
+   },
+   {
+    "player": "Marcus Mariota",
+    "topic": "depth_chart",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "",
+    "note": "He was the fallback if Daniels had been sidelined, so he is only relevant for fantasy if Daniels' status changes.",
+    "quote": "We're so fortunate here because of Marcus",
+    "player_id": "00-0032268",
+    "t": 825,
+    "t_exact": true
+   },
+   {
+    "player": "Stefon Diggs",
+    "topic": "other",
+    "signal": "watch",
+    "tone": "neutral",
+    "claim": "",
+    "note": "Diggs has been openly frustrated with the offense, and Quinn acknowledged that, saying the offense is not producing explosive plays or sustaining drives.",
+    "quote": "",
+    "player_id": "00-0031588",
+    "t": 90,
+    "t_exact": false
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Offensive struggles",
+    "detail": "Quinn blamed third-down failures and inconsistent execution on drives, and said fixing sustained drives is the goal for the five remaining games. He said execution is shared by players and coaches, and that the problems are mostly one-off breakdowns."
+   },
+   {
+    "topic": "Offensive line and personnel rotation",
+    "detail": "Quinn is open to rotating more players in on the offensive line, at tight end and at running back, but not to wholesale changes. The offensive line will drill specific combinations and techniques more, and the run game needs more consistency to take pressure off the pass protection."
+   },
+   {
+    "topic": "Passing game",
+    "detail": "Quinn was happy the team took deep shots, saying the offense needs them to set up play action. He said the passing game did not really get going until the third quarter, and that he liked the receivers' matchups and design."
+   },
+   {
+    "topic": "Coaching staff",
+    "detail": "Anthony Lynn remains the run game coordinator, working collaboratively with the defensive coaches. Quinn said it is too late in the season to bring in a consultant like the one used on defense."
+   }
+  ],
+  "opponent": "Houston Texans"
  }
 ]
