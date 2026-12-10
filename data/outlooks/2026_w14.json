@@ -1,0 +1,4950 @@
+{
+ "season": 2026,
+ "week": 14,
+ "asof": "2026-12-10",
+ "model": "claude-sonnet-5-5",
+ "players": 322,
+ "written": 321,
+ "failed": {
+  "00-0035685": "banned phrase in: Sleeper has him on IR and he is listed as out, so our Wk 14 "
+ },
+ "usage": {
+  "input_tokens": 232689,
+  "cache_creation_input_tokens": 1692,
+  "cache_read_input_tokens": 280872,
+  "output_tokens": 354849,
+  "batch_calls": 322,
+  "direct_calls": 12,
+  "stop_reasons": {
+   "end_turn": 327,
+   "block_thinking": 315,
+   "block_text": 334,
+   "max_tokens": 7
+  }
+ },
+ "claims": [
+  {
+   "id": "00-0026498",
+   "name": "Matthew Stafford",
+   "pos": "QB",
+   "team": "LA",
+   "metric": "pass_att",
+   "op": "<=",
+   "value": 24,
+   "t": "At most 24 pass attempts in Wk 14.",
+   "f": [
+    "F5",
+    "F14"
+   ],
+   "facts": [
+    "Pass attempts per game: 23.7 over his last 3 games (wks 10, 12, 13), 34.8 season.",
+    "Wk 14: at SF, LA implied team total 20.5 points (Vegas); SF allows the 18th-most PPR points per game to QBs."
+   ]
+  },
+  {
+   "id": "00-0027973",
+   "name": "Andy Dalton",
+   "pos": "QB",
+   "team": "ATL",
+   "metric": "pass_att",
+   "op": ">=",
+   "value": 20,
+   "t": "At least 20 pass attempts in Wk 14.",
+   "f": [
+    "F5",
+    "F15"
+   ],
+   "facts": [
+    "Pass attempts per game: 20.5 over his last 2 games (wks 3, 13), 20.5 season.",
+    "Coach Kevin Stefanski (2026-12-09, role, signal up): Will start at QB against the Browns this Sunday and get more practice reps this week."
+   ]
+  },
+  {
+   "id": "00-0029604",
+   "name": "Kirk Cousins",
+   "pos": "QB",
+   "team": "MIN",
+   "metric": "pass_att",
+   "op": ">=",
+   "value": 34,
+   "t": "At least 34 pass attempts in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Pass attempts per game: 36.3 over his last 3 games (wks 11, 12, 13), 35.0 season."
+   ]
+  },
+  {
+   "id": "00-0030061",
+   "name": "Zach Ertz",
+   "pos": "TE",
+   "team": "PHI",
+   "metric": "targets",
+   "op": "<=",
+   "value": 2,
+   "t": "At most 2 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 2.0 over his last 3 games (wks 4, 5, 12), 2.0 season."
+   ]
+  },
+  {
+   "id": "00-0030279",
+   "name": "Keenan Allen",
+   "pos": "WR",
+   "team": "SF",
+   "metric": "receptions",
+   "op": ">=",
+   "value": 4,
+   "t": "At least 4 catches in Wk 14.",
+   "f": [
+    "F7"
+   ],
+   "facts": [
+    "Catches per game: 4.0 over his last 3 games (wks 11, 12, 13), 4.8 season."
+   ]
+  },
+  {
+   "id": "00-0030506",
+   "name": "Travis Kelce",
+   "pos": "TE",
+   "team": "KC",
+   "metric": "targets",
+   "op": ">=",
+   "value": 6.5,
+   "t": "At least 6.5 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 7.0 over his last 3 games (wks 11, 12, 13), 5.9 season."
+   ]
+  },
+  {
+   "id": "00-0030565",
+   "name": "Geno Smith",
+   "pos": "QB",
+   "team": "NYJ",
+   "metric": "pass_att",
+   "op": "<=",
+   "value": 22,
+   "t": "At most 22 pass attempts in Wk 14.",
+   "f": [
+    "F5",
+    "F14"
+   ],
+   "facts": [
+    "Pass attempts per game: 21.3 over his last 3 games (wks 10, 11, 12), 27.9 season.",
+    "Wk 14: vs DEN, NYJ implied team total 19.8 points (Vegas); DEN allows the 20th-most PPR points per game to QBs."
+   ]
+  },
+  {
+   "id": "00-0031408",
+   "name": "Mike Evans",
+   "pos": "WR",
+   "team": "SF",
+   "metric": "rec_yds",
+   "op": "<=",
+   "value": 70,
+   "t": "At most 70 receiving yards in Wk 14.",
+   "f": [
+    "F9",
+    "F4"
+   ],
+   "facts": [
+    "Receiving yards per game: 67.3 over his last 3 games (wks 11, 12, 13), 69.1 season.",
+    "Availability: our Wk 14 projection gives him a 75% chance to play (coach: questionable (Kyle Shanahan 2026-12-09))."
+   ]
+  },
+  {
+   "id": "00-0031588",
+   "name": "Stefon Diggs",
+   "pos": "WR",
+   "team": "WAS",
+   "metric": "targets",
+   "op": ">=",
+   "value": 6,
+   "t": "At least 6 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F13"
+   ],
+   "facts": [
+    "Targets per game: 6.0 over his last 3 games (wks 11, 12, 13), 7.0 season.",
+    "Wk 14: vs HOU, WAS implied team total 21.0 points (Vegas); HOU allows the 12th-most PPR points per game to WRs."
+   ]
+  },
+  {
+   "id": "00-0031610",
+   "name": "Darren Waller",
+   "pos": "TE",
+   "team": "CAR",
+   "metric": "targets",
+   "op": ">=",
+   "value": 3,
+   "t": "At least 3 targets in Wk 14.",
+   "f": [
+    "F6",
+    "F14"
+   ],
+   "facts": [
+    "Targets per game: 3.0 over his last 3 games (wks 11, 12, 13), 4.0 season.",
+    "Wk 14: vs NO, CAR implied team total 25.5 points (Vegas); NO allows the 8th-most PPR points per game to TEs."
+   ]
+  },
+  {
+   "id": "00-0032104",
+   "name": "Ameer Abdullah",
+   "pos": "RB",
+   "team": "JAX",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 25,
+   "t": "At least 25% of snaps in Wk 14.",
+   "f": [
+    "F4",
+    "F16"
+   ],
+   "facts": [
+    "Snap %: 27% over his last 3 games (wks 11, 12, 13), 13% season.",
+    "Coach Liam Coen (2026-12-02, usage, signal up): Abdullah continues to get a role in the running back rotation, with Tuten out"
+   ]
+  },
+  {
+   "id": "00-0032385",
+   "name": "Sterling Shepard",
+   "pos": "WR",
+   "team": "NYJ",
+   "metric": "targets",
+   "op": "<=",
+   "value": 1.4,
+   "t": "At most 1.4 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F14"
+   ],
+   "facts": [
+    "Targets per game: 1.3 over his last 3 games (wks 3, 4, 11), 1.3 season.",
+    "Coach Aaron Glenn (2026-11-25, usage, signal watch): His active status for the Dolphins game is undecided and will be settled by the end of the week, with special teams value weighing against him."
+   ]
+  },
+  {
+   "id": "00-0032464",
+   "name": "Kalif Raymond",
+   "pos": "WR",
+   "team": "CHI",
+   "metric": "targets",
+   "op": ">=",
+   "value": 4,
+   "t": "At least 4 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F13"
+   ],
+   "facts": [
+    "Targets per game: 4.3 over his last 3 games (wks 11, 12, 13), 4.5 season.",
+    "Wk 14: at MIA, CHI implied team total 30.0 points (Vegas); MIA allows the 26th-most PPR points per game to WRs."
+   ]
+  },
+  {
+   "id": "00-0032764",
+   "name": "Derrick Henry",
+   "pos": "RB",
+   "team": "BAL",
+   "metric": "carries",
+   "op": ">=",
+   "value": 14,
+   "t": "At least 14 carries in Wk 14.",
+   "f": [
+    "F5",
+    "F15"
+   ],
+   "facts": [
+    "Carries per game: 14.3 over his last 3 games (wks 10, 11, 12), 18.2 season.",
+    "Wk 14: vs TB, BAL implied team total 23.0 points (Vegas); TB allows the 30th-most PPR points per game to RBs."
+   ]
+  },
+  {
+   "id": "00-0032951",
+   "name": "Laquon Treadwell",
+   "pos": "WR",
+   "team": "IND",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 78,
+   "t": "At least 78% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 82% over his last 3 games (wks 10, 11, 12), 76% season."
+   ]
+  },
+  {
+   "id": "00-0033090",
+   "name": "Hunter Henry",
+   "pos": "TE",
+   "team": "NE",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 60,
+   "t": "At least 60% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 62% over his last 3 games (wks 10, 12, 13), 64% season."
+   ]
+  },
+  {
+   "id": "00-0033106",
+   "name": "Jared Goff",
+   "pos": "QB",
+   "team": "DET",
+   "metric": "pass_yds",
+   "op": ">=",
+   "value": 280,
+   "t": "At least 280 passing yards in Wk 14.",
+   "f": [
+    "F6",
+    "F14"
+   ],
+   "facts": [
+    "Passing yards per game: 283.3 over his last 3 games (wks 11, 12, 13), 273.9 season.",
+    "Wk 14: vs TEN, DET implied team total 31.0 points (Vegas); TEN allows the 1st-most PPR points per game to QBs."
+   ]
+  },
+  {
+   "id": "00-0033110",
+   "name": "Tyler Higbee",
+   "pos": "TE",
+   "team": "LA",
+   "metric": "targets",
+   "op": "<=",
+   "value": 3.5,
+   "t": "At most 3.5 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 3.3 over his last 3 games (wks 10, 12, 13), 4.5 season."
+   ]
+  },
+  {
+   "id": "00-0033119",
+   "name": "Jacoby Brissett",
+   "pos": "QB",
+   "team": "BAL",
+   "metric": "pass_att",
+   "op": ">=",
+   "value": 36,
+   "t": "At least 36 pass attempts in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Pass attempts per game: 37.7 over his last 3 games (wks 10, 11, 12), 38.0 season."
+   ]
+  },
+  {
+   "id": "00-0033280",
+   "name": "Christian McCaffrey",
+   "pos": "RB",
+   "team": "SF",
+   "metric": "ppr",
+   "op": ">=",
+   "value": 18,
+   "t": "At least 18 PPR points in Wk 14.",
+   "f": [
+    "F12",
+    "F2"
+   ],
+   "facts": [
+    "PPR points per game: 19.4 over his last 3 games (wks 11, 12, 13), 22.6 season.",
+    "Our Wk 14 projection: 19.1 PPR, 3rd among RBs."
+   ]
+  },
+  {
+   "id": "00-0033288",
+   "name": "George Kittle",
+   "pos": "TE",
+   "team": "SF",
+   "metric": "targets",
+   "op": ">=",
+   "value": 5,
+   "t": "At least 5 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F13"
+   ],
+   "facts": [
+    "Targets per game: 5.3 over his last 3 games (wks 11, 12, 13), 6.5 season.",
+    "Wk 14: vs LA, SF implied team total 26.0 points (Vegas); LA allows the 29th-most PPR points per game to TEs."
+   ]
+  },
+  {
+   "id": "00-0033293",
+   "name": "Aaron Jones",
+   "pos": "RB",
+   "team": "MIN",
+   "metric": "carries",
+   "op": "<=",
+   "value": 10,
+   "t": "At most 10 carries in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Carries per game: 9.3 over his last 3 games (wks 11, 12, 13), 12.8 season."
+   ]
+  },
+  {
+   "id": "00-0033375",
+   "name": "Tim Patrick",
+   "pos": "WR",
+   "team": "NYJ",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 43,
+   "t": "At least 43% of snaps in Wk 14.",
+   "f": [
+    "F4",
+    "F14"
+   ],
+   "facts": [
+    "Snap %: 43% over his last 3 games (wks 6, 11, 12), 56% season.",
+    "Coach Aaron Glenn (2026-11-20, depth_chart, signal up): Will step up in the receiver rotation with Cooper and Williams out."
+   ]
+  },
+  {
+   "id": "00-0033376",
+   "name": "Patrick Ricard",
+   "pos": "RB",
+   "team": "NYG",
+   "metric": "rec_yds",
+   "op": "<=",
+   "value": 3.7,
+   "t": "At most 3.7 receiving yards in Wk 14.",
+   "f": [
+    "F10"
+   ],
+   "facts": [
+    "Receiving yards per game: 3.7 over his last 3 games (wks 4, 12, 13), 2.8 season."
+   ]
+  },
+  {
+   "id": "00-0033526",
+   "name": "Samaje Perine",
+   "pos": "RB",
+   "team": "CIN",
+   "metric": "ppr",
+   "op": "<=",
+   "value": 8.5,
+   "t": "At most 8.5 PPR points in Wk 14.",
+   "f": [
+    "F12",
+    "F2"
+   ],
+   "facts": [
+    "PPR points per game: 8.6 over his last 3 games (wks 11, 12, 13), 7.1 season.",
+    "Our Wk 14 projection: 7.9 PPR, 40th among RBs."
+   ]
+  },
+  {
+   "id": "00-0033555",
+   "name": "Mack Hollins",
+   "pos": "WR",
+   "team": "NE",
+   "metric": "targets",
+   "op": ">=",
+   "value": 5,
+   "t": "At least 5 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F13"
+   ],
+   "facts": [
+    "Targets per game: 4.7 over his last 3 games (wks 10, 12, 13), 5.0 season.",
+    "Wk 14: vs MIN, NE implied team total 17.5 points (Vegas); MIN allows the 30th-most PPR points per game to WRs."
+   ]
+  },
+  {
+   "id": "00-0033576",
+   "name": "Eric Saubert",
+   "pos": "TE",
+   "team": "SEA",
+   "metric": "rec_yds",
+   "op": "<=",
+   "value": 6,
+   "t": "At most 6 receiving yards in Wk 14.",
+   "f": [
+    "F8"
+   ],
+   "facts": [
+    "Receiving yards per game: 5.7 over his last 3 games (wks 7, 9, 12), 2.2 season."
+   ]
+  },
+  {
+   "id": "00-0033699",
+   "name": "Austin Ekeler",
+   "pos": "RB",
+   "team": "WAS",
+   "metric": "targets",
+   "op": ">=",
+   "value": 3,
+   "t": "At least 3 targets in Wk 14.",
+   "f": [
+    "F6"
+   ],
+   "facts": [
+    "Targets per game: 3.3 over his last 3 games (wks 11, 12, 13), 2.4 season."
+   ]
+  },
+  {
+   "id": "00-0033858",
+   "name": "Jonnu Smith",
+   "pos": "TE",
+   "team": "GB",
+   "metric": "snap_pct",
+   "op": "<=",
+   "value": 28,
+   "t": "At most 28% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 27% over his last 3 games (wks 3, 4, 7), 32% season."
+   ]
+  },
+  {
+   "id": "00-0033873",
+   "name": "Patrick Mahomes",
+   "pos": "QB",
+   "team": "KC",
+   "metric": "pass_att",
+   "op": ">=",
+   "value": 35,
+   "t": "At least 35 pass attempts in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Pass attempts per game: 37.0 over his last 3 games (wks 11, 12, 13), 34.1 season."
+   ]
+  },
+  {
+   "id": "00-0033881",
+   "name": "Evan Engram",
+   "pos": "TE",
+   "team": "DEN",
+   "metric": "rec_yds",
+   "op": "<=",
+   "value": 25,
+   "t": "At most 25 receiving yards in Wk 14.",
+   "f": [
+    "F8",
+    "F2"
+   ],
+   "facts": [
+    "Receiving yards per game: 24.7 over his last 3 games (wks 11, 12, 13), 20.2 season.",
+    "Our Wk 14 projection: 6.1 PPR, 32nd among TEs."
+   ]
+  },
+  {
+   "id": "00-0033885",
+   "name": "David Njoku",
+   "pos": "TE",
+   "team": "LAC",
+   "metric": "snap_pct",
+   "op": "<=",
+   "value": 45,
+   "t": "At most 45% of snaps in Wk 14.",
+   "f": [
+    "F5",
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 44% over his last 3 games (wks 11, 12, 13), 41% season.",
+    "Availability: our Wk 14 projection gives him a 75% chance to play (coach: questionable (Jim Harbaugh 2026-12-09))."
+   ]
+  },
+  {
+   "id": "00-0033906",
+   "name": "Alvin Kamara",
+   "pos": "RB",
+   "team": "NO",
+   "metric": "snap_pct",
+   "op": "<=",
+   "value": 14,
+   "t": "At most 14% of snaps in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Snap %: 13% over his last 3 games (wks 11, 12, 13), 29% season."
+   ]
+  },
+  {
+   "id": "00-0033908",
+   "name": "Cooper Kupp",
+   "pos": "WR",
+   "team": "SEA",
+   "metric": "receptions",
+   "op": "<=",
+   "value": 2,
+   "t": "At most 2 catches in Wk 14.",
+   "f": [
+    "F8"
+   ],
+   "facts": [
+    "Catches per game: 2.0 over his last 3 games (wks 10, 12, 13), 2.3 season."
+   ]
+  },
+  {
+   "id": "00-0033921",
+   "name": "Chris Godwin Jr.",
+   "pos": "WR",
+   "team": "TB",
+   "metric": "rec_yds",
+   "op": "<=",
+   "value": 28,
+   "t": "At most 28 receiving yards in Wk 14.",
+   "f": [
+    "F9"
+   ],
+   "facts": [
+    "Receiving yards per game: 28.7 over his last 3 games (wks 11, 12, 13), 28.8 season."
+   ]
+  },
+  {
+   "id": "00-0034348",
+   "name": "Courtland Sutton",
+   "pos": "WR",
+   "team": "DEN",
+   "metric": "targets",
+   "op": ">=",
+   "value": 6,
+   "t": "At least 6 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 6.3 over his last 3 games (wks 9, 11, 12), 5.1 season."
+   ]
+  },
+  {
+   "id": "00-0034351",
+   "name": "Dallas Goedert",
+   "pos": "TE",
+   "team": "PHI",
+   "metric": "targets",
+   "op": "<=",
+   "value": 3,
+   "t": "At most 3 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 3.0 over his last 3 games (wks 9, 11, 12), 4.9 season."
+   ]
+  },
+  {
+   "id": "00-0034365",
+   "name": "Ian Thomas",
+   "pos": "TE",
+   "team": "LV",
+   "metric": "ppr",
+   "op": "<=",
+   "value": 4.3,
+   "t": "At most 4.3 PPR points in Wk 14.",
+   "f": [
+    "F10",
+    "F2"
+   ],
+   "facts": [
+    "PPR points per game: 4.3 over his last 3 games (wks 7, 10, 11), 4.7 season.",
+    "Our Wk 14 projection: 2.7 PPR, 62nd among TEs."
+   ]
+  },
+  {
+   "id": "00-0034383",
+   "name": "Dalton Schultz",
+   "pos": "TE",
+   "team": "HOU",
+   "metric": "targets",
+   "op": ">=",
+   "value": 2.5,
+   "t": "At least 2.5 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F13"
+   ],
+   "facts": [
+    "Targets per game: 2.7 over his last 3 games (wks 11, 12, 13), 4.8 season.",
+    "Wk 14: at WAS, HOU implied team total 23.5 points (Vegas); WAS allows the 2nd-most PPR points per game to TEs."
+   ]
+  },
+  {
+   "id": "00-0034753",
+   "name": "Mark Andrews",
+   "pos": "TE",
+   "team": "BAL",
+   "metric": "targets",
+   "op": ">=",
+   "value": 4.5,
+   "t": "At least 4.5 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F13"
+   ],
+   "facts": [
+    "Targets per game: 4.7 over his last 3 games (wks 10, 11, 12), 4.8 season.",
+    "Wk 14: vs TB, BAL implied team total 23.0 points (Vegas); TB allows the 7th-most PPR points per game to TEs."
+   ]
+  },
+  {
+   "id": "00-0034771",
+   "name": "Mason Rudolph",
+   "pos": "QB",
+   "team": "PIT",
+   "metric": "pass_att",
+   "op": ">=",
+   "value": 15,
+   "t": "At least 15 pass attempts in Wk 14.",
+   "f": [
+    "F5",
+    "F14"
+   ],
+   "facts": [
+    "Pass attempts per game: 15.7 over his last 3 games (wks 10, 12, 13), 9.6 season.",
+    "Wk 14: at JAX, PIT implied team total 16.5 points (Vegas); JAX allows the 23rd-most PPR points per game to QBs."
+   ]
+  },
+  {
+   "id": "00-0034827",
+   "name": "DJ Moore",
+   "pos": "WR",
+   "team": "BUF",
+   "metric": "targets",
+   "op": ">=",
+   "value": 6.5,
+   "t": "At least 6.5 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F14"
+   ],
+   "facts": [
+    "Targets per game: 7.0 over his last 3 games (wks 11, 12, 13), 5.9 season.",
+    "Coach Joe Brady (2026-12-07, usage, signal up): Brady will work to get Moore more targets and touches, including earlier in games."
+   ]
+  },
+  {
+   "id": "00-0034829",
+   "name": "Mike Gesicki",
+   "pos": "TE",
+   "team": "CIN",
+   "metric": "snap_pct",
+   "op": "<=",
+   "value": 37,
+   "t": "At most 37% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 34% over his last 3 games (wks 11, 12, 13), 44% season."
+   ]
+  },
+  {
+   "id": "00-0034837",
+   "name": "Calvin Ridley",
+   "pos": "WR",
+   "team": "TEN",
+   "metric": "targets",
+   "op": ">=",
+   "value": 3,
+   "t": "At least 3 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F13",
+    "F14"
+   ],
+   "facts": [
+    "Targets per game: 3.3 over his last 3 games (wks 8, 11, 12), 2.5 season.",
+    "Wk 14: at DET, TEN implied team total 23.5 points (Vegas); DET allows the 10th-most PPR points per game to WRs.",
+    "Coach Robert Saleh (2026-12-04, role, signal up): Ridley remains a key part of the receiver group and should see more targets with Dike out."
+   ]
+  },
+  {
+   "id": "00-0034844",
+   "name": "Saquon Barkley",
+   "pos": "RB",
+   "team": "PHI",
+   "metric": "carries",
+   "op": "<=",
+   "value": 12,
+   "t": "At most 12 carries in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Carries per game: 11.7 over his last 3 games (wks 11, 12, 13), 10.4 season."
+   ]
+  },
+  {
+   "id": "00-0034855",
+   "name": "Baker Mayfield",
+   "pos": "QB",
+   "team": "TB",
+   "metric": "pass_att",
+   "op": ">=",
+   "value": 33,
+   "t": "At least 33 pass attempts in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Pass attempts per game: 35.3 over his last 3 games (wks 11, 12, 13), 27.6 season."
+   ]
+  },
+  {
+   "id": "00-0034857",
+   "name": "Josh Allen",
+   "pos": "QB",
+   "team": "BUF",
+   "metric": "pass_att",
+   "op": ">=",
+   "value": 30,
+   "t": "At least 30 pass attempts in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Pass attempts per game: 32.3 over his last 3 games (wks 11, 12, 13), 29.5 season."
+   ]
+  },
+  {
+   "id": "00-0034869",
+   "name": "Sam Darnold",
+   "pos": "QB",
+   "team": "SEA",
+   "metric": "pass_att",
+   "op": ">=",
+   "value": 25,
+   "t": "At least 25 pass attempts in Wk 14.",
+   "f": [
+    "F5",
+    "F14"
+   ],
+   "facts": [
+    "Pass attempts per game: 25.0 over his last 3 games (wks 8, 12, 13), 28.0 season.",
+    "Wk 14: vs NYG, SEA implied team total 23.8 points (Vegas); NYG allows the 4th-most PPR points per game to QBs."
+   ]
+  },
+  {
+   "id": "00-0034960",
+   "name": "Jakobi Meyers",
+   "pos": "WR",
+   "team": "JAX",
+   "metric": "targets",
+   "op": "<=",
+   "value": 10,
+   "t": "At most 10 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F14"
+   ],
+   "facts": [
+    "Targets per game: 11.0 over his last 3 games (wks 11, 12, 13), 6.3 season.",
+    "Coach Liam Coen (2026-12-07, usage, signal watch): The offense will try to spread targets more instead of funneling them to Meyers, who had 15 targets and 9 catches."
+   ]
+  },
+  {
+   "id": "00-0034975",
+   "name": "Justice Hill",
+   "pos": "RB",
+   "team": "BAL",
+   "metric": "snap_pct",
+   "op": "<=",
+   "value": 50,
+   "t": "At most 50% of snaps in Wk 14.",
+   "f": [
+    "F4",
+    "F16"
+   ],
+   "facts": [
+    "Snap %: 49% over his last 3 games (wks 10, 11, 12), 46% season.",
+    "Coach Jesse Minter (2026-11-25, usage, signal watch): Hill will continue as the change-of-pace back behind Henry."
+   ]
+  },
+  {
+   "id": "00-0034981",
+   "name": "Foster Moreau",
+   "pos": "TE",
+   "team": "HOU",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 42,
+   "t": "At least 42% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 46% over his last 3 games (wks 6, 11, 13), 43% season."
+   ]
+  },
+  {
+   "id": "00-0035021",
+   "name": "Ashton Dulin",
+   "pos": "WR",
+   "team": "IND",
+   "metric": "rec_yds",
+   "op": "<=",
+   "value": 20,
+   "t": "At most 20 receiving yards in Wk 14.",
+   "f": [
+    "F8"
+   ],
+   "facts": [
+    "Receiving yards per game: 20.0 over his last 3 games (wks 10, 11, 12), 18.0 season."
+   ]
+  },
+  {
+   "id": "00-0035039",
+   "name": "Stephen Carlson",
+   "pos": "TE",
+   "team": "CHI",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 40,
+   "t": "At least 40% of snaps in Wk 14.",
+   "f": [
+    "F4",
+    "F15"
+   ],
+   "facts": [
+    "Snap %: 42% over his last 3 games (wks 9, 12, 13), 42% season.",
+    "Coach Ben Johnson (2026-11-30, usage, signal watch): Carlson will keep contributing at tight end in Loveland's absence, along with possible jumbo sets."
+   ]
+  },
+  {
+   "id": "00-0035229",
+   "name": "T.J. Hockenson",
+   "pos": "TE",
+   "team": "MIN",
+   "metric": "rec_yds",
+   "op": ">=",
+   "value": 60,
+   "t": "At least 60 receiving yards in Wk 14.",
+   "f": [
+    "F8",
+    "F13"
+   ],
+   "facts": [
+    "Receiving yards per game: 65.3 over his last 3 games (wks 11, 12, 13), 47.6 season.",
+    "Wk 14: at NE, MIN implied team total 22.0 points (Vegas); NE allows the 31st-most PPR points per game to TEs."
+   ]
+  },
+  {
+   "id": "00-0035250",
+   "name": "Devin Singletary",
+   "pos": "RB",
+   "team": "NYG",
+   "metric": "ppr",
+   "op": "<=",
+   "value": 5.8,
+   "t": "At most 5.8 PPR points in Wk 14.",
+   "f": [
+    "F12",
+    "F2"
+   ],
+   "facts": [
+    "PPR points per game: 5.4 over his last 3 games (wks 11, 12, 13), 6.2 season.",
+    "Our Wk 14 projection: 6.3 PPR, 50th among RBs."
+   ]
+  },
+  {
+   "id": "00-0035261",
+   "name": "Tony Pollard",
+   "pos": "RB",
+   "team": "TEN",
+   "metric": "carries",
+   "op": ">=",
+   "value": 24,
+   "t": "At least 24 carries in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Carries per game: 26.0 over his last 3 games (wks 11, 12, 13), 18.3 season."
+   ]
+  },
+  {
+   "id": "00-0035537",
+   "name": "Ty Johnson",
+   "pos": "RB",
+   "team": "BUF",
+   "metric": "targets",
+   "op": "<=",
+   "value": 4,
+   "t": "At most 4 targets in Wk 14.",
+   "f": [
+    "F6"
+   ],
+   "facts": [
+    "Targets per game: 4.0 over his last 3 games (wks 11, 12, 13), 3.0 season."
+   ]
+  },
+  {
+   "id": "00-0035631",
+   "name": "Drew Sample",
+   "pos": "TE",
+   "team": "CIN",
+   "metric": "rec_yds",
+   "op": "<=",
+   "value": 12,
+   "t": "At most 12 receiving yards in Wk 14.",
+   "f": [
+    "F8"
+   ],
+   "facts": [
+    "Receiving yards per game: 11.0 over his last 3 games (wks 11, 12, 13), 12.0 season."
+   ]
+  },
+  {
+   "id": "00-0035640",
+   "name": "DK Metcalf",
+   "pos": "WR",
+   "team": "PIT",
+   "metric": "targets",
+   "op": ">=",
+   "value": 5,
+   "t": "At least 5 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F13",
+    "F14"
+   ],
+   "facts": [
+    "Targets per game: 5.0 over his last 3 games (wks 11, 12, 13), 7.1 season.",
+    "Wk 14: at JAX, PIT implied team total 16.5 points (Vegas); JAX allows the 5th-most PPR points per game to WRs.",
+    "Coach Mike McCarthy (2026-12-07, usage, signal up): Metcalf will keep getting targets, and the staff will keep creating opportunities for him."
+   ]
+  },
+  {
+   "id": "00-0035644",
+   "name": "Noah Fant",
+   "pos": "TE",
+   "team": "NO",
+   "metric": "targets",
+   "op": ">=",
+   "value": 4,
+   "t": "At least 4 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 4.3 over his last 3 games (wks 11, 12, 13), 2.9 season."
+   ]
+  },
+  {
+   "id": "00-0035689",
+   "name": "Dawson Knox",
+   "pos": "TE",
+   "team": "BUF",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 63,
+   "t": "At least 63% of snaps in Wk 14.",
+   "f": [
+    "F4",
+    "F14"
+   ],
+   "facts": [
+    "Snap %: 66% over his last 3 games (wks 11, 12, 13), 69% season.",
+    "Coach Joe Brady (2026-12-09, role, signal up): Knox will keep a versatile, every-down tight end role in run game, protection and passing."
+   ]
+  },
+  {
+   "id": "00-0035700",
+   "name": "Josh Jacobs",
+   "pos": "RB",
+   "team": "GB",
+   "metric": "carries",
+   "op": ">=",
+   "value": 13,
+   "t": "At least 13 carries in Wk 14.",
+   "f": [
+    "F6"
+   ],
+   "facts": [
+    "Carries per game: 14.3 over his last 3 games (wks 8, 9, 13), 13.5 season."
+   ]
+  },
+  {
+   "id": "00-0036020",
+   "name": "Salvon Ahmed",
+   "pos": "RB",
+   "team": "CHI",
+   "metric": "snap_pct",
+   "op": "<=",
+   "value": 20,
+   "t": "At most 20% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 19% over his last 3 games (wks 9, 11, 12), 19% season."
+   ]
+  },
+  {
+   "id": "00-0036040",
+   "name": "Juwan Johnson",
+   "pos": "TE",
+   "team": "NO",
+   "metric": "rec_yds",
+   "op": "<=",
+   "value": 11,
+   "t": "At most 11 receiving yards in Wk 14.",
+   "f": [
+    "F8"
+   ],
+   "facts": [
+    "Receiving yards per game: 10.3 over his last 3 games (wks 10, 11, 13), 29.1 season."
+   ]
+  },
+  {
+   "id": "00-0036139",
+   "name": "Rico Dowdle",
+   "pos": "RB",
+   "team": "PIT",
+   "metric": "carries",
+   "op": "<=",
+   "value": 6,
+   "t": "At most 6 carries in Wk 14.",
+   "f": [
+    "F6",
+    "F16",
+    "F17"
+   ],
+   "facts": [
+    "Carries per game: 6.0 over his last 3 games (wks 11, 12, 13), 7.7 season.",
+    "Wk 14: at JAX, PIT implied team total 16.5 points (Vegas); JAX allows the 32nd-most PPR points per game to RBs.",
+    "Coach Mike McCarthy (2026-12-07, injury, signal watch): Dowdle will go through concussion protocol this week, and his availability for Monday night is not yet confirmed."
+   ]
+  },
+  {
+   "id": "00-0036158",
+   "name": "J.K. Dobbins",
+   "pos": "RB",
+   "team": "JAX",
+   "metric": "carries",
+   "op": "<=",
+   "value": 4,
+   "t": "At most 4 carries in Wk 14.",
+   "f": [
+    "F6"
+   ],
+   "facts": [
+    "Carries per game: 4.0 over his last 3 games (wks 8, 9, 11), 9.9 season."
+   ]
+  },
+  {
+   "id": "00-0036187",
+   "name": "Reggie Gilliam",
+   "pos": "RB",
+   "team": "NE",
+   "metric": "snap_pct",
+   "op": "<=",
+   "value": 29,
+   "t": "At most 29% of snaps in Wk 14.",
+   "f": [
+    "F4",
+    "F17",
+    "F15"
+   ],
+   "facts": [
+    "Snap %: 29% over his last 2 games (wks 2, 10), 29% season.",
+    "Coach Mike Vrabel (2026-12-04, role, signal watch): Reggie Gilliam will have a role at fullback if the game stays competitive, but not in blowouts.",
+    "Wk 14: vs MIN, NE implied team total 17.5 points (Vegas); MIN allows the 28th-most PPR points per game to RBs."
+   ]
+  },
+  {
+   "id": "00-0036223",
+   "name": "Jonathan Taylor",
+   "pos": "RB",
+   "team": "IND",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 72,
+   "t": "At least 72% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 75% over his last 3 games (wks 10, 11, 12), 76% season."
+   ]
+  },
+  {
+   "id": "00-0036244",
+   "name": "Colby Parkinson",
+   "pos": "TE",
+   "team": "LA",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 75,
+   "t": "At least 75% of snaps in Wk 14.",
+   "f": [
+    "F4",
+    "F14"
+   ],
+   "facts": [
+    "Snap %: 79% over his last 3 games (wks 10, 12, 13), 70% season.",
+    "Coach Sean McVay (2026-12-07, role, signal watch): McVay called him a complete tight end who blocks and catches, so his snaps look secure."
+   ]
+  },
+  {
+   "id": "00-0036252",
+   "name": "Michael Pittman",
+   "pos": "WR",
+   "team": "PIT",
+   "metric": "snap_pct",
+   "op": "<=",
+   "value": 48,
+   "t": "At most 48% of snaps in Wk 14.",
+   "f": [
+    "F4",
+    "F14"
+   ],
+   "facts": [
+    "Snap %: 45% over his last 3 games (wks 4, 12, 13), 59% season.",
+    "Coach Mike McCarthy (2026-12-07, role, signal watch): Pittman is back in the receiver rotation, where targets are being spread across many players."
+   ]
+  },
+  {
+   "id": "00-0036264",
+   "name": "Jordan Love",
+   "pos": "QB",
+   "team": "GB",
+   "metric": "pass_att",
+   "op": "<=",
+   "value": 30,
+   "t": "At most 30 pass attempts in Wk 14.",
+   "f": [
+    "F5",
+    "F16"
+   ],
+   "facts": [
+    "Pass attempts per game: 29.0 over his last 3 games (wks 10, 12, 13), 35.7 season.",
+    "Coach Matt LaFleur (2026-11-30, scheme, signal watch): Green Bay wants to establish the run to take pressure off Love and the pass protection."
+   ]
+  },
+  {
+   "id": "00-0036265",
+   "name": "AJ Dillon",
+   "pos": "RB",
+   "team": "PHI",
+   "metric": "carries",
+   "op": "<=",
+   "value": 3,
+   "t": "At most 3 carries in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Carries per game: 3.0 over his last 3 games (wks 3, 4, 13), 3.4 season."
+   ]
+  },
+  {
+   "id": "00-0036271",
+   "name": "Quez Watkins",
+   "pos": "WR",
+   "team": "IND",
+   "metric": "targets",
+   "op": "<=",
+   "value": 2,
+   "t": "At most 2 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 2.0 over his last 2 games (wks 11, 12), 2.0 season."
+   ]
+  },
+  {
+   "id": "00-0036275",
+   "name": "D'Andre Swift",
+   "pos": "RB",
+   "team": "CHI",
+   "metric": "carries",
+   "op": ">=",
+   "value": 11,
+   "t": "At least 11 carries in Wk 14.",
+   "f": [
+    "F5",
+    "F15",
+    "F16"
+   ],
+   "facts": [
+    "Carries per game: 11.3 over his last 3 games (wks 11, 12, 13), 15.8 season.",
+    "Wk 14: at MIA, CHI implied team total 30.0 points (Vegas); MIA allows the 8th-most PPR points per game to RBs.",
+    "Coach Ben Johnson (2026-12-09, usage, signal watch): The Bears intend to lean on the run game more early, but will adjust quickly if the openers stall."
+   ]
+  },
+  {
+   "id": "00-0036309",
+   "name": "Darnell Mooney",
+   "pos": "WR",
+   "team": "NYG",
+   "metric": "ppr",
+   "op": "<=",
+   "value": 4.5,
+   "t": "At most 4.5 PPR points in Wk 14.",
+   "f": [
+    "F10",
+    "F2"
+   ],
+   "facts": [
+    "PPR points per game: 4.9 over his last 3 games (wks 11, 12, 13), 4.1 season.",
+    "Our Wk 14 projection: 4.4 PPR, 89th among WRs."
+   ]
+  },
+  {
+   "id": "00-0036322",
+   "name": "Justin Jefferson",
+   "pos": "WR",
+   "team": "MIN",
+   "metric": "targets",
+   "op": ">=",
+   "value": 12.5,
+   "t": "At least 12.5 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 13.7 over his last 3 games (wks 11, 12, 13), 9.5 season."
+   ]
+  },
+  {
+   "id": "00-0036355",
+   "name": "Justin Herbert",
+   "pos": "QB",
+   "team": "LAC",
+   "metric": "pass_att",
+   "op": ">=",
+   "value": 22,
+   "t": "At least 22 pass attempts in Wk 14.",
+   "f": [
+    "F5",
+    "F14"
+   ],
+   "facts": [
+    "Pass attempts per game: 22.3 over his last 3 games (wks 10, 11, 13), 27.5 season.",
+    "Wk 14: at LV, LAC implied team total 20.2 points (Vegas); LV allows the 7th-most PPR points per game to QBs."
+   ]
+  },
+  {
+   "id": "00-0036407",
+   "name": "Jerry Jeudy",
+   "pos": "WR",
+   "team": "CLE",
+   "metric": "targets",
+   "op": ">=",
+   "value": 5,
+   "t": "At least 5 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F13"
+   ],
+   "facts": [
+    "Targets per game: 4.7 over his last 3 games (wks 10, 12, 13), 3.8 season.",
+    "Wk 14: vs ATL, CLE implied team total 20.5 points (Vegas); ATL allows the 8th-most PPR points per game to WRs."
+   ]
+  },
+  {
+   "id": "00-0036415",
+   "name": "Van Jefferson",
+   "pos": "WR",
+   "team": "WAS",
+   "metric": "targets",
+   "op": ">=",
+   "value": 4,
+   "t": "At least 4 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F14"
+   ],
+   "facts": [
+    "Targets per game: 4.0 over his last 3 games (wks 9, 11, 13), 3.2 season.",
+    "Coach Dan Quinn (2026-12-02, role, signal up): Jefferson will get more playing opportunities with Williams out."
+   ]
+  },
+  {
+   "id": "00-0036422",
+   "name": "Adam Trautman",
+   "pos": "TE",
+   "team": "DEN",
+   "metric": "rec_yds",
+   "op": "<=",
+   "value": 6,
+   "t": "At most 6 receiving yards in Wk 14.",
+   "f": [
+    "F8",
+    "F2"
+   ],
+   "facts": [
+    "Receiving yards per game: 6.0 over his last 3 games (wks 11, 12, 13), 9.1 season.",
+    "Our Wk 14 projection: 4.5 PPR, 50th among TEs."
+   ]
+  },
+  {
+   "id": "00-0036429",
+   "name": "Charlie Woerner",
+   "pos": "TE",
+   "team": "ATL",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 58,
+   "t": "At least 58% of snaps in Wk 14.",
+   "f": [
+    "F4",
+    "F14"
+   ],
+   "facts": [
+    "Snap %: 61% over his last 3 games (wks 10, 12, 13), 58% season.",
+    "Coach Kevin Stefanski (2026-11-29, role, signal up): Woerner and the tight ends will play a larger role while the WR group is injured, including formations with Woerner under center."
+   ]
+  },
+  {
+   "id": "00-0036442",
+   "name": "Joe Burrow",
+   "pos": "QB",
+   "team": "CIN",
+   "metric": "pass_att",
+   "op": ">=",
+   "value": 34,
+   "t": "At least 34 pass attempts in Wk 14.",
+   "f": [
+    "F6"
+   ],
+   "facts": [
+    "Pass attempts per game: 35.0 over his last 3 games (wks 11, 12, 13), 37.1 season."
+   ]
+  },
+  {
+   "id": "00-0036463",
+   "name": "Chris Blair",
+   "pos": "WR",
+   "team": "ATL",
+   "metric": "ppr",
+   "op": "<=",
+   "value": 2.5,
+   "t": "At most 2.5 PPR points in Wk 14.",
+   "f": [
+    "F10",
+    "F2"
+   ],
+   "facts": [
+    "PPR points per game: 2.5 over his last 3 games (wks 9, 10, 13), 1.2 season.",
+    "Our Wk 14 projection: 2.4 PPR, 118th among WRs."
+   ]
+  },
+  {
+   "id": "00-0036550",
+   "name": "Rashod Bateman",
+   "pos": "WR",
+   "team": "BAL",
+   "metric": "rec_yds",
+   "op": "<=",
+   "value": 36,
+   "t": "At most 36 receiving yards in Wk 14.",
+   "f": [
+    "F8"
+   ],
+   "facts": [
+    "Receiving yards per game: 36.3 over his last 3 games (wks 10, 11, 12), 33.6 season."
+   ]
+  },
+  {
+   "id": "00-0036554",
+   "name": "Nico Collins",
+   "pos": "WR",
+   "team": "HOU",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 85,
+   "t": "At least 85% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 88% over his last 3 games (wks 11, 12, 13), 77% season."
+   ]
+  },
+  {
+   "id": "00-0036555",
+   "name": "Chuba Hubbard",
+   "pos": "RB",
+   "team": "CAR",
+   "metric": "carries",
+   "op": ">=",
+   "value": 19,
+   "t": "At least 19 carries in Wk 14.",
+   "f": [
+    "F5",
+    "F17",
+    "F18"
+   ],
+   "facts": [
+    "Carries per game: 21.0 over his last 3 games (wks 11, 12, 13), 18.7 season.",
+    "Coach Dave Canales (2026-12-04, usage, signal up): Remains the lead back, and the other backs' roles will grow only gradually around him.",
+    "Coach Dave Canales (2026-12-01, usage, signal watch): Hubbard will remain a featured part of the offense even as Brooks is integrated, with both backs used together."
+   ]
+  },
+  {
+   "id": "00-0036613",
+   "name": "Jaylen Waddle",
+   "pos": "WR",
+   "team": "DEN",
+   "metric": "targets",
+   "op": ">=",
+   "value": 6,
+   "t": "At least 6 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F13"
+   ],
+   "facts": [
+    "Targets per game: 6.3 over his last 3 games (wks 11, 12, 13), 5.9 season.",
+    "Wk 14: at NYJ, DEN implied team total 22.8 points (Vegas); NYJ allows the 28th-most PPR points per game to WRs."
+   ]
+  },
+  {
+   "id": "00-0036626",
+   "name": "Dyami Brown",
+   "pos": "WR",
+   "team": "WAS",
+   "metric": "rec_yds",
+   "op": "<=",
+   "value": 14,
+   "t": "At most 14 receiving yards in Wk 14.",
+   "f": [
+    "F8"
+   ],
+   "facts": [
+    "Receiving yards per game: 13.7 over his last 3 games (wks 6, 8, 13), 16.1 season."
+   ]
+  },
+  {
+   "id": "00-0036630",
+   "name": "Tylan Wallace",
+   "pos": "WR",
+   "team": "CLE",
+   "metric": "targets",
+   "op": "<=",
+   "value": 2.7,
+   "t": "At most 2.7 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 2.7 over his last 3 games (wks 10, 12, 13), 1.6 season."
+   ]
+  },
+  {
+   "id": "00-0036637",
+   "name": "Noah Gray",
+   "pos": "TE",
+   "team": "KC",
+   "metric": "targets",
+   "op": "<=",
+   "value": 4,
+   "t": "At most 4 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 3.7 over his last 3 games (wks 11, 12, 13), 2.6 season."
+   ]
+  },
+  {
+   "id": "00-0036754",
+   "name": "Brock Wright",
+   "pos": "TE",
+   "team": "DET",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 52,
+   "t": "At least 52% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 56% over his last 3 games (wks 11, 12, 13), 51% season."
+   ]
+  },
+  {
+   "id": "00-0036849",
+   "name": "Tutu Atwell",
+   "pos": "WR",
+   "team": "LA",
+   "metric": "rec_yds",
+   "op": "<=",
+   "value": 20,
+   "t": "At most 20 receiving yards in Wk 14.",
+   "f": [
+    "F9",
+    "F2"
+   ],
+   "facts": [
+    "Receiving yards per game: 19.3 over his last 3 games (wks 9, 10, 13), 20.1 season.",
+    "Our Wk 14 projection: 3.0 PPR, 109th among WRs."
+   ]
+  },
+  {
+   "id": "00-0036875",
+   "name": "Rhamondre Stevenson",
+   "pos": "RB",
+   "team": "NE",
+   "metric": "carries",
+   "op": ">=",
+   "value": 13,
+   "t": "At least 13 carries in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Carries per game: 13.7 over his last 3 games (wks 10, 12, 13), 11.9 season."
+   ]
+  },
+  {
+   "id": "00-0036887",
+   "name": "Luke Farrell",
+   "pos": "TE",
+   "team": "SF",
+   "metric": "rec_yds",
+   "op": "<=",
+   "value": 10,
+   "t": "At most 10 receiving yards in Wk 14.",
+   "f": [
+    "F8"
+   ],
+   "facts": [
+    "Receiving yards per game: 10.0 over his last 3 games (wks 11, 12, 13), 5.7 season."
+   ]
+  },
+  {
+   "id": "00-0036894",
+   "name": "Pat Freiermuth",
+   "pos": "TE",
+   "team": "PIT",
+   "metric": "targets",
+   "op": ">=",
+   "value": 4,
+   "t": "At least 4 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F13"
+   ],
+   "facts": [
+    "Targets per game: 4.0 over his last 3 games (wks 11, 12, 13), 4.2 season.",
+    "Wk 14: at JAX, PIT implied team total 16.5 points (Vegas); JAX allows the 32nd-most PPR points per game to TEs."
+   ]
+  },
+  {
+   "id": "00-0036900",
+   "name": "Ja'Marr Chase",
+   "pos": "WR",
+   "team": "CIN",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 85,
+   "t": "At least 85% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 89% over his last 3 games (wks 11, 12, 13), 84% season."
+   ]
+  },
+  {
+   "id": "00-0036912",
+   "name": "DeVonta Smith",
+   "pos": "WR",
+   "team": "PHI",
+   "metric": "targets",
+   "op": ">=",
+   "value": 10.5,
+   "t": "At least 10.5 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F6"
+   ],
+   "facts": [
+    "Targets per game: 11.3 over his last 3 games (wks 11, 12, 13), 10.7 season.",
+    "Target share: 45% over his last 3 games (wks 11, 12, 13), 38% season."
+   ]
+  },
+  {
+   "id": "00-0036963",
+   "name": "Amon-Ra St. Brown",
+   "pos": "WR",
+   "team": "DET",
+   "metric": "targets",
+   "op": ">=",
+   "value": 8,
+   "t": "At least 8 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F13"
+   ],
+   "facts": [
+    "Targets per game: 8.3 over his last 3 games (wks 11, 12, 13), 9.7 season.",
+    "Wk 14: vs TEN, DET implied team total 31.0 points (Vegas); TEN allows the 1st-most PPR points per game to WRs."
+   ]
+  },
+  {
+   "id": "00-0036970",
+   "name": "Kyle Pitts",
+   "pos": "TE",
+   "team": "ATL",
+   "metric": "targets",
+   "op": ">=",
+   "value": 5,
+   "t": "At least 5 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 5.3 over his last 3 games (wks 10, 12, 13), 4.4 season."
+   ]
+  },
+  {
+   "id": "00-0036971",
+   "name": "Trevor Lawrence",
+   "pos": "QB",
+   "team": "JAX",
+   "metric": "pass_att",
+   "op": ">=",
+   "value": 36,
+   "t": "At least 36 pass attempts in Wk 14.",
+   "f": [
+    "F5",
+    "F17"
+   ],
+   "facts": [
+    "Pass attempts per game: 38.7 over his last 3 games (wks 11, 12, 13), 31.2 season.",
+    "Coach Liam Coen (2026-12-06, role, signal watch): Lawrence remains the franchise quarterback and the offense will keep leaning on him while key weapons are out."
+   ]
+  },
+  {
+   "id": "00-0036973",
+   "name": "Travis Etienne",
+   "pos": "RB",
+   "team": "NO",
+   "metric": "carries",
+   "op": ">=",
+   "value": 14,
+   "t": "At least 14 carries in Wk 14.",
+   "f": [
+    "F5",
+    "F15"
+   ],
+   "facts": [
+    "Carries per game: 15.3 over his last 3 games (wks 11, 12, 13), 12.0 season.",
+    "Wk 14: at CAR, NO implied team total 20.0 points (Vegas); CAR allows the 1st-most PPR points per game to RBs."
+   ]
+  },
+  {
+   "id": "00-0036980",
+   "name": "Elijah Moore",
+   "pos": "WR",
+   "team": "PHI",
+   "metric": "ppr",
+   "op": "<=",
+   "value": 4.5,
+   "t": "At most 4.5 PPR points in Wk 14.",
+   "f": [
+    "F10",
+    "F2"
+   ],
+   "facts": [
+    "PPR points per game: 4.3 over his last 3 games (wks 7, 9, 12), 3.6 season.",
+    "Our Wk 14 projection: 4.1 PPR, 93rd among WRs."
+   ]
+  },
+  {
+   "id": "00-0037005",
+   "name": "Tommy Tremble",
+   "pos": "TE",
+   "team": "CAR",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 75,
+   "t": "At least 75% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 80% over his last 3 games (wks 11, 12, 13), 64% season."
+   ]
+  },
+  {
+   "id": "00-0037085",
+   "name": "Tyler Badie",
+   "pos": "RB",
+   "team": "DEN",
+   "metric": "carries",
+   "op": "<=",
+   "value": 3,
+   "t": "At most 3 carries in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Carries per game: 3.3 over his last 3 games (wks 6, 12, 13), 2.1 season."
+   ]
+  },
+  {
+   "id": "00-0037091",
+   "name": "Bo Melton",
+   "pos": "WR",
+   "team": "GB",
+   "metric": "ppr",
+   "op": "<=",
+   "value": 4.3,
+   "t": "At most 4.3 PPR points in Wk 14.",
+   "f": [
+    "F10",
+    "F2"
+   ],
+   "facts": [
+    "PPR points per game: 4.3 over his last 3 games (wks 10, 12, 13), 1.8 season.",
+    "Our Wk 14 projection: 2.6 PPR, 113th among WRs."
+   ]
+  },
+  {
+   "id": "00-0037228",
+   "name": "Jaylen Warren",
+   "pos": "RB",
+   "team": "PIT",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 68,
+   "t": "At least 68% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 71% over his last 3 games (wks 11, 12, 13), 69% season."
+   ]
+  },
+  {
+   "id": "00-0037238",
+   "name": "Drake London",
+   "pos": "WR",
+   "team": "ATL",
+   "metric": "targets",
+   "op": ">=",
+   "value": 10,
+   "t": "At least 10 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F6"
+   ],
+   "facts": [
+    "Targets per game: 11.0 over his last 3 games (wks 10, 12, 13), 8.3 season.",
+    "Target share: 35% over his last 3 games (wks 10, 12, 13), 29% season."
+   ]
+  },
+  {
+   "id": "00-0037239",
+   "name": "Chris Olave",
+   "pos": "WR",
+   "team": "NO",
+   "metric": "targets",
+   "op": ">=",
+   "value": 10,
+   "t": "At least 10 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F6"
+   ],
+   "facts": [
+    "Targets per game: 11.0 over his last 3 games (wks 11, 12, 13), 10.0 season.",
+    "Target share: 33% over his last 3 games (wks 11, 12, 13), 28% season."
+   ]
+  },
+  {
+   "id": "00-0037240",
+   "name": "Jameson Williams",
+   "pos": "WR",
+   "team": "DET",
+   "metric": "rec_yds",
+   "op": ">=",
+   "value": 60,
+   "t": "At least 60 receiving yards in Wk 14.",
+   "f": [
+    "F8",
+    "F13"
+   ],
+   "facts": [
+    "Receiving yards per game: 63.0 over his last 3 games (wks 11, 12, 13), 58.9 season.",
+    "Wk 14: vs TEN, DET implied team total 31.0 points (Vegas); TEN allows the 1st-most PPR points per game to WRs."
+   ]
+  },
+  {
+   "id": "00-0037248",
+   "name": "James Cook",
+   "pos": "RB",
+   "team": "BUF",
+   "metric": "carries",
+   "op": ">=",
+   "value": 21,
+   "t": "At least 21 carries in Wk 14.",
+   "f": [
+    "F5",
+    "F15"
+   ],
+   "facts": [
+    "Carries per game: 23.0 over his last 3 games (wks 11, 12, 13), 21.3 season.",
+    "Wk 14: at GB, BUF implied team total 26.0 points (Vegas); GB allows the 3rd-most PPR points per game to RBs."
+   ]
+  },
+  {
+   "id": "00-0037252",
+   "name": "Greg Dulcich",
+   "pos": "TE",
+   "team": "MIA",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 60,
+   "t": "At least 60% of snaps in Wk 14.",
+   "f": [
+    "F4",
+    "F14"
+   ],
+   "facts": [
+    "Snap %: 63% over his last 3 games (wks 11, 12, 13), 67% season.",
+    "Coach Jeff Hafley (2026-12-04, role, signal up): Dulcich will keep his role and snaps at tight end; younger tight ends will get more reps without taking snaps from him."
+   ]
+  },
+  {
+   "id": "00-0037256",
+   "name": "Rachaad White",
+   "pos": "RB",
+   "team": "WAS",
+   "metric": "snap_pct",
+   "op": "<=",
+   "value": 20,
+   "t": "At most 20% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 19% over his last 3 games (wks 11, 12, 13), 43% season."
+   ]
+  },
+  {
+   "id": "00-0037261",
+   "name": "Khalil Shakir",
+   "pos": "WR",
+   "team": "BUF",
+   "metric": "receptions",
+   "op": ">=",
+   "value": 4,
+   "t": "At least 4 catches in Wk 14.",
+   "f": [
+    "F7"
+   ],
+   "facts": [
+    "Catches per game: 4.3 over his last 3 games (wks 11, 12, 13), 3.8 season."
+   ]
+  },
+  {
+   "id": "00-0037291",
+   "name": "Jalen Nailor",
+   "pos": "WR",
+   "team": "LV",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 75,
+   "t": "At least 75% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 81% over his last 3 games (wks 9, 10, 11), 67% season."
+   ]
+  },
+  {
+   "id": "00-0037525",
+   "name": "Jordan Mason",
+   "pos": "RB",
+   "team": "MIN",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 45,
+   "t": "At least 45% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 47% over his last 3 games (wks 11, 12, 13), 47% season."
+   ]
+  },
+  {
+   "id": "00-0037545",
+   "name": "Rashid Shaheed",
+   "pos": "WR",
+   "team": "SEA",
+   "metric": "rec_yds",
+   "op": "<=",
+   "value": 10,
+   "t": "At most 10 receiving yards in Wk 14.",
+   "f": [
+    "F8"
+   ],
+   "facts": [
+    "Receiving yards per game: 10.0 over his last 3 games (wks 10, 12, 13), 19.3 season."
+   ]
+  },
+  {
+   "id": "00-0037614",
+   "name": "John Metchie III",
+   "pos": "WR",
+   "team": "CAR",
+   "metric": "targets",
+   "op": "<=",
+   "value": 2,
+   "t": "At most 2 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 2.0 over his last 3 games (wks 11, 12, 13), 2.6 season."
+   ]
+  },
+  {
+   "id": "00-0037740",
+   "name": "Garrett Wilson",
+   "pos": "WR",
+   "team": "NYJ",
+   "metric": "targets",
+   "op": ">=",
+   "value": 7.5,
+   "t": "At least 7.5 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 8.0 over his last 3 games (wks 10, 11, 12), 7.9 season."
+   ]
+  },
+  {
+   "id": "00-0037741",
+   "name": "Jahan Dotson",
+   "pos": "WR",
+   "team": "ATL",
+   "metric": "targets",
+   "op": "<=",
+   "value": 4,
+   "t": "At most 4 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F13"
+   ],
+   "facts": [
+    "Targets per game: 4.3 over his last 3 games (wks 8, 9, 10), 3.8 season.",
+    "Wk 14: at CLE, ATL implied team total 16.0 points (Vegas); CLE allows the 25th-most PPR points per game to WRs."
+   ]
+  },
+  {
+   "id": "00-0037742",
+   "name": "Treylon Burks",
+   "pos": "WR",
+   "team": "WAS",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 65,
+   "t": "At least 65% of snaps in Wk 14.",
+   "f": [
+    "F4",
+    "F14"
+   ],
+   "facts": [
+    "Snap %: 69% over his last 3 games (wks 11, 12, 13), 59% season.",
+    "Coach Dan Quinn (2026-12-04, injury, signal up): Will be a normal, healthy participant in the game plan against his former team after a full week of practice."
+   ]
+  },
+  {
+   "id": "00-0037745",
+   "name": "Velus Jones Jr.",
+   "pos": "RB",
+   "team": "SEA",
+   "metric": "carries",
+   "op": "<=",
+   "value": 3,
+   "t": "At most 3 carries in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Carries per game: 3.0 over his last 3 games (wks 6, 7, 13), 2.2 season."
+   ]
+  },
+  {
+   "id": "00-0037809",
+   "name": "Chig Okonkwo",
+   "pos": "TE",
+   "team": "WAS",
+   "metric": "targets",
+   "op": ">=",
+   "value": 5.5,
+   "t": "At least 5.5 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F14"
+   ],
+   "facts": [
+    "Targets per game: 6.0 over his last 3 games (wks 11, 12, 13), 5.7 season.",
+    "Coach Dan Quinn (2026-12-04, usage, signal up): Will be used flexed out in 12 personnel because of the thin receiver group."
+   ]
+  },
+  {
+   "id": "00-0037816",
+   "name": "Romeo Doubs",
+   "pos": "WR",
+   "team": "NE",
+   "metric": "targets",
+   "op": "<=",
+   "value": 2,
+   "t": "At most 2 targets in Wk 14.",
+   "f": [
+    "F6",
+    "F7"
+   ],
+   "facts": [
+    "Targets per game: 2.0 over his last 3 games (wks 5, 6, 13), 3.7 season.",
+    "Target share: 7% over his last 3 games (wks 5, 6, 13), 13% season."
+   ]
+  },
+  {
+   "id": "00-0037834",
+   "name": "Brock Purdy",
+   "pos": "QB",
+   "team": "SF",
+   "metric": "pass_att",
+   "op": ">=",
+   "value": 28,
+   "t": "At least 28 pass attempts in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Pass attempts per game: 29.3 over his last 3 games (wks 10, 11, 13), 29.5 season."
+   ]
+  },
+  {
+   "id": "00-0037838",
+   "name": "Isaiah Likely",
+   "pos": "TE",
+   "team": "NYG",
+   "metric": "targets",
+   "op": ">=",
+   "value": 5,
+   "t": "At least 5 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 5.3 over his last 3 games (wks 11, 12, 13), 8.0 season."
+   ]
+  },
+  {
+   "id": "00-0037840",
+   "name": "Kyren Williams",
+   "pos": "RB",
+   "team": "LA",
+   "metric": "snap_pct",
+   "op": "<=",
+   "value": 55,
+   "t": "At most 55% of snaps in Wk 14.",
+   "f": [
+    "F4",
+    "F18"
+   ],
+   "facts": [
+    "Snap %: 52% over his last 3 games (wks 10, 12, 13), 63% season.",
+    "Coach Sean McVay (2026-12-07, injury, signal down): Will keep playing through the toe injury with a managed workload."
+   ]
+  },
+  {
+   "id": "00-0038046",
+   "name": "Charlie Kolar",
+   "pos": "TE",
+   "team": "LAC",
+   "metric": "rec_yds",
+   "op": "<=",
+   "value": 5,
+   "t": "At most 5 receiving yards in Wk 14.",
+   "f": [
+    "F8"
+   ],
+   "facts": [
+    "Receiving yards per game: 4.7 over his last 3 games (wks 11, 12, 13), 15.9 season."
+   ]
+  },
+  {
+   "id": "00-0038115",
+   "name": "Daniel Bellinger",
+   "pos": "TE",
+   "team": "TEN",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 47,
+   "t": "At least 47% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 50% over his last 3 games (wks 11, 12, 13), 45% season."
+   ]
+  },
+  {
+   "id": "00-0038120",
+   "name": "Breece Hall",
+   "pos": "RB",
+   "team": "NYJ",
+   "metric": "carries",
+   "op": ">=",
+   "value": 13,
+   "t": "At least 13 carries in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Carries per game: 14.0 over his last 3 games (wks 10, 11, 12), 15.4 season."
+   ]
+  },
+  {
+   "id": "00-0038124",
+   "name": "Christian Watson",
+   "pos": "WR",
+   "team": "GB",
+   "metric": "targets",
+   "op": ">=",
+   "value": 5,
+   "t": "At least 5 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 5.3 over his last 3 games (wks 10, 12, 13), 7.5 season."
+   ]
+  },
+  {
+   "id": "00-0038129",
+   "name": "Cade Otton",
+   "pos": "TE",
+   "team": "TB",
+   "metric": "targets",
+   "op": ">=",
+   "value": 5,
+   "t": "At least 5 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 5.0 over his last 3 games (wks 11, 12, 13), 4.8 season."
+   ]
+  },
+  {
+   "id": "00-0038134",
+   "name": "Kenneth Walker III",
+   "pos": "RB",
+   "team": "KC",
+   "metric": "carries",
+   "op": ">=",
+   "value": 18,
+   "t": "At least 18 carries in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Carries per game: 19.7 over his last 3 games (wks 8, 9, 13), 19.9 season."
+   ]
+  },
+  {
+   "id": "00-0038359",
+   "name": "Xavier Smith",
+   "pos": "WR",
+   "team": "LA",
+   "metric": "ppr",
+   "op": "<=",
+   "value": 5,
+   "t": "At most 5 PPR points in Wk 14.",
+   "f": [
+    "F10",
+    "F2"
+   ],
+   "facts": [
+    "PPR points per game: 4.9 over his last 3 games (wks 10, 12, 13), 2.5 season.",
+    "Our Wk 14 projection: 2.4 PPR, 118th among WRs."
+   ]
+  },
+  {
+   "id": "00-0038476",
+   "name": "Tommy DeVito",
+   "pos": "QB",
+   "team": "NE",
+   "metric": "pass_att",
+   "op": ">=",
+   "value": 22,
+   "t": "At least 22 pass attempts in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Pass attempts per game: 23.7 over his last 3 games (wks 10, 12, 13), 15.8 season."
+   ]
+  },
+  {
+   "id": "00-0038496",
+   "name": "Xavier Gipson",
+   "pos": "WR",
+   "team": "NYG",
+   "metric": "ppr",
+   "op": "<=",
+   "value": 6.9,
+   "t": "At most 6.9 PPR points in Wk 14.",
+   "f": [
+    "F10",
+    "F2"
+   ],
+   "facts": [
+    "PPR points per game: 6.9 over his last 3 games (wks 11, 12, 13), 6.9 season.",
+    "Our Wk 14 projection: 2.3 PPR, 121st among WRs."
+   ]
+  },
+  {
+   "id": "00-0038542",
+   "name": "Bijan Robinson",
+   "pos": "RB",
+   "team": "ATL",
+   "metric": "carries",
+   "op": ">=",
+   "value": 18,
+   "t": "At least 18 carries in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Carries per game: 19.3 over his last 3 games (wks 10, 12, 13), 18.9 season."
+   ]
+  },
+  {
+   "id": "00-0038543",
+   "name": "Jaxon Smith-Njigba",
+   "pos": "WR",
+   "team": "SEA",
+   "metric": "targets",
+   "op": ">=",
+   "value": 7,
+   "t": "At least 7 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 7.0 over his last 3 games (wks 10, 12, 13), 10.0 season."
+   ]
+  },
+  {
+   "id": "00-0038544",
+   "name": "Quentin Johnston",
+   "pos": "WR",
+   "team": "LAC",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 72,
+   "t": "At least 72% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 75% over his last 3 games (wks 11, 12, 13), 79% season."
+   ]
+  },
+  {
+   "id": "00-0038558",
+   "name": "Darnell Washington",
+   "pos": "TE",
+   "team": "PIT",
+   "metric": "targets",
+   "op": ">=",
+   "value": 2.5,
+   "t": "At least 2.5 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F14"
+   ],
+   "facts": [
+    "Targets per game: 2.7 over his last 3 games (wks 10, 11, 13), 3.3 season.",
+    "Coach Mike McCarthy (2026-12-07, usage, signal up): The staff plans to get Washington more touches on the sideline."
+   ]
+  },
+  {
+   "id": "00-0038563",
+   "name": "Tre Tucker",
+   "pos": "WR",
+   "team": "LV",
+   "metric": "targets",
+   "op": "<=",
+   "value": 5,
+   "t": "At most 5 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 4.7 over his last 3 games (wks 10, 11, 12), 5.8 season."
+   ]
+  },
+  {
+   "id": "00-0038597",
+   "name": "Chase Brown",
+   "pos": "RB",
+   "team": "CIN",
+   "metric": "carries",
+   "op": ">=",
+   "value": 7,
+   "t": "At least 7 carries in Wk 14.",
+   "f": [
+    "F5",
+    "F16"
+   ],
+   "facts": [
+    "Carries per game: 7.3 over his last 3 games (wks 11, 12, 13), 11.2 season.",
+    "Coach Zac Taylor (2026-12-07, usage, signal watch): Brown will keep getting involved through scheme-designed pass-game touches, with a few more runs possible, though no clear increase in rushing volume was promised."
+   ]
+  },
+  {
+   "id": "00-0038608",
+   "name": "Kayshon Boutte",
+   "pos": "WR",
+   "team": "HOU",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 50,
+   "t": "At least 50% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 52% over his last 3 games (wks 9, 10, 11), 54% season."
+   ]
+  },
+  {
+   "id": "00-0038611",
+   "name": "Chris Rodriguez Jr.",
+   "pos": "RB",
+   "team": "JAX",
+   "metric": "carries",
+   "op": ">=",
+   "value": 7,
+   "t": "At least 7 carries in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Carries per game: 7.7 over his last 3 games (wks 11, 12, 13), 6.8 season."
+   ]
+  },
+  {
+   "id": "00-0038618",
+   "name": "Xavier Hutchinson",
+   "pos": "WR",
+   "team": "HOU",
+   "metric": "targets",
+   "op": "<=",
+   "value": 4.5,
+   "t": "At most 4.5 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 4.3 over his last 3 games (wks 11, 12, 13), 5.6 season."
+   ]
+  },
+  {
+   "id": "00-0038619",
+   "name": "Andrei Iosivas",
+   "pos": "WR",
+   "team": "CIN",
+   "metric": "rec_yds",
+   "op": "<=",
+   "value": 34,
+   "t": "At most 34 receiving yards in Wk 14.",
+   "f": [
+    "F8"
+   ],
+   "facts": [
+    "Receiving yards per game: 34.3 over his last 3 games (wks 2, 12, 13), 28.8 season."
+   ]
+  },
+  {
+   "id": "00-0038621",
+   "name": "DeMario Douglas",
+   "pos": "WR",
+   "team": "NE",
+   "metric": "targets",
+   "op": ">=",
+   "value": 4,
+   "t": "At least 4 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 4.3 over his last 3 games (wks 10, 12, 13), 4.9 season."
+   ]
+  },
+  {
+   "id": "00-0038679",
+   "name": "Tyrell Shavers",
+   "pos": "WR",
+   "team": "BUF",
+   "metric": "rec_yds",
+   "op": "<=",
+   "value": 3.5,
+   "t": "At most 3.5 receiving yards in Wk 14.",
+   "f": [
+    "F8"
+   ],
+   "facts": [
+    "Receiving yards per game: 3.3 over his last 3 games (wks 11, 12, 13), 3.3 season."
+   ]
+  },
+  {
+   "id": "00-0038685",
+   "name": "Chris Brooks",
+   "pos": "RB",
+   "team": "GB",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 35,
+   "t": "At least 35% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 38% over his last 3 games (wks 10, 12, 13), 39% season."
+   ]
+  },
+  {
+   "id": "00-0038710",
+   "name": "Blake Whiteheart",
+   "pos": "TE",
+   "team": "CLE",
+   "metric": "snap_pct",
+   "op": "<=",
+   "value": 45,
+   "t": "At most 45% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 43% over his last 3 games (wks 10, 12, 13), 38% season."
+   ]
+  },
+  {
+   "id": "00-0038728",
+   "name": "Jared Wayne",
+   "pos": "WR",
+   "team": "MIA",
+   "metric": "rec_yds",
+   "op": "<=",
+   "value": 7,
+   "t": "At most 7 receiving yards in Wk 14.",
+   "f": [
+    "F8",
+    "F2"
+   ],
+   "facts": [
+    "Receiving yards per game: 6.7 over his last 3 games (wks 3, 5, 9), 13.0 season.",
+    "Our Wk 14 projection: 2.2 PPR, 122nd among WRs."
+   ]
+  },
+  {
+   "id": "00-0038783",
+   "name": "Nate Adkins",
+   "pos": "TE",
+   "team": "DEN",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 37,
+   "t": "At least 37% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 41% over his last 3 games (wks 11, 12, 13), 35% season."
+   ]
+  },
+  {
+   "id": "00-0038797",
+   "name": "Emanuel Wilson",
+   "pos": "RB",
+   "team": "SEA",
+   "metric": "carries",
+   "op": ">=",
+   "value": 16,
+   "t": "At least 16 carries in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Carries per game: 17.3 over his last 3 games (wks 6, 7, 13), 15.6 season."
+   ]
+  },
+  {
+   "id": "00-0038839",
+   "name": "Mitchell Tinsley",
+   "pos": "WR",
+   "team": "CIN",
+   "metric": "snap_pct",
+   "op": "<=",
+   "value": 25,
+   "t": "At most 25% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 24% over his last 3 games (wks 7, 9, 13), 32% season."
+   ]
+  },
+  {
+   "id": "00-0038840",
+   "name": "Brycen Tremayne",
+   "pos": "WR",
+   "team": "CAR",
+   "metric": "rec_yds",
+   "op": "<=",
+   "value": 2,
+   "t": "At most 2 receiving yards in Wk 14.",
+   "f": [
+    "F8"
+   ],
+   "facts": [
+    "Receiving yards per game: 2.0 over his last 3 games (wks 11, 12, 13), 11.0 season."
+   ]
+  },
+  {
+   "id": "00-0038896",
+   "name": "Jacob Saylors",
+   "pos": "RB",
+   "team": "DET",
+   "metric": "targets",
+   "op": "<=",
+   "value": 0,
+   "t": "At most 0 targets in Wk 14.",
+   "f": [
+    "F6"
+   ],
+   "facts": [
+    "Targets per game: 0.0 over his last 3 games (wks 11, 12, 13), 0.0 season."
+   ]
+  },
+  {
+   "id": "00-0038933",
+   "name": "Dalton Kincaid",
+   "pos": "TE",
+   "team": "BUF",
+   "metric": "targets",
+   "op": ">=",
+   "value": 4,
+   "t": "At least 4 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F13",
+    "F14"
+   ],
+   "facts": [
+    "Targets per game: 4.0 over his last 3 games (wks 10, 12, 13), 4.5 season.",
+    "Wk 14: at GB, BUF implied team total 26.0 points (Vegas); GB allows the 30th-most PPR points per game to TEs.",
+    "Coach Joe Brady (2026-12-09, usage, signal up): Kincaid will get more and more involved in the offense as he returns."
+   ]
+  },
+  {
+   "id": "00-0038976",
+   "name": "Marvin Mims Jr.",
+   "pos": "WR",
+   "team": "DEN",
+   "metric": "rec_yds",
+   "op": "<=",
+   "value": 28,
+   "t": "At most 28 receiving yards in Wk 14.",
+   "f": [
+    "F8"
+   ],
+   "facts": [
+    "Receiving yards per game: 25.7 over his last 3 games (wks 11, 12, 13), 16.9 season."
+   ]
+  },
+  {
+   "id": "00-0038977",
+   "name": "Tank Dell",
+   "pos": "WR",
+   "team": "HOU",
+   "metric": "targets",
+   "op": ">=",
+   "value": 4.5,
+   "t": "At least 4.5 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 5.0 over his last 3 games (wks 11, 12, 13), 4.8 season."
+   ]
+  },
+  {
+   "id": "00-0038994",
+   "name": "Jordan Addison",
+   "pos": "WR",
+   "team": "MIN",
+   "metric": "snap_pct",
+   "op": "<=",
+   "value": 75,
+   "t": "At most 75% of snaps in Wk 14.",
+   "f": [
+    "F4",
+    "F14"
+   ],
+   "facts": [
+    "Snap %: 78% over his last 3 games (wks 8, 9, 13), 85% season.",
+    "Coach Kevin O'Connell (2026-12-07, usage, signal watch): Addison's early-down snaps will be managed carefully while he works his way back."
+   ]
+  },
+  {
+   "id": "00-0038996",
+   "name": "Tucker Kraft",
+   "pos": "TE",
+   "team": "GB",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 90,
+   "t": "At least 90% of snaps in Wk 14.",
+   "f": [
+    "F4",
+    "F15"
+   ],
+   "facts": [
+    "Snap %: 97% over his last 3 games (wks 10, 12, 13), 86% season.",
+    "Coach Matt LaFleur (2026-11-26, role, signal watch): Kraft will keep being used in pass protection against strong defensive fronts."
+   ]
+  },
+  {
+   "id": "00-0038997",
+   "name": "Josh Downs",
+   "pos": "WR",
+   "team": "KC",
+   "metric": "targets",
+   "op": ">=",
+   "value": 6,
+   "t": "At least 6 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 6.3 over his last 3 games (wks 11, 12, 13), 6.2 season."
+   ]
+  },
+  {
+   "id": "00-0039021",
+   "name": "Roschon Johnson",
+   "pos": "RB",
+   "team": "CHI",
+   "metric": "snap_pct",
+   "op": "<=",
+   "value": 7,
+   "t": "At most 7% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 7% over his last 3 games (wks 8, 9, 13), 16% season."
+   ]
+  },
+  {
+   "id": "00-0039064",
+   "name": "Zay Flowers",
+   "pos": "WR",
+   "team": "BAL",
+   "metric": "targets",
+   "op": ">=",
+   "value": 8,
+   "t": "At least 8 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 8.3 over his last 3 games (wks 10, 11, 12), 8.1 season."
+   ]
+  },
+  {
+   "id": "00-0039065",
+   "name": "Sam LaPorta",
+   "pos": "TE",
+   "team": "DET",
+   "metric": "targets",
+   "op": ">=",
+   "value": 6,
+   "t": "At least 6 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F13"
+   ],
+   "facts": [
+    "Targets per game: 6.0 over his last 3 games (wks 11, 12, 13), 5.9 season.",
+    "Wk 14: vs TEN, DET implied team total 31.0 points (Vegas); TEN allows the 20th-most PPR points per game to TEs."
+   ]
+  },
+  {
+   "id": "00-0039066",
+   "name": "Michael Mayer",
+   "pos": "TE",
+   "team": "LV",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 70,
+   "t": "At least 70% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 75% over his last 3 games (wks 10, 11, 12), 79% season."
+   ]
+  },
+  {
+   "id": "00-0039067",
+   "name": "Rashee Rice",
+   "pos": "WR",
+   "team": "KC",
+   "metric": "targets",
+   "op": ">=",
+   "value": 6,
+   "t": "At least 6 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 6.0 over his last 3 games (wks 11, 12, 13), 6.2 season."
+   ]
+  },
+  {
+   "id": "00-0039139",
+   "name": "Jahmyr Gibbs",
+   "pos": "RB",
+   "team": "DET",
+   "metric": "ppr",
+   "op": "<=",
+   "value": 33,
+   "t": "At most 33 PPR points in Wk 14.",
+   "f": [
+    "F13",
+    "F2"
+   ],
+   "facts": [
+    "PPR points per game: 33.2 over his last 3 games (wks 11, 12, 13), 29.4 season.",
+    "Our Wk 14 projection: 17.7 PPR, 5th among RBs."
+   ]
+  },
+  {
+   "id": "00-0039150",
+   "name": "Bryce Young",
+   "pos": "QB",
+   "team": "CAR",
+   "metric": "pass_yds",
+   "op": ">=",
+   "value": 260,
+   "t": "At least 260 passing yards in Wk 14.",
+   "f": [
+    "F6"
+   ],
+   "facts": [
+    "Passing yards per game: 271.0 over his last 3 games (wks 11, 12, 13), 267.5 season."
+   ]
+  },
+  {
+   "id": "00-0039163",
+   "name": "C.J. Stroud",
+   "pos": "QB",
+   "team": "HOU",
+   "metric": "pass_att",
+   "op": ">=",
+   "value": 34,
+   "t": "At least 34 pass attempts in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Pass attempts per game: 36.0 over his last 3 games (wks 11, 12, 13), 35.7 season."
+   ]
+  },
+  {
+   "id": "00-0039164",
+   "name": "Anthony Richardson",
+   "pos": "QB",
+   "team": "IND",
+   "metric": "pass_att",
+   "op": ">=",
+   "value": 10,
+   "t": "At least 10 pass attempts in Wk 14.",
+   "f": [
+    "F5",
+    "F17"
+   ],
+   "facts": [
+    "Pass attempts per game: 9.7 over his last 3 games (wks 8, 11, 12), 9.7 season.",
+    "Coach Shane Steichen (2026-12-07, role, signal up): Richardson will start at QB for the rest of the season, with week-to-week evaluation."
+   ]
+  },
+  {
+   "id": "00-0039165",
+   "name": "Zach Charbonnet",
+   "pos": "RB",
+   "team": "SEA",
+   "metric": "carries",
+   "op": ">=",
+   "value": 18,
+   "t": "At least 18 carries in Wk 14.",
+   "f": [
+    "F5",
+    "F16"
+   ],
+   "facts": [
+    "Carries per game: 19.3 over his last 3 games (wks 10, 12, 13), 16.0 season.",
+    "Coach Mike Macdonald (2026-12-08, usage, signal up): Charbonnet remains a key part of a run-heavy offense."
+   ]
+  },
+  {
+   "id": "00-0039337",
+   "name": "Malik Nabers",
+   "pos": "WR",
+   "team": "NYG",
+   "metric": "targets",
+   "op": ">=",
+   "value": 7.5,
+   "t": "At least 7.5 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F14"
+   ],
+   "facts": [
+    "Targets per game: 8.0 over his last 3 games (wks 11, 12, 13), 9.1 season.",
+    "Coach John Harbaugh (2026-12-07, usage, signal up): The Giants will try to target Nabers more often, being intentional about getting him the ball."
+   ]
+  },
+  {
+   "id": "00-0039338",
+   "name": "Brock Bowers",
+   "pos": "TE",
+   "team": "LV",
+   "metric": "targets",
+   "op": ">=",
+   "value": 6.5,
+   "t": "At least 6.5 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F6"
+   ],
+   "facts": [
+    "Targets per game: 6.7 over his last 3 games (wks 8, 9, 10), 8.9 season.",
+    "Target share: 24% over his last 3 games (wks 8, 9, 10), 26% season."
+   ]
+  },
+  {
+   "id": "00-0039344",
+   "name": "Jonathon Brooks",
+   "pos": "RB",
+   "team": "CAR",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 20,
+   "t": "At least 20% of snaps in Wk 14.",
+   "f": [
+    "F4",
+    "F16"
+   ],
+   "facts": [
+    "Snap %: 22% over his last 3 games (wks 1, 2, 13), 22% season.",
+    "Coach Dave Canales (2026-12-04, role, signal up): Will be active Sunday at Minnesota and see a role that grows from a modest start behind Chuba Hubbard."
+   ]
+  },
+  {
+   "id": "00-0039361",
+   "name": "Bucky Irving",
+   "pos": "RB",
+   "team": "TB",
+   "metric": "carries",
+   "op": ">=",
+   "value": 19,
+   "t": "At least 19 carries in Wk 14.",
+   "f": [
+    "F5",
+    "F16"
+   ],
+   "facts": [
+    "Carries per game: 21.0 over his last 3 games (wks 11, 12, 13), 19.2 season.",
+    "Coach Todd Bowles (2026-12-09, usage, signal up): Irving will keep his heavy workload as the lead back, with no planned reduction."
+   ]
+  },
+  {
+   "id": "00-0039364",
+   "name": "Sione Vaki",
+   "pos": "RB",
+   "team": "DET",
+   "metric": "carries",
+   "op": ">=",
+   "value": 5,
+   "t": "At least 5 carries in Wk 14.",
+   "f": [
+    "F5",
+    "F15"
+   ],
+   "facts": [
+    "Carries per game: 5.3 over his last 3 games (wks 11, 12, 13), 4.3 season.",
+    "Wk 14: vs TEN, DET implied team total 31.0 points (Vegas); TEN allows the 12th-most PPR points per game to RBs."
+   ]
+  },
+  {
+   "id": "00-0039373",
+   "name": "Audric Estime",
+   "pos": "RB",
+   "team": "NO",
+   "metric": "carries",
+   "op": ">=",
+   "value": 10,
+   "t": "At least 10 carries in Wk 14.",
+   "f": [
+    "F5",
+    "F15"
+   ],
+   "facts": [
+    "Carries per game: 10.7 over his last 3 games (wks 10, 12, 13), 11.2 season.",
+    "Wk 14: at CAR, NO implied team total 20.0 points (Vegas); CAR allows the 1st-most PPR points per game to RBs."
+   ]
+  },
+  {
+   "id": "00-0039376",
+   "name": "Spencer Rattler",
+   "pos": "QB",
+   "team": "NO",
+   "metric": "pass_att",
+   "op": "<=",
+   "value": 13,
+   "t": "At most 13 pass attempts in Wk 14.",
+   "f": [
+    "F5",
+    "F16"
+   ],
+   "facts": [
+    "Pass attempts per game: 12.5 over his last 2 games (wks 12, 13), 12.5 season.",
+    "Coach Kellen Moore (2026-12-07, scheme, signal watch): The offense will keep using more under-center snaps and bigger personnel."
+   ]
+  },
+  {
+   "id": "00-0039398",
+   "name": "Joe Milton III",
+   "pos": "QB",
+   "team": "PHI",
+   "metric": "pass_yds",
+   "op": ">=",
+   "value": 200,
+   "t": "At least 200 passing yards in Wk 14.",
+   "f": [
+    "F6",
+    "F14"
+   ],
+   "facts": [
+    "Passing yards per game: 209.0 over his last 3 games (wks 11, 12, 13), 199.0 season.",
+    "Wk 14: vs IND, PHI implied team total 22.0 points (Vegas); IND allows the 9th-most PPR points per game to QBs."
+   ]
+  },
+  {
+   "id": "00-0039424",
+   "name": "Devaughn Vele",
+   "pos": "WR",
+   "team": "NO",
+   "metric": "receptions",
+   "op": ">=",
+   "value": 4,
+   "t": "At least 4 catches in Wk 14.",
+   "f": [
+    "F7",
+    "F13"
+   ],
+   "facts": [
+    "Catches per game: 4.3 over his last 3 games (wks 11, 12, 13), 4.2 season.",
+    "Wk 14: at CAR, NO implied team total 20.0 points (Vegas); CAR allows the 6th-most PPR points per game to WRs."
+   ]
+  },
+  {
+   "id": "00-0039451",
+   "name": "Isaiah Williams",
+   "pos": "WR",
+   "team": "NYJ",
+   "metric": "targets",
+   "op": "<=",
+   "value": 3,
+   "t": "At most 3 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 3.0 over his last 3 games (wks 9, 10, 12), 2.2 season."
+   ]
+  },
+  {
+   "id": "00-0039491",
+   "name": "Jalen Coker",
+   "pos": "WR",
+   "team": "CAR",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 78,
+   "t": "At least 78% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 85% over his last 3 games (wks 11, 12, 13), 76% season."
+   ]
+  },
+  {
+   "id": "00-0039732",
+   "name": "Bo Nix",
+   "pos": "QB",
+   "team": "DEN",
+   "metric": "pass_att",
+   "op": ">=",
+   "value": 32,
+   "t": "At least 32 pass attempts in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Pass attempts per game: 34.0 over his last 3 games (wks 11, 12, 13), 32.4 season."
+   ]
+  },
+  {
+   "id": "00-0039738",
+   "name": "Blake Corum",
+   "pos": "RB",
+   "team": "LA",
+   "metric": "carries",
+   "op": ">=",
+   "value": 21,
+   "t": "At least 21 carries in Wk 14.",
+   "f": [
+    "F5",
+    "F16"
+   ],
+   "facts": [
+    "Carries per game: 22.7 over his last 3 games (wks 10, 12, 13), 12.8 season.",
+    "Coach Sean McVay (2026-12-07, role, signal up): Will keep his role in the run game as he continues to improve."
+   ]
+  },
+  {
+   "id": "00-0039739",
+   "name": "Roman Wilson",
+   "pos": "WR",
+   "team": "PIT",
+   "metric": "snap_pct",
+   "op": "<=",
+   "value": 30,
+   "t": "At most 30% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 29% over his last 3 games (wks 11, 12, 13), 40% season."
+   ]
+  },
+  {
+   "id": "00-0039746",
+   "name": "Will Shipley",
+   "pos": "RB",
+   "team": "PHI",
+   "metric": "carries",
+   "op": "<=",
+   "value": 7,
+   "t": "At most 7 carries in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Carries per game: 6.7 over his last 3 games (wks 11, 12, 13), 5.0 season."
+   ]
+  },
+  {
+   "id": "00-0039792",
+   "name": "Devontez Walker",
+   "pos": "WR",
+   "team": "BAL",
+   "metric": "ppr",
+   "op": "<=",
+   "value": 6,
+   "t": "At most 6 PPR points in Wk 14.",
+   "f": [
+    "F10",
+    "F2"
+   ],
+   "facts": [
+    "PPR points per game: 5.7 over his last 3 games (wks 6, 11, 12), 4.9 season.",
+    "Our Wk 14 projection: 3.9 PPR, 98th among WRs."
+   ]
+  },
+  {
+   "id": "00-0039793",
+   "name": "AJ Barner",
+   "pos": "TE",
+   "team": "SEA",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 88,
+   "t": "At least 88% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 91% over his last 3 games (wks 10, 12, 13), 88% season."
+   ]
+  },
+  {
+   "id": "00-0039794",
+   "name": "Braelon Allen",
+   "pos": "RB",
+   "team": "NYJ",
+   "metric": "snap_pct",
+   "op": "<=",
+   "value": 50,
+   "t": "At most 50% of snaps in Wk 14.",
+   "f": [
+    "F4",
+    "F17"
+   ],
+   "facts": [
+    "Snap %: 49% over his last 3 games (wks 10, 11, 12), 63% season.",
+    "Coach Aaron Glenn (2026-11-20, usage, signal watch): Will keep getting a share of the running back touches, somewhat equal to Hall's."
+   ]
+  },
+  {
+   "id": "00-0039811",
+   "name": "MarShawn Lloyd",
+   "pos": "RB",
+   "team": "GB",
+   "metric": "snap_pct",
+   "op": "<=",
+   "value": 16,
+   "t": "At most 16% of snaps in Wk 14.",
+   "f": [
+    "F4",
+    "F16"
+   ],
+   "facts": [
+    "Snap %: 16% over his last 3 games (wks 8, 10, 12), 32% season.",
+    "Coach Matt LaFleur (2026-12-07, depth_chart, signal down): Lloyd has no guaranteed route back into the game-day rotation; the backfield is a weekly competition."
+   ]
+  },
+  {
+   "id": "00-0039816",
+   "name": "Anthony Gould",
+   "pos": "WR",
+   "team": "IND",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 55,
+   "t": "At least 55% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 59% over his last 3 games (wks 10, 11, 12), 20% season."
+   ]
+  },
+  {
+   "id": "00-0039843",
+   "name": "Qadir Ismail",
+   "pos": "TE",
+   "team": "CHI",
+   "metric": "targets",
+   "op": "<=",
+   "value": 1,
+   "t": "At most 1 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 1.0 over his last 1 game (wk 13), 1.0 season."
+   ]
+  },
+  {
+   "id": "00-0039847",
+   "name": "Theo Johnson",
+   "pos": "TE",
+   "team": "NYG",
+   "metric": "ppr",
+   "op": "<=",
+   "value": 3.3,
+   "t": "At most 3.3 PPR points in Wk 14.",
+   "f": [
+    "F10",
+    "F2"
+   ],
+   "facts": [
+    "PPR points per game: 3.3 over his last 3 games (wks 5, 10, 11), 3.3 season.",
+    "Our Wk 14 projection: 2.3 PPR, 68th among TEs."
+   ]
+  },
+  {
+   "id": "00-0039849",
+   "name": "Marvin Harrison Jr.",
+   "pos": "WR",
+   "team": "HOU",
+   "metric": "targets",
+   "op": ">=",
+   "value": 4,
+   "t": "At least 4 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F14"
+   ],
+   "facts": [
+    "Targets per game: 4.3 over his last 3 games (wks 9, 12, 13), 3.8 season.",
+    "Coach DeMeco Ryans (2026-11-30, role, signal up): Marvin Harrison Jr. is healthy and in a bigger role after making two huge plays in his return."
+   ]
+  },
+  {
+   "id": "00-0039868",
+   "name": "Troy Franklin",
+   "pos": "WR",
+   "team": "DEN",
+   "metric": "targets",
+   "op": "<=",
+   "value": 2,
+   "t": "At most 2 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 2.0 over his last 3 games (wks 11, 12, 13), 1.9 season."
+   ]
+  },
+  {
+   "id": "00-0039875",
+   "name": "Ray Davis",
+   "pos": "RB",
+   "team": "BUF",
+   "metric": "carries",
+   "op": "<=",
+   "value": 1.7,
+   "t": "At most 1.7 carries in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Carries per game: 1.7 over his last 3 games (wks 11, 12, 13), 1.9 season."
+   ]
+  },
+  {
+   "id": "00-0039890",
+   "name": "Adonai Mitchell",
+   "pos": "WR",
+   "team": "NYJ",
+   "metric": "targets",
+   "op": ">=",
+   "value": 5,
+   "t": "At least 5 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 5.0 over his last 3 games (wks 10, 11, 12), 6.1 season."
+   ]
+  },
+  {
+   "id": "00-0039893",
+   "name": "Brian Thomas Jr.",
+   "pos": "WR",
+   "team": "JAX",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 55,
+   "t": "At least 55% of snaps in Wk 14.",
+   "f": [
+    "F4",
+    "F14"
+   ],
+   "facts": [
+    "Snap %: 59% over his last 3 games (wks 11, 12, 13), 49% season.",
+    "Coach Liam Coen (2026-11-27, usage, signal up): Will need to step up as a pass catcher with Washington out."
+   ]
+  },
+  {
+   "id": "00-0039894",
+   "name": "Xavier Worthy",
+   "pos": "WR",
+   "team": "KC",
+   "metric": "targets",
+   "op": "<=",
+   "value": 4,
+   "t": "At most 4 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 3.7 over his last 3 games (wks 11, 12, 13), 5.1 season."
+   ]
+  },
+  {
+   "id": "00-0039901",
+   "name": "Keon Coleman",
+   "pos": "WR",
+   "team": "BUF",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 60,
+   "t": "At least 60% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 61% over his last 3 games (wks 10, 11, 12), 66% season."
+   ]
+  },
+  {
+   "id": "00-0039912",
+   "name": "Ben Sinnott",
+   "pos": "TE",
+   "team": "WAS",
+   "metric": "targets",
+   "op": "<=",
+   "value": 2,
+   "t": "At most 2 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 2.0 over his last 3 games (wks 5, 10, 13), 1.6 season."
+   ]
+  },
+  {
+   "id": "00-0039915",
+   "name": "Ladd McConkey",
+   "pos": "WR",
+   "team": "LAC",
+   "metric": "targets",
+   "op": ">=",
+   "value": 7,
+   "t": "At least 7 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F6"
+   ],
+   "facts": [
+    "Targets per game: 7.7 over his last 3 games (wks 11, 12, 13), 5.2 season.",
+    "Target share: 30% over his last 3 games (wks 11, 12, 13), 19% season."
+   ]
+  },
+  {
+   "id": "00-0039918",
+   "name": "Caleb Williams",
+   "pos": "QB",
+   "team": "CHI",
+   "metric": "pass_att",
+   "op": ">=",
+   "value": 32,
+   "t": "At least 32 pass attempts in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Pass attempts per game: 33.7 over his last 3 games (wks 11, 12, 13), 32.9 season."
+   ]
+  },
+  {
+   "id": "00-0039919",
+   "name": "Rome Odunze",
+   "pos": "WR",
+   "team": "CHI",
+   "metric": "targets",
+   "op": ">=",
+   "value": 6.5,
+   "t": "At least 6.5 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F6"
+   ],
+   "facts": [
+    "Targets per game: 6.7 over his last 3 games (wks 11, 12, 13), 5.9 season.",
+    "Target share: 21% over his last 3 games (wks 11, 12, 13), 18% season."
+   ]
+  },
+  {
+   "id": "00-0039923",
+   "name": "J.J. McCarthy",
+   "pos": "QB",
+   "team": "NYG",
+   "metric": "pass_att",
+   "op": ">=",
+   "value": 29,
+   "t": "At least 29 pass attempts in Wk 14.",
+   "f": [
+    "F6"
+   ],
+   "facts": [
+    "Pass attempts per game: 31.3 over his last 3 games (wks 11, 12, 13), 24.8 season."
+   ]
+  },
+  {
+   "id": "00-0040009",
+   "name": "Savion Williams",
+   "pos": "WR",
+   "team": "GB",
+   "metric": "targets",
+   "op": "<=",
+   "value": 2,
+   "t": "At most 2 targets in Wk 14.",
+   "f": [
+    "F6"
+   ],
+   "facts": [
+    "Targets per game: 2.0 over his last 3 games (wks 10, 12, 13), 2.7 season."
+   ]
+  },
+  {
+   "id": "00-0040014",
+   "name": "Kyle McCord",
+   "pos": "QB",
+   "team": "MIA",
+   "metric": "pass_att",
+   "op": "<=",
+   "value": 32,
+   "t": "At most 32 pass attempts in Wk 14.",
+   "f": [
+    "F5",
+    "F15"
+   ],
+   "facts": [
+    "Pass attempts per game: 32.7 over his last 3 games (wks 11, 12, 13), 32.5 season.",
+    "Coach Jeff Hafley (2026-12-09, depth_chart, signal watch): Will share practice reps with Malik Willis while the starting QB is decided."
+   ]
+  },
+  {
+   "id": "00-0040024",
+   "name": "Darius Cooper",
+   "pos": "WR",
+   "team": "PHI",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 76,
+   "t": "At least 76% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 82% over his last 3 games (wks 11, 12, 13), 69% season."
+   ]
+  },
+  {
+   "id": "00-0040122",
+   "name": "Ashton Jeanty",
+   "pos": "RB",
+   "team": "LV",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 70,
+   "t": "At least 70% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 73% over his last 3 games (wks 10, 11, 12), 68% season."
+   ]
+  },
+  {
+   "id": "00-0040124",
+   "name": "Tetairoa McMillan",
+   "pos": "WR",
+   "team": "CAR",
+   "metric": "targets",
+   "op": ">=",
+   "value": 8,
+   "t": "At least 8 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F6"
+   ],
+   "facts": [
+    "Targets per game: 8.3 over his last 3 games (wks 11, 12, 13), 8.6 season.",
+    "Target share: 26% over his last 3 games (wks 11, 12, 13), 25% season."
+   ]
+  },
+  {
+   "id": "00-0040128",
+   "name": "Tyler Warren",
+   "pos": "TE",
+   "team": "IND",
+   "metric": "targets",
+   "op": ">=",
+   "value": 6,
+   "t": "At least 6 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F13"
+   ],
+   "facts": [
+    "Targets per game: 5.7 over his last 3 games (wks 10, 11, 12), 7.0 season.",
+    "Wk 14: at PHI, IND implied team total 19.5 points (Vegas); PHI allows the 28th-most PPR points per game to TEs."
+   ]
+  },
+  {
+   "id": "00-0040129",
+   "name": "Emeka Egbuka",
+   "pos": "WR",
+   "team": "TB",
+   "metric": "rec_yds",
+   "op": "<=",
+   "value": 48,
+   "t": "At most 48 receiving yards in Wk 14.",
+   "f": [
+    "F8"
+   ],
+   "facts": [
+    "Receiving yards per game: 49.7 over his last 3 games (wks 11, 12, 13), 42.7 season."
+   ]
+  },
+  {
+   "id": "00-0040131",
+   "name": "Kyle Williams",
+   "pos": "WR",
+   "team": "NE",
+   "metric": "targets",
+   "op": "<=",
+   "value": 1.0,
+   "t": "At most 1 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F6"
+   ],
+   "facts": [
+    "Targets per game: 1.0 over his last 3 games (wks 10, 12, 13), 1.5 season.",
+    "Target share: 4% over his last 3 games (wks 10, 12, 13), 5% season."
+   ]
+  },
+  {
+   "id": "00-0040134",
+   "name": "Pat Bryant",
+   "pos": "WR",
+   "team": "DEN",
+   "metric": "targets",
+   "op": ">=",
+   "value": 6,
+   "t": "At least 6 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F6",
+    "F13"
+   ],
+   "facts": [
+    "Targets per game: 6.3 over his last 3 games (wks 11, 12, 13), 4.5 season.",
+    "Target share: 20% over his last 3 games (wks 11, 12, 13), 14% season.",
+    "Wk 14: at NYJ, DEN implied team total 22.8 points (Vegas); NYJ allows the 28th-most PPR points per game to WRs."
+   ]
+  },
+  {
+   "id": "00-0040142",
+   "name": "Kaleb Johnson",
+   "pos": "RB",
+   "team": "GB",
+   "metric": "carries",
+   "op": "<=",
+   "value": 7,
+   "t": "At most 7 carries in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Carries per game: 7.7 over his last 3 games (wks 10, 12, 13), 6.5 season."
+   ]
+  },
+  {
+   "id": "00-0040154",
+   "name": "Tai Felton",
+   "pos": "WR",
+   "team": "MIN",
+   "metric": "targets",
+   "op": ">=",
+   "value": 5,
+   "t": "At least 5 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F13"
+   ],
+   "facts": [
+    "Targets per game: 5.3 over his last 3 games (wks 11, 12, 13), 3.5 season.",
+    "Wk 14: at NE, MIN implied team total 22.0 points (Vegas); NE allows the 4th-most PPR points per game to WRs."
+   ]
+  },
+  {
+   "id": "00-0040162",
+   "name": "Dylan Sampson",
+   "pos": "RB",
+   "team": "CLE",
+   "metric": "targets",
+   "op": ">=",
+   "value": 4,
+   "t": "At least 4 targets in Wk 14.",
+   "f": [
+    "F6"
+   ],
+   "facts": [
+    "Targets per game: 4.3 over his last 3 games (wks 10, 12, 13), 4.3 season."
+   ]
+  },
+  {
+   "id": "00-0040170",
+   "name": "Elic Ayomanor",
+   "pos": "WR",
+   "team": "TEN",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 50,
+   "t": "At least 50% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 53% over his last 3 games (wks 11, 12, 13), 64% season."
+   ]
+  },
+  {
+   "id": "00-0040172",
+   "name": "Jordan Watkins",
+   "pos": "WR",
+   "team": "SF",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 58,
+   "t": "At least 58% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 60% over his last 3 games (wks 10, 11, 13), 62% season."
+   ]
+  },
+  {
+   "id": "00-0040184",
+   "name": "KeAndre Lambert-Smith",
+   "pos": "WR",
+   "team": "LAC",
+   "metric": "rec_yds",
+   "op": "<=",
+   "value": 27,
+   "t": "At most 27 receiving yards in Wk 14.",
+   "f": [
+    "F8"
+   ],
+   "facts": [
+    "Receiving yards per game: 24.7 over his last 3 games (wks 9, 12, 13), 21.2 season."
+   ]
+  },
+  {
+   "id": "00-0040187",
+   "name": "Mitchell Evans",
+   "pos": "TE",
+   "team": "CAR",
+   "metric": "rec_yds",
+   "op": "<=",
+   "value": 30,
+   "t": "At most 30 receiving yards in Wk 14.",
+   "f": [
+    "F8",
+    "F2"
+   ],
+   "facts": [
+    "Receiving yards per game: 30.0 over his last 3 games (wks 11, 12, 13), 19.8 season.",
+    "Our Wk 14 projection: 5.3 PPR, 41st among TEs."
+   ]
+  },
+  {
+   "id": "00-0040189",
+   "name": "Oronde Gadsden II",
+   "pos": "TE",
+   "team": "LAC",
+   "metric": "snap_pct",
+   "op": "<=",
+   "value": 24,
+   "t": "At most 24% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 22% over his last 3 games (wks 10, 12, 13), 40% season."
+   ]
+  },
+  {
+   "id": "00-0040194",
+   "name": "Jackson Hawes",
+   "pos": "TE",
+   "team": "BUF",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 41,
+   "t": "At least 41% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 45% over his last 3 games (wks 9, 10, 13), 42% season."
+   ]
+  },
+  {
+   "id": "00-0040198",
+   "name": "Ollie Gordon II",
+   "pos": "RB",
+   "team": "MIA",
+   "metric": "carries",
+   "op": "<=",
+   "value": 11,
+   "t": "At most 11 carries in Wk 14.",
+   "f": [
+    "F6",
+    "F16"
+   ],
+   "facts": [
+    "Carries per game: 11.3 over his last 3 games (wks 11, 12, 13), 14.6 season.",
+    "Wk 14: vs CHI, MIA implied team total 13.5 points (Vegas); CHI allows the 16th-most PPR points per game to RBs."
+   ]
+  },
+  {
+   "id": "00-0040215",
+   "name": "Gavin Bartholomew",
+   "pos": "TE",
+   "team": "MIN",
+   "metric": "ppr",
+   "op": "<=",
+   "value": 5,
+   "t": "At most 5 PPR points in Wk 14.",
+   "f": [
+    "F10",
+    "F2"
+   ],
+   "facts": [
+    "PPR points per game: 5.0 over his last 3 games (wks 10, 11, 13), 4.6 season.",
+    "Our Wk 14 projection: 4.8 PPR, 46th among TEs."
+   ]
+  },
+  {
+   "id": "00-0040236",
+   "name": "Kyle Monangai",
+   "pos": "RB",
+   "team": "CHI",
+   "metric": "carries",
+   "op": ">=",
+   "value": 9,
+   "t": "At least 9 carries in Wk 14.",
+   "f": [
+    "F5",
+    "F15",
+    "F16"
+   ],
+   "facts": [
+    "Carries per game: 9.3 over his last 3 games (wks 11, 12, 13), 12.6 season.",
+    "Wk 14: at MIA, CHI implied team total 30.0 points (Vegas); MIA allows the 8th-most PPR points per game to RBs.",
+    "Coach Ben Johnson (2026-12-06, usage, signal watch): The run game gets stronger late in games once Chicago has a lead."
+   ]
+  },
+  {
+   "id": "00-0040237",
+   "name": "Tez Johnson",
+   "pos": "WR",
+   "team": "TB",
+   "metric": "snap_pct",
+   "op": "<=",
+   "value": 34,
+   "t": "At most 34% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 31% over his last 3 games (wks 11, 12, 13), 40% season."
+   ]
+  },
+  {
+   "id": "00-0040238",
+   "name": "LeQuint Allen Jr.",
+   "pos": "RB",
+   "team": "JAX",
+   "metric": "snap_pct",
+   "op": "<=",
+   "value": 18,
+   "t": "At most 18% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 18% over his last 3 games (wks 10, 11, 12), 15% season."
+   ]
+  },
+  {
+   "id": "00-0040242",
+   "name": "Jacory Croskey-Merritt",
+   "pos": "RB",
+   "team": "WAS",
+   "metric": "carries",
+   "op": ">=",
+   "value": 12,
+   "t": "At least 12 carries in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Carries per game: 13.0 over his last 3 games (wks 11, 12, 13), 13.2 season."
+   ]
+  },
+  {
+   "id": "00-0040506",
+   "name": "Myles Price",
+   "pos": "WR",
+   "team": "MIN",
+   "metric": "rec_yds",
+   "op": "<=",
+   "value": 25,
+   "t": "At most 25 receiving yards in Wk 14.",
+   "f": [
+    "F9",
+    "F2"
+   ],
+   "facts": [
+    "Receiving yards per game: 25.0 over his last 3 games (wks 10, 11, 12), 9.7 season.",
+    "Our Wk 14 projection: 3.3 PPR, 105th among WRs."
+   ]
+  },
+  {
+   "id": "00-0040509",
+   "name": "Ben Yurosek",
+   "pos": "TE",
+   "team": "MIN",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 41,
+   "t": "At least 41% of snaps in Wk 14.",
+   "f": [
+    "F4",
+    "F14"
+   ],
+   "facts": [
+    "Snap %: 45% over his last 3 games (wks 9, 10, 12), 47% season.",
+    "Coach Kevin O'Connell (2026-12-02, usage, signal up): Will continue to see snaps in multi-tight-end groupings."
+   ]
+  },
+  {
+   "id": "00-0040522",
+   "name": "Xavier Restrepo",
+   "pos": "WR",
+   "team": "TEN",
+   "metric": "targets",
+   "op": ">=",
+   "value": 3,
+   "t": "At least 3 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 3.3 over his last 3 games (wks 11, 12, 13), 2.6 season."
+   ]
+  },
+  {
+   "id": "00-0040556",
+   "name": "Corey Kiner",
+   "pos": "RB",
+   "team": "NE",
+   "metric": "carries",
+   "op": "<=",
+   "value": 8,
+   "t": "At most 8 carries in Wk 14.",
+   "f": [
+    "F5",
+    "F15"
+   ],
+   "facts": [
+    "Carries per game: 7.7 over his last 3 games (wks 10, 12, 13), 6.1 season.",
+    "Wk 14: vs MIN, NE implied team total 17.5 points (Vegas); MIN allows the 28th-most PPR points per game to RBs."
+   ]
+  },
+  {
+   "id": "00-0040583",
+   "name": "Woody Marks",
+   "pos": "RB",
+   "team": "HOU",
+   "metric": "carries",
+   "op": "<=",
+   "value": 10,
+   "t": "At most 10 carries in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Carries per game: 9.7 over his last 3 games (wks 10, 12, 13), 11.3 season."
+   ]
+  },
+  {
+   "id": "00-0040584",
+   "name": "Gunnar Helm",
+   "pos": "TE",
+   "team": "TEN",
+   "metric": "targets",
+   "op": ">=",
+   "value": 2.7,
+   "t": "At least 2.7 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F13"
+   ],
+   "facts": [
+    "Targets per game: 2.7 over his last 3 games (wks 11, 12, 13), 3.5 season.",
+    "Wk 14: at DET, TEN implied team total 23.5 points (Vegas); DET allows the 1st-most PPR points per game to TEs."
+   ]
+  },
+  {
+   "id": "00-0040590",
+   "name": "Konata Mumpfield",
+   "pos": "WR",
+   "team": "LA",
+   "metric": "targets",
+   "op": ">=",
+   "value": 4,
+   "t": "At least 4 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 4.3 over his last 3 games (wks 10, 12, 13), 3.3 season."
+   ]
+  },
+  {
+   "id": "00-0040618",
+   "name": "Max Hurleman",
+   "pos": "WR",
+   "team": "PIT",
+   "metric": "ppr",
+   "op": "<=",
+   "value": 8,
+   "t": "At most 8 PPR points in Wk 14.",
+   "f": [
+    "F10",
+    "F2"
+   ],
+   "facts": [
+    "PPR points per game: 8.6 over his last 3 games (wks 11, 12, 13), 8.6 season.",
+    "Our Wk 14 projection: 5.0 PPR, 83rd among WRs."
+   ]
+  },
+  {
+   "id": "00-0040644",
+   "name": "Trevor Etienne",
+   "pos": "RB",
+   "team": "CAR",
+   "metric": "snap_pct",
+   "op": "<=",
+   "value": 8,
+   "t": "At most 8% of snaps in Wk 14.",
+   "f": [
+    "F4",
+    "F16"
+   ],
+   "facts": [
+    "Snap %: 8% over his last 3 games (wks 11, 12, 13), 12% season.",
+    "Coach Dave Canales (2026-12-04, role, signal watch): His designated-series role is still being worked out now that Brooks is back."
+   ]
+  },
+  {
+   "id": "00-0040663",
+   "name": "Harold Fannin Jr.",
+   "pos": "TE",
+   "team": "CLE",
+   "metric": "targets",
+   "op": "<=",
+   "value": 8,
+   "t": "At most 8 targets in Wk 14.",
+   "f": [
+    "F6",
+    "F14"
+   ],
+   "facts": [
+    "Targets per game: 8.3 over his last 3 games (wks 10, 12, 13), 6.5 season.",
+    "Wk 14: vs ATL, CLE implied team total 20.5 points (Vegas); ATL allows the 16th-most PPR points per game to TEs."
+   ]
+  },
+  {
+   "id": "00-0040666",
+   "name": "Omarion Hampton",
+   "pos": "RB",
+   "team": "LAC",
+   "metric": "carries",
+   "op": ">=",
+   "value": 16,
+   "t": "At least 16 carries in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Carries per game: 17.3 over his last 3 games (wks 11, 12, 13), 14.7 season."
+   ]
+  },
+  {
+   "id": "00-0040667",
+   "name": "Matthew Golden",
+   "pos": "WR",
+   "team": "GB",
+   "metric": "targets",
+   "op": ">=",
+   "value": 7,
+   "t": "At least 7 targets in Wk 14.",
+   "f": [
+    "F6"
+   ],
+   "facts": [
+    "Targets per game: 7.7 over his last 3 games (wks 10, 12, 13), 9.6 season."
+   ]
+  },
+  {
+   "id": "00-0040668",
+   "name": "Shedeur Sanders",
+   "pos": "QB",
+   "team": "CLE",
+   "metric": "pass_att",
+   "op": ">=",
+   "value": 16,
+   "t": "At least 16 pass attempts in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Pass attempts per game: 17.7 over his last 3 games (wks 9, 12, 13), 11.2 season."
+   ]
+  },
+  {
+   "id": "00-0040669",
+   "name": "Isaac TeSlaa",
+   "pos": "WR",
+   "team": "DET",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 55,
+   "t": "At least 55% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 56% over his last 3 games (wks 11, 12, 13), 59% season."
+   ]
+  },
+  {
+   "id": "00-0040676",
+   "name": "Cam Ward",
+   "pos": "QB",
+   "team": "TEN",
+   "metric": "pass_att",
+   "op": ">=",
+   "value": 28,
+   "t": "At least 28 pass attempts in Wk 14.",
+   "f": [
+    "F5",
+    "F14"
+   ],
+   "facts": [
+    "Pass attempts per game: 30.3 over his last 3 games (wks 11, 12, 13), 31.5 season.",
+    "Wk 14: at DET, TEN implied team total 23.5 points (Vegas); DET allows the 2nd-most PPR points per game to QBs."
+   ]
+  },
+  {
+   "id": "00-0040715",
+   "name": "Cam Skattebo",
+   "pos": "RB",
+   "team": "NYG",
+   "metric": "carries",
+   "op": "<=",
+   "value": 15,
+   "t": "At most 15 carries in Wk 14.",
+   "f": [
+    "F6",
+    "F16",
+    "F4"
+   ],
+   "facts": [
+    "Carries per game: 15.0 over his last 3 games (wks 10, 11, 12), 15.9 season.",
+    "Wk 14: at SEA, NYG implied team total 16.8 points (Vegas); SEA allows the 27th-most PPR points per game to RBs.",
+    "Availability: our Wk 14 projection gives him a 75% chance to play (coach: unclear (John Harbaugh 2026-12-07))."
+   ]
+  },
+  {
+   "id": "00-0040727",
+   "name": "Tre Harris",
+   "pos": "WR",
+   "team": "LAC",
+   "metric": "targets",
+   "op": ">=",
+   "value": 4,
+   "t": "At least 4 targets in Wk 14.",
+   "f": [
+    "F6",
+    "F14"
+   ],
+   "facts": [
+    "Targets per game: 4.3 over his last 3 games (wks 11, 12, 13), 4.8 season.",
+    "Wk 14: at LV, LAC implied team total 20.2 points (Vegas); LV allows the 9th-most PPR points per game to WRs."
+   ]
+  },
+  {
+   "id": "00-0040729",
+   "name": "Jack Bech",
+   "pos": "WR",
+   "team": "LV",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 60,
+   "t": "At least 60% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 63% over his last 3 games (wks 10, 11, 12), 53% season."
+   ]
+  },
+  {
+   "id": "00-0040730",
+   "name": "RJ Harvey",
+   "pos": "RB",
+   "team": "DEN",
+   "metric": "ppr",
+   "op": "<=",
+   "value": 15,
+   "t": "At most 15 PPR points in Wk 14.",
+   "f": [
+    "F12",
+    "F2"
+   ],
+   "facts": [
+    "PPR points per game: 15.4 over his last 3 games (wks 6, 7, 13), 12.1 season.",
+    "Our Wk 14 projection: 9.3 PPR, 36th among RBs."
+   ]
+  },
+  {
+   "id": "00-0040735",
+   "name": "Luther Burden III",
+   "pos": "WR",
+   "team": "CHI",
+   "metric": "targets",
+   "op": ">=",
+   "value": 5,
+   "t": "At least 5 targets in Wk 14.",
+   "f": [
+    "F6",
+    "F14"
+   ],
+   "facts": [
+    "Targets per game: 5.3 over his last 3 games (wks 11, 12, 13), 6.8 season.",
+    "Wk 14: at MIA, CHI implied team total 30.0 points (Vegas); MIA allows the 26th-most PPR points per game to WRs."
+   ]
+  },
+  {
+   "id": "00-0040736",
+   "name": "Mason Taylor",
+   "pos": "TE",
+   "team": "NYJ",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 75,
+   "t": "At least 75% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 79% over his last 3 games (wks 10, 11, 12), 67% season."
+   ]
+  },
+  {
+   "id": "00-0040784",
+   "name": "Quinshon Judkins",
+   "pos": "RB",
+   "team": "CLE",
+   "metric": "carries",
+   "op": ">=",
+   "value": 11,
+   "t": "At least 11 carries in Wk 14.",
+   "f": [
+    "F5",
+    "F15"
+   ],
+   "facts": [
+    "Carries per game: 11.3 over his last 3 games (wks 10, 12, 13), 13.6 season.",
+    "Wk 14: vs ATL, CLE implied team total 20.5 points (Vegas); ATL allows the 4th-most PPR points per game to RBs."
+   ]
+  },
+  {
+   "id": "00-0040785",
+   "name": "Dohnte Meyers",
+   "pos": "WR",
+   "team": "CIN",
+   "metric": "rec_yds",
+   "op": "<=",
+   "value": 10,
+   "t": "At most 10 receiving yards in Wk 14.",
+   "f": [
+    "F8"
+   ],
+   "facts": [
+    "Receiving yards per game: 9.7 over his last 3 games (wks 11, 12, 13), 22.6 season."
+   ]
+  },
+  {
+   "id": "00-0040867",
+   "name": "Makai Lemon",
+   "pos": "WR",
+   "team": "PHI",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 85,
+   "t": "At least 85% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 88% over his last 3 games (wks 11, 12, 13), 81% season."
+   ]
+  },
+  {
+   "id": "00-0040878",
+   "name": "Mike Washington Jr.",
+   "pos": "RB",
+   "team": "LV",
+   "metric": "carries",
+   "op": "<=",
+   "value": 9,
+   "t": "At most 9 carries in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Carries per game: 8.7 over his last 3 games (wks 10, 11, 12), 8.1 season."
+   ]
+  },
+  {
+   "id": "00-0040879",
+   "name": "Matthew Hibner",
+   "pos": "TE",
+   "team": "BAL",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 58,
+   "t": "At least 58% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 61% over his last 3 games (wks 9, 11, 12), 50% season."
+   ]
+  },
+  {
+   "id": "00-0040887",
+   "name": "Josh Cuevas",
+   "pos": "TE",
+   "team": "BAL",
+   "metric": "targets",
+   "op": "<=",
+   "value": 2,
+   "t": "At most 2 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 2.0 over his last 3 games (wks 9, 10, 11), 2.1 season."
+   ]
+  },
+  {
+   "id": "00-0040890",
+   "name": "Cyrus Allen",
+   "pos": "WR",
+   "team": "KC",
+   "metric": "targets",
+   "op": "<=",
+   "value": 3,
+   "t": "At most 3 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 3.0 over his last 3 games (wks 11, 12, 13), 2.3 season."
+   ]
+  },
+  {
+   "id": "00-0040948",
+   "name": "J. Michael Sturdivant",
+   "pos": "WR",
+   "team": "GB",
+   "metric": "ppr",
+   "op": "<=",
+   "value": 4,
+   "t": "At most 4 PPR points in Wk 14.",
+   "f": [
+    "F10",
+    "F2"
+   ],
+   "facts": [
+    "PPR points per game: 3.9 over his last 3 games (wks 10, 12, 13), 1.8 season.",
+    "Our Wk 14 projection: 2.5 PPR, 115th among WRs."
+   ]
+  },
+  {
+   "id": "00-0040959",
+   "name": "Jaydn Ott",
+   "pos": "RB",
+   "team": "KC",
+   "metric": "rush_yds",
+   "op": "<=",
+   "value": 10,
+   "t": "At most 10 rushing yards in Wk 14.",
+   "f": [
+    "F9"
+   ],
+   "facts": [
+    "Rushing yards per game: 10.3 over his last 3 games (wks 9, 11, 12), 7.8 season."
+   ]
+  },
+  {
+   "id": "00-0041013",
+   "name": "Emmett Johnson",
+   "pos": "RB",
+   "team": "KC",
+   "metric": "carries",
+   "op": ">=",
+   "value": 13,
+   "t": "At least 13 carries in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Carries per game: 13.7 over his last 3 games (wks 11, 12, 13), 7.4 season."
+   ]
+  },
+  {
+   "id": "00-0041029",
+   "name": "Jordyn Tyson",
+   "pos": "WR",
+   "team": "NO",
+   "metric": "targets",
+   "op": ">=",
+   "value": 4,
+   "t": "At least 4 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F13"
+   ],
+   "facts": [
+    "Targets per game: 3.7 over his last 3 games (wks 11, 12, 13), 5.8 season.",
+    "Wk 14: at CAR, NO implied team total 20.0 points (Vegas); CAR allows the 6th-most PPR points per game to WRs."
+   ]
+  },
+  {
+   "id": "00-0041032",
+   "name": "Kenyon Sadiq",
+   "pos": "TE",
+   "team": "NYJ",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 48,
+   "t": "At least 48% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 50% over his last 3 games (wks 10, 11, 12), 46% season."
+   ]
+  },
+  {
+   "id": "00-0041037",
+   "name": "Denzel Boston",
+   "pos": "WR",
+   "team": "CLE",
+   "metric": "targets",
+   "op": ">=",
+   "value": 3,
+   "t": "At least 3 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 3.3 over his last 3 games (wks 9, 10, 13), 5.7 season."
+   ]
+  },
+  {
+   "id": "00-0041042",
+   "name": "Malachi Fields",
+   "pos": "WR",
+   "team": "NYG",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 80,
+   "t": "At least 80% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 86% over his last 3 games (wks 11, 12, 13), 80% season."
+   ]
+  },
+  {
+   "id": "00-0041048",
+   "name": "Ted Hurst III",
+   "pos": "WR",
+   "team": "TB",
+   "metric": "targets",
+   "op": ">=",
+   "value": 5,
+   "t": "At least 5 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 5.3 over his last 3 games (wks 11, 12, 13), 3.7 season."
+   ]
+  },
+  {
+   "id": "00-0041051",
+   "name": "Zavion Thomas",
+   "pos": "WR",
+   "team": "CHI",
+   "metric": "ppr",
+   "op": "<=",
+   "value": 8,
+   "t": "At most 8 PPR points in Wk 14.",
+   "f": [
+    "F10",
+    "F2"
+   ],
+   "facts": [
+    "PPR points per game: 7.5 over his last 3 games (wks 11, 12, 13), 3.3 season.",
+    "Our Wk 14 projection: 4.4 PPR, 89th among WRs."
+   ]
+  },
+  {
+   "id": "00-0041052",
+   "name": "Kaelon Black",
+   "pos": "RB",
+   "team": "SF",
+   "metric": "snap_pct",
+   "op": "<=",
+   "value": 24,
+   "t": "At most 24% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 22% over his last 3 games (wks 11, 12, 13), 28% season."
+   ]
+  },
+  {
+   "id": "00-0041069",
+   "name": "Colbie Young",
+   "pos": "WR",
+   "team": "CIN",
+   "metric": "targets",
+   "op": ">=",
+   "value": 2,
+   "t": "At least 2 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 2.0 over his last 3 games (wks 11, 12, 13), 1.6 season."
+   ]
+  },
+  {
+   "id": "00-0041100",
+   "name": "Josh Cameron",
+   "pos": "WR",
+   "team": "JAX",
+   "metric": "targets",
+   "op": ">=",
+   "value": 6,
+   "t": "At least 6 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F14"
+   ],
+   "facts": [
+    "Targets per game: 6.3 over his last 3 games (wks 11, 12, 13), 3.0 season.",
+    "Coach Liam Coen (2026-11-29, role, signal up): Cameron will keep a bigger receiving role while Parker Washington is out."
+   ]
+  },
+  {
+   "id": "00-0041116",
+   "name": "Jack Endries",
+   "pos": "TE",
+   "team": "CIN",
+   "metric": "targets",
+   "op": ">=",
+   "value": 3,
+   "t": "At least 3 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F13"
+   ],
+   "facts": [
+    "Targets per game: 3.0 over his last 3 games (wks 11, 12, 13), 2.2 season.",
+    "Wk 14: vs KC, CIN implied team total 22.5 points (Vegas); KC allows the 6th-most PPR points per game to TEs."
+   ]
+  },
+  {
+   "id": "00-0041125",
+   "name": "Seth McGowan",
+   "pos": "RB",
+   "team": "IND",
+   "metric": "carries",
+   "op": "<=",
+   "value": 7,
+   "t": "At most 7 carries in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Carries per game: 7.0 over his last 3 games (wks 9, 10, 11), 5.3 season."
+   ]
+  },
+  {
+   "id": "00-0041132",
+   "name": "Deion Burks",
+   "pos": "WR",
+   "team": "IND",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 60,
+   "t": "At least 60% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 62% over his last 3 games (wks 10, 11, 12), 31% season."
+   ]
+  },
+  {
+   "id": "00-0041326",
+   "name": "CJ Donaldson",
+   "pos": "RB",
+   "team": "NO",
+   "metric": "carries",
+   "op": "<=",
+   "value": 3.5,
+   "t": "At most 3.5 carries in Wk 14.",
+   "f": [
+    "F6",
+    "F4"
+   ],
+   "facts": [
+    "Carries per game: 3.7 over his last 3 games (wks 5, 6, 11), 2.6 season.",
+    "Availability: our Wk 14 projection gives him a 75% chance to play (coach: unclear (Kellen Moore 2026-12-09))."
+   ]
+  },
+  {
+   "id": "00-0041395",
+   "name": "Eli Raridon",
+   "pos": "TE",
+   "team": "NE",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 58,
+   "t": "At least 58% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 62% over his last 3 games (wks 10, 12, 13), 58% season."
+   ]
+  },
+  {
+   "id": "00-0041399",
+   "name": "CJ Daniels",
+   "pos": "WR",
+   "team": "LA",
+   "metric": "targets",
+   "op": ">=",
+   "value": 2,
+   "t": "At least 2 targets in Wk 14.",
+   "f": [
+    "F5",
+    "F14"
+   ],
+   "facts": [
+    "Targets per game: 2.0 over his last 2 games (wks 10, 13), 2.0 season.",
+    "Coach Sean McVay (2026-11-23, role, signal up): Will get expanded receiver opportunities with Puka out."
+   ]
+  },
+  {
+   "id": "00-0041438",
+   "name": "Carnell Tate",
+   "pos": "WR",
+   "team": "TEN",
+   "metric": "targets",
+   "op": ">=",
+   "value": 7,
+   "t": "At least 7 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 7.7 over his last 3 games (wks 11, 12, 13), 7.4 season."
+   ]
+  },
+  {
+   "id": "00-0041443",
+   "name": "Skyler Bell",
+   "pos": "WR",
+   "team": "BUF",
+   "metric": "targets",
+   "op": "<=",
+   "value": 1.4,
+   "t": "At most 1.4 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 1.3 over his last 3 games (wks 5, 6, 13), 1.3 season."
+   ]
+  },
+  {
+   "id": "00-0041472",
+   "name": "Marlin Klein",
+   "pos": "TE",
+   "team": "HOU",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 28,
+   "t": "At least 28% of snaps in Wk 14.",
+   "f": [
+    "F4",
+    "F14"
+   ],
+   "facts": [
+    "Snap %: 30% over his last 3 games (wks 11, 12, 13), 26% season.",
+    "Coach DeMeco Ryans (2026-11-23, role, signal up): Klein will keep getting more tight end reps after being activated and scoring his first TD."
+   ]
+  },
+  {
+   "id": "00-0041483",
+   "name": "Eli Stowers",
+   "pos": "TE",
+   "team": "PHI",
+   "metric": "rec_yds",
+   "op": "<=",
+   "value": 23,
+   "t": "At most 23 receiving yards in Wk 14.",
+   "f": [
+    "F8",
+    "F2"
+   ],
+   "facts": [
+    "Receiving yards per game: 23.3 over his last 3 games (wks 8, 9, 13), 17.5 season.",
+    "Our Wk 14 projection: 3.5 PPR, 55th among TEs."
+   ]
+  },
+  {
+   "id": "00-0041489",
+   "name": "Germie Bernard",
+   "pos": "WR",
+   "team": "PIT",
+   "metric": "targets",
+   "op": "<=",
+   "value": 5,
+   "t": "At most 5 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 4.7 over his last 3 games (wks 11, 12, 13), 5.4 season."
+   ]
+  },
+  {
+   "id": "00-0041496",
+   "name": "Jonah Coleman",
+   "pos": "RB",
+   "team": "DEN",
+   "metric": "carries",
+   "op": ">=",
+   "value": 18,
+   "t": "At least 18 carries in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Carries per game: 19.0 over his last 3 games (wks 11, 12, 13), 13.0 season."
+   ]
+  },
+  {
+   "id": "00-0041503",
+   "name": "Nate Boerkircher",
+   "pos": "TE",
+   "team": "JAX",
+   "metric": "targets",
+   "op": "<=",
+   "value": 2,
+   "t": "At most 2 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 2.0 over his last 3 games (wks 10, 12, 13), 1.8 season."
+   ]
+  },
+  {
+   "id": "00-0041510",
+   "name": "Max Klare",
+   "pos": "TE",
+   "team": "LA",
+   "metric": "targets",
+   "op": "<=",
+   "value": 2,
+   "t": "At most 2 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 2.0 over his last 1 game (wk 13), 2.0 season."
+   ]
+  },
+  {
+   "id": "00-0041511",
+   "name": "Omar Cooper Jr.",
+   "pos": "WR",
+   "team": "NYJ",
+   "metric": "targets",
+   "op": ">=",
+   "value": 7,
+   "t": "At least 7 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 7.7 over his last 3 games (wks 6, 7, 9), 6.0 season."
+   ]
+  },
+  {
+   "id": "00-0041523",
+   "name": "Caleb Douglas",
+   "pos": "WR",
+   "team": "MIA",
+   "metric": "targets",
+   "op": ">=",
+   "value": 7.5,
+   "t": "At least 7.5 targets in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Targets per game: 8.3 over his last 3 games (wks 11, 12, 13), 6.7 season."
+   ]
+  },
+  {
+   "id": "00-0041525",
+   "name": "Chris Bell",
+   "pos": "WR",
+   "team": "MIA",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 66,
+   "t": "At least 66% of snaps in Wk 14.",
+   "f": [
+    "F4",
+    "F14"
+   ],
+   "facts": [
+    "Snap %: 69% over his last 3 games (wks 11, 12, 13), 64% season.",
+    "Coach Jeff Hafley (2026-12-09, usage, signal up): Will get more receiver snaps now that Malik is down."
+   ]
+  },
+  {
+   "id": "00-0041529",
+   "name": "Kevin Coleman Jr.",
+   "pos": "WR",
+   "team": "MIA",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 42,
+   "t": "At least 42% of snaps in Wk 14.",
+   "f": [
+    "F4",
+    "F14"
+   ],
+   "facts": [
+    "Snap %: 44% over his last 3 games (wks 11, 12, 13), 41% season.",
+    "Coach Jeff Hafley (2026-12-02, role, signal up): Coleman will see more targets and snaps over the final six weeks with Malik out."
+   ]
+  },
+  {
+   "id": "00-0041547",
+   "name": "KC Concepcion",
+   "pos": "WR",
+   "team": "CLE",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 80,
+   "t": "At least 80% of snaps in Wk 14.",
+   "f": [
+    "F4"
+   ],
+   "facts": [
+    "Snap %: 84% over his last 3 games (wks 10, 12, 13), 76% season."
+   ]
+  },
+  {
+   "id": "00-0041558",
+   "name": "Sam Roush",
+   "pos": "TE",
+   "team": "CHI",
+   "metric": "snap_pct",
+   "op": ">=",
+   "value": 68,
+   "t": "At least 68% of snaps in Wk 14.",
+   "f": [
+    "F4",
+    "F14"
+   ],
+   "facts": [
+    "Snap %: 72% over his last 3 games (wks 11, 12, 13), 42% season.",
+    "Coach Ben Johnson (2026-11-30, role, signal up): Roush will continue as a main tight end option while Loveland is out."
+   ]
+  },
+  {
+   "id": "00-0041562",
+   "name": "Fernando Mendoza",
+   "pos": "QB",
+   "team": "LV",
+   "metric": "pass_att",
+   "op": ">=",
+   "value": 25,
+   "t": "At least 25 pass attempts in Wk 14.",
+   "f": [
+    "F5"
+   ],
+   "facts": [
+    "Pass attempts per game: 27.0 over his last 3 games (wks 10, 11, 12), 22.2 season."
+   ]
+  }
+ ],
+ "failed_raw": {
+  "00-0035685": "{\"lines\": [{\"t\": \"He was getting more work lately: 15.3 carries and 4.0 targets a game over his last 3 games, up from 12.2 and 2.4 on the season.\", \"f\": [\"F7\", \"F8\"]}, {\"t\": \"He averaged 10.1 PPR points a game over his last 3 games and has 3 total TDs this season.\", \"f\": [\"F14\", \"F16\"]}, {\"t\": \"Sleeper has him on IR and he is listed as out, so our Wk 14 number for him is 0.\", \"f\": [\"F4\", \"F5\"]}], \"claim\": null}"
+ }
+}
