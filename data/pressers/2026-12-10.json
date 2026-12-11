@@ -1,5 +1,255 @@
 [
  {
+  "id": "DAL:cowboys-huddle-reset-and-refocus-with-brian-schottenheimer",
+  "team": "DAL",
+  "url": "https://www.dallascowboys.com/video/cowboys-huddle-reset-and-refocus-with-brian-schottenheimer",
+  "title": "Cowboys Huddle: Reset and Refocus with Brian Schottenheimer",
+  "date": "2026-12-10",
+  "duration": 1222,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/cowboys/z4ufmzqogmu1vspoxm8y.jpg",
+  "kind": "first_practice",
+  "after_week": 13,
+  "coach": "Brian Schottenheimer",
+  "words": 4066,
+  "model": "claude-sonnet-5-5",
+  "headline": "Cowboys coming off a bye after a Week 13 loss at Seattle. Schottenheimer says Malachi Lawrence is back, Tyler Booker returned early from his ankle injury, and Jaishawn Barham should see more usage. The next game is at the Rams.",
+  "summary": "Schottenheimer used the Week 14 bye to review the Monday night loss in Seattle and the team's scheme, personnel and practice plans. On defense he pointed to run-game problems, tackling, up-and-down red zone play and the need to make opponents one-dimensional after Seattle ran the ball effectively. On offense he said the team must protect the football better after giving the defense short fields. He also wants more run-game efficiency, because teams' pre-snap movement has caused extra negative-yardage runs. He said he leans heavily on the leadership council for the final four games. He praised CeeDee Lamb's practice habits as Lamb hit 100 catches. Tyler Booker returned from his ankle injury 2-3 weeks ahead of schedule. Shemar James is taking control of the defense as the green-dot player. Caleb Downs is leading the team in tackles and has played out of position because of injuries. Malachi Lawrence is back after missing four games. Jaishawn Barham, a starter earlier in the year, should be used more, including on the ball. Tyler Guyton is developing well at left tackle.",
+  "injuries": [
+   {
+    "player": "Tyler Booker",
+    "status": "returning",
+    "detail": "Returned last Monday at Seattle from an ankle injury, 2-3 weeks ahead of the expected timeline.",
+    "player_id": "00-0040007"
+   },
+   {
+    "player": "Malachi Lawrence",
+    "status": "returning",
+    "detail": "Came back against Seattle after missing four games with an injury; coach is excited to see him over the last four games.",
+    "player_id": ""
+   }
+  ],
+  "signals": [
+   {
+    "player": "CeeDee Lamb",
+    "topic": "other",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "",
+    "note": "Lamb has reached 100 receptions and his production mirrors his 2023 All-Pro season, with the coach praising his practice habits.",
+    "quote": "the way he's working on the on the practice field is, is really, really impressive",
+    "player_id": "00-0036358",
+    "t": 861,
+    "t_exact": true
+   },
+   {
+    "player": "Tyler Booker",
+    "topic": "injury",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Booker is back from his ankle injury and available for the final four games.",
+    "note": "A healthy starting guard helps the line, and the run game efficiency the coach flagged as a focus.",
+    "quote": "about 2 to 3 weeks ahead of schedule",
+    "player_id": "00-0040007",
+    "t": 887,
+    "t_exact": true
+   },
+   {
+    "player": "Shemar James",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "James continues as the green-dot defensive play-caller.",
+    "note": "His role as the defensive communicator, plus growing confidence, makes the linebacker's workload secure.",
+    "quote": "he's really, you know, bought into the communication",
+    "player_id": "",
+    "t": 917,
+    "t_exact": true
+   },
+   {
+    "player": "Caleb Downs",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Downs will keep playing all over the field, including the nickel position near the edge.",
+    "note": "He leads the team in tackles and his multi-position usage supports high IDP tackle volume.",
+    "quote": "he's showing up all over the field",
+    "player_id": "",
+    "t": 951,
+    "t_exact": true
+   },
+   {
+    "player": "Malachi Lawrence",
+    "topic": "injury",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Lawrence will play as a pass rusher over the final four games.",
+    "note": "A healthy rookie pass rusher should see an expanding role late in the season.",
+    "quote": "He wants to hunt quarterbacks and make plays.",
+    "player_id": "",
+    "t": 1006,
+    "t_exact": true
+   },
+   {
+    "player": "Jaishawn Barham",
+    "topic": "usage",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Barham will see increased usage over the final games, including more snaps on the ball.",
+    "note": "After falling out of the lineup the last couple of weeks, he is set for a bigger role and has IDP rebound potential.",
+    "quote": "We want to actually get him on the ball some",
+    "player_id": "",
+    "t": 1024,
+    "t_exact": true
+   },
+   {
+    "player": "Tyler Guyton",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Guyton remains the starting left tackle and is playing well.",
+    "note": "A reliable left tackle helps offensive line stability and the passing game.",
+    "quote": "the athleticism and explosiveness of Tyler Guyton is unique",
+    "player_id": "00-0039341",
+    "t": 1157,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Defensive issues",
+    "detail": "The run game, tackling and red zone consistency are the focus. The coach wants to make offenses one-dimensional by improving gap fits, scheme and swarming to the ball. He also wants to limit explosive plays."
+   },
+   {
+    "topic": "Offensive issues",
+    "detail": "Ball security is the top concern, after turnovers gave the defense short fields. They are also looking at third down, pass protection and run efficiency, where opponents' pre-snap movement has produced negative-yardage runs."
+   },
+   {
+    "topic": "Team mindset",
+    "detail": "Schottenheimer wants players to use the bye to reset for the four-game finish and to lean on the leadership council. The message was to play hard, compete and do it for one another."
+   }
+  ],
+  "opponent": "Los Angeles Rams"
+ },
+ {
+  "id": "GB:matt-lafleur-praises-jordan-love-following-walter-payton-man-of-the-year-nomination-dec-10-2026",
+  "team": "GB",
+  "url": "https://www.packers.com/video/matt-lafleur-praises-jordan-love-following-walter-payton-man-of-the-year-nomination-dec-10-2026",
+  "title": "Matt LaFleur praises Jordan Love following Walter Payton Man of the Year nomination",
+  "date": "2026-12-10",
+  "duration": 826,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/packers/h3mzfubzhylfre4gg7x2.jpg",
+  "kind": "midweek",
+  "after_week": 13,
+  "coach": "Matt LaFleur",
+  "words": 2625,
+  "model": "claude-sonnet-5-5",
+  "headline": "Christian Watson gets glowing praise and is trusted at Z, F and X; the Packers are thin at tight end and an unnamed player is not practicing Thursday but is expected to play Sunday night vs. Buffalo.",
+  "summary": "LaFleur opened with return-from-injury ramp-ups, saying they are individualized and that the team will see where Jacob Monk and another returning player (apparently a speed rusher) are after Thursday's practice. He called that rusher intriguing but said he has been snakebitten by injuries and hasn't been seen enough. He praised Christian Watson's attitude and versatility, said he has made big catches, and said the team needs that to continue. He said the offense has had to adapt to the loss of tight ends like Tucker Kraft and Musgrave, and that Mark Redman and John Williams contributed last game. He said the offensive line did better last week at sticking on blocks and keeping runners from being hit in the backfield, which had been a season-long problem. Ahead of the Bills, he expects them to try to run the ball, since the Packers have struggled to stop the run (almost 500 rushing yards allowed over two games). He called Buffalo's defense extremely multiple and complete, a top-ten unit with a big front and active linebackers. He called Jordan Love one of the league's top quarterbacks and a big reason the team is staying above water. He also took ownership of timeout and illegal-motion special-teams mistakes. Another player who didn't practice Thursday was expected back for the game, though it is unclear from the captions who that was.",
+  "injuries": [
+   {
+    "player": "Jacob Monk",
+    "status": "returning",
+    "detail": "Coming back from injury and practiced Wednesday; LaFleur said the ramp-up is individualized and will see where he is after Thursday. He is listed limited with a quad injury.",
+    "player_id": "00-0039817"
+   },
+   {
+    "player": "Oliver (not on provided roster)",
+    "status": "returning",
+    "detail": "A speed rusher coming back from injury who has been hurt often; LaFleur wants more exposure to evaluate him. The captions don't tie him to a roster name.",
+    "player_id": ""
+   },
+   {
+    "player": "Unclear (player who did not practice Thursday)",
+    "status": "unclear",
+    "detail": "Asked about a player who battled through an issue for a few weeks and won't practice Thursday, LaFleur said 'I would anticipate him for the game.' The captions don't name him, and a second 'He will not' practice answer is also unattributed.",
+    "player_id": ""
+   },
+   {
+    "player": "Tucker Kraft",
+    "status": "unclear",
+    "detail": "Named among tight ends the team planned around but is missing; LaFleur gave no specific status.",
+    "player_id": "00-0038996"
+   }
+  ],
+  "signals": [
+   {
+    "player": "Christian Watson",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Will continue to be used across the Z, F and X receiver spots and keep making big catches.",
+    "note": "Coach trusts him in multiple alignments and wants the production to continue, supporting a steady role.",
+    "quote": "put him at the Z, the F or the X, and he doesn't even blink.",
+    "player_id": "00-0038124",
+    "t": 227,
+    "t_exact": true
+   },
+   {
+    "player": "Mark Redman",
+    "topic": "role",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "Added tight end who contributed in last game and will be part of the evolving offense without Kraft and Musgrave.",
+    "note": "Tight end depth is thin, so Redman could see meaningful snaps.",
+    "quote": "",
+    "player_id": "00-0040598",
+    "t": 300,
+    "t_exact": false
+   },
+   {
+    "player": "John Williams",
+    "topic": "role",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "Added tight end who contributed in last game and will be part of the evolving offense without Kraft and Musgrave.",
+    "note": "Tight end depth is thin, so Williams could see meaningful snaps.",
+    "quote": "",
+    "player_id": "00-0040023",
+    "t": 300,
+    "t_exact": false
+   },
+   {
+    "player": "Jordan Love",
+    "topic": "other",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "",
+    "note": "Coach strongly backs Love as an elite QB and key driver of the team's success.",
+    "quote": "I think he's one of the top quarterbacks in the league.",
+    "player_id": "00-0036264",
+    "t": 491,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Run game and offensive line",
+    "detail": "LaFleur said the line did good things last week by sticking on blocks and getting runners back to the line before cuts, but said too many runners have been hit in the backfield this season. He stressed building cohesion on snap-count timing and combination blocks."
+   },
+   {
+    "topic": "Offensive adaptation",
+    "detail": "Without Kraft and Musgrave, the offense has had to evolve. He said Musgrave's speed is the thing he misses most, along with Musgrave's improving blocking. He referenced Jim Leonhard's Denver background when preparing for the Bills."
+   },
+   {
+    "topic": "Bills defense",
+    "detail": "He described Buffalo's defense as extremely multiple and complete: predominantly a 3-4 in base, with five-big fronts in nickel (what he calls 'Penny'), a strong run defense and active linebackers."
+   },
+   {
+    "topic": "Packers run defense",
+    "detail": "He expects Buffalo to try to run the ball as Seattle did, noting that is what Green Bay has had a hard time stopping lately."
+   },
+   {
+    "topic": "12 and 13 personnel trend",
+    "detail": "LaFleur called it copycat-league evolution: opponents are using more heavy personnel to exploit defenses and to create uncertainty about whether the defense will be in base, nickel or 'Penny.'"
+   },
+   {
+    "topic": "Special teams and communication mistakes",
+    "detail": "He took blame for a missed timeout, where Micah Parsons was trying to call one, and for illegal motion on a punt where Kitan Oladapo was supposed to be motioned but wasn't. He said the staff owns the errors and will learn from them."
+   }
+  ],
+  "opponent": "Buffalo Bills"
+ },
+ {
   "id": "JAX:coen-on-adding-j-k-dobbins-improving-run-game-monday-night-football-prep-press-conference",
   "team": "JAX",
   "url": "https://www.jaguars.com/video/coen-on-adding-j-k-dobbins-improving-run-game-monday-night-football-prep-press-conference",
@@ -121,5 +371,90 @@
    }
   ],
   "opponent": "Pittsburgh Steelers"
+ },
+ {
+  "id": "PIT:watch-mike-mccarthy-media-availability-dec-10",
+  "team": "PIT",
+  "url": "https://www.steelers.com/video/watch-mike-mccarthy-media-availability-dec-10",
+  "title": "WATCH: Mike McCarthy Media Availability (Dec. 10)",
+  "date": "2026-12-10",
+  "duration": 439,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/steelers/zdzznswyi0tndf2j3gag.jpg",
+  "kind": "first_practice",
+  "after_week": 13,
+  "coach": "Mike McCarthy",
+  "words": 1573,
+  "model": "claude-sonnet-5-5",
+  "headline": "Mike McCarthy publicly backs Mason Rudolph as the Steelers' number-one QB and says the run-game scheme won't change despite the guard shuffle (McCormick out, Spencer Anderson in).",
+  "summary": "McCarthy previewed Monday night's road game at Jacksonville, calling the Jaguars a complete, high-quality team on defense, offense and special teams. He said Pittsburgh needs to play better on the road and will tweak some team periods to work on field position and situational tendencies. He described Mason Rudolph as the number-one quarterback, said he has spent extra one-on-one time with him this week, and said he is very confident in how Rudolph runs the offense, audibles included. Asked about the run game's drop from 4.9 to about 3.5 yards per carry since Mason McCormick went out, he said the scheme won't change and the focus is on formations and execution. He praised Spencer Anderson, the apparent replacement, and said McCormick still contributes as a leader. He treated the long break before this game as a mini bye and noted a short week follows, with a home game against Baltimore. He praised Patrick Graham's consistency and leadership, and called Trevor Lawrence comfortable, accurate and athletic.",
+  "injuries": [
+   {
+    "player": "Mason McCormick",
+    "status": "out",
+    "detail": "Has missed the last four games, according to the reporter's question, and McCarthy did not dispute it. He is still around the team daily, and no return timeline was given.",
+    "player_id": "00-0039358"
+   }
+  ],
+  "signals": [
+   {
+    "player": "Mason Rudolph",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Rudolph remains the starting quarterback and will run the offense Monday night at Jacksonville.",
+    "note": "The coach publicly backs Rudolph as the starter and is not worried about his pre-snap changes, so he stays the Steelers' QB option.",
+    "quote": "I'm very confident in the way he runs our offense.",
+    "player_id": "00-0034771",
+    "t": 185,
+    "t_exact": true
+   },
+   {
+    "player": "Spencer Anderson",
+    "topic": "depth_chart",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Anderson continues to fill in on the offensive line while McCormick is out.",
+    "note": "The line is stable but the run game has slowed since McCormick went out; McCarthy says the scheme won't change, so no major run-game boost is expected.",
+    "quote": "I'm very pleased with Spencer's done.",
+    "player_id": "00-0038645",
+    "t": 404,
+    "t_exact": true
+   },
+   {
+    "player": "Mason McCormick",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "neutral",
+    "claim": "McCormick remains out for now; no return date was given.",
+    "note": "His return could matter for run-game efficiency, which has dropped since he left the lineup.",
+    "quote": "He's still here every day.",
+    "player_id": "00-0039358",
+    "t": 403,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "run game",
+    "detail": "The reporter noted rushing efficiency fell from 4.9 to about 3.5 yards per carry over the last four games. McCarthy said the scheme stays the same and emphasized formations and execution."
+   },
+   {
+    "topic": "schedule",
+    "detail": "The long break before Monday's game was treated like a mini bye week for roster health. A short week follows, with a home game against Baltimore."
+   },
+   {
+    "topic": "road play",
+    "detail": "McCarthy said the team needs to play better on the road and will adjust some team periods to work on field position and situational tendencies."
+   },
+   {
+    "topic": "Jaguars",
+    "detail": "McCarthy called Jacksonville a very good team with quality on defense, offense and special teams, and noted Trevor Lawrence is comfortable, plays on time and can run."
+   },
+   {
+    "topic": "coaching staff",
+    "detail": "McCarthy praised Patrick Graham as a consistent, organized early-morning worker who communicates well with assistants and players."
+   }
+  ],
+  "opponent": "Jacksonville Jaguars"
  }
 ]
