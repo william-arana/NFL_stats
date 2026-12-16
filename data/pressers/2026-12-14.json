@@ -3702,5 +3702,345 @@
    }
   ],
   "opponent": ""
+ },
+ {
+  "id": "TEN:robert-saleh-press-conference-tennessee-titans-x9055",
+  "team": "TEN",
+  "url": "https://www.tennesseetitans.com/video/robert-saleh-press-conference-tennessee-titans-x9055",
+  "title": "Robert Saleh Press Conference | Tennessee Titans",
+  "date": "2026-12-14",
+  "duration": 0,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/titans/wcylmjdei3c054oke858.jpg",
+  "kind": "day_after",
+  "after_week": 14,
+  "coach": "Robert Saleh",
+  "words": 2774,
+  "model": "claude-sonnet-5-5",
+  "headline": "Carnell Tate played 67 of 68 snaps and Marcus Harris has the inside track at nickel over Alontae Taylor. Skoronski's return window and a few unnamed injuries are due Wednesday.",
+  "summary": "Saleh opened with injury updates. A player named Jake is being evaluated, and a player named Tony broke his hand but played through it in a cast. Peter Skoronski is hoping to get his window opened, and Saleh will have updates Wednesday. The offensive line was tested by a strong Colts-style pass-rushing front. Saleh said Cam Ward avoided disasters, and Chandler Zavala and Atonio Mafi were the guard combination chosen for Sunday. He said that choice will be revisited this week as players return from injury. On defense he blamed explosive plays allowed to good receivers on a mix of rush and coverage, and he said the unit has to coach, play and execute better. Marcus Harris has the inside track at nickel in a weekly competition, and Alontae Taylor, who had no snaps, needs to be found a role on special teams or in the dime package. Saleh praised Anthony Hill's communication, said Gunnar Helm keeps improving, and called Cam Ward's day decent to pretty good. He said Carnell Tate is capable of playing every snap, though his count will vary week to week. Looking ahead, he said the Colts are significantly different with Anthony Richardson at quarterback because of the added running element.",
+  "injuries": [
+   {
+    "player": "Peter Skoronski",
+    "status": "returning",
+    "detail": "Saleh is hoping to get his practice window opened and will have a finalized update on Wednesday.",
+    "player_id": "00-0039034"
+   },
+   {
+    "player": "Chandler Zavala",
+    "status": "unclear",
+    "detail": "Saleh said Zavala got hurt in the game and Fernando Carmona went in. He gave no update on severity.",
+    "player_id": "00-0038536"
+   },
+   {
+    "player": "Tony Pollard",
+    "status": "unclear",
+    "detail": "A player Saleh called 'Tony' broke his hand, was cast up and finished the game. It is unclear whether he meant Tony Pollard or Tony Adams, so the player is not confirmed.",
+    "player_id": "00-0035261"
+   },
+   {
+    "player": "Jake",
+    "status": "unclear",
+    "detail": "Saleh said 'Jake' is being looked at this morning, with an update Wednesday. It is unclear who he meant.",
+    "player_id": ""
+   }
+  ],
+  "signals": [
+   {
+    "player": "Peter Skoronski",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Skoronski's return window may open, with a finalized update by Wednesday.",
+    "note": "An interior line return could change the guard rotation and pass protection for Cam Ward's targets.",
+    "quote": "we're hoping to get his window open",
+    "player_id": "00-0039034",
+    "t": 15,
+    "t_exact": true
+   },
+   {
+    "player": "Chandler Zavala",
+    "topic": "depth_chart",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Zavala and Mafi were the guard pair for Sunday, but the guard combination will be rediscussed this week.",
+    "note": "Guard spots are in flux as injured linemen return, and Zavala himself got hurt in the game.",
+    "quote": "the best combination of guards to help us win on Sunday",
+    "player_id": "00-0038536",
+    "t": 116,
+    "t_exact": true
+   },
+   {
+    "player": "Marcus Harris",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Harris will hold the nickel job this week as the favorite in a weekly competition.",
+    "note": "He is the defensive nickel to watch for IDP and matchup purposes.",
+    "quote": "a weekly competition with Marcus having the inside track",
+    "player_id": "",
+    "t": 439,
+    "t_exact": true
+   },
+   {
+    "player": "Alontae Taylor",
+    "topic": "role",
+    "signal": "down",
+    "tone": "negative",
+    "claim": "Taylor remains behind Harris at nickel and the team will try to involve him on special teams or in the dime package.",
+    "note": "He had no snaps on defense or special teams in consecutive games, so his IDP value is minimal for now.",
+    "quote": "we've got to find ways to get him involved",
+    "player_id": "",
+    "t": 430,
+    "t_exact": true
+   },
+   {
+    "player": "Kevin Winston",
+    "topic": "role",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Winston is taking on added communication responsibility in the secondary and is still developing.",
+    "note": "He is a young safety growing into a leadership role, with the coach saying he is not quite there yet.",
+    "quote": "going to be a really, really good football player",
+    "player_id": "",
+    "t": 351,
+    "t_exact": true
+   },
+   {
+    "player": "Anthony Hill",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Hill and Cedric Gray will continue as the settled linebacker pairing.",
+    "note": "Hill's improved communication cements him in the starting linebacker role.",
+    "quote": "Anthony's done a really nice job",
+    "player_id": "",
+    "t": 465,
+    "t_exact": true
+   },
+   {
+    "player": "Cedric Gray",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Gray stays in the starting linebacker pair with Hill.",
+    "note": "The coach said he did a lot of nice things Sunday, which supports his tackle volume.",
+    "quote": "",
+    "player_id": "",
+    "t": 450,
+    "t_exact": false
+   },
+   {
+    "player": "Gunnar Helm",
+    "topic": "usage",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Helm's targets are growing from progression and off-schedule plays, not just game plan.",
+    "note": "He set season highs in targets and catches and is improving as a pass catcher, so he is worth a watch at tight end.",
+    "quote": "Gunnar's been getting better every week.",
+    "player_id": "00-0040584",
+    "t": 531,
+    "t_exact": true
+   },
+   {
+    "player": "Cam Ward",
+    "topic": "other",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Ward is progressing, moving well in the pocket and avoiding turnovers.",
+    "note": "The coach is encouraged by his off-schedule play and ball security, and rejected the garbage-time-stats narrative.",
+    "quote": "He took care of the football.",
+    "player_id": "00-0040676",
+    "t": 659,
+    "t_exact": true
+   },
+   {
+    "player": "Carnell Tate",
+    "topic": "usage",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Tate can play every snap, though his play count will vary week to week.",
+    "note": "He played 67 of 68 snaps and is improving as a runner after the catch, so he has a high-volume receiver role.",
+    "quote": "he is capable of playing the entire game",
+    "player_id": "00-0041438",
+    "t": 742,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Pass protection",
+    "detail": "Saleh said the opposing front is one of the better pass-rushing groups. It got into the backfield some, but he credited Cam Ward for avoiding catastrophes and his linemen for battling."
+   },
+   {
+    "topic": "Defense",
+    "detail": "Explosive plays allowed to good receivers are the main problem, and Saleh blamed a combination of rush and coverage rather than one position. The defense has to coach, play and execute better."
+   },
+   {
+    "topic": "Guard rotation",
+    "detail": "Offensive line coach Daboll-style decisions are led by the line coach, with Saleh deferring to him. Saleh referred to 'PT' possibly returning and 'Demo' being hopeful, but it is unclear which players he meant. Saleh also said a player named Murphy had earned the right to keep playing."
+   },
+   {
+    "topic": "Garbage time",
+    "detail": "Saleh defined garbage time as a three-score game inside five minutes. He argued Tennessee was an onside kick or a stop away from a chance to win."
+   },
+   {
+    "topic": "Next opponent",
+    "detail": "The Colts are significantly different with Anthony Richardson at quarterback because of his added running ability, designed runs and off-schedule plays, on top of their strong run game."
+   }
+  ],
+  "opponent": "Indianapolis Colts"
+ },
+ {
+  "id": "WAS:hc-dan-quinn-12-14-26",
+  "team": "WAS",
+  "url": "https://www.commanders.com/video/hc-dan-quinn-12-14-26",
+  "title": "HC Dan Quinn | 12/14/26",
+  "date": "2026-12-14",
+  "duration": 1170,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/commanders/i12cpuivj6cgheurmx6a.jpg",
+  "kind": "day_after",
+  "after_week": 14,
+  "coach": "Dan Quinn",
+  "words": 3971,
+  "model": "claude-sonnet-5-5",
+  "headline": "Washington's run game and jumbo/two-back looks worked in an OT win; Jacory Croskey-Merritt ran well and Brandon Aiyuk is close to returning. A receiver is out for a few weeks, Samuel Cosmi's ankle is being monitored, and Antonio Williams' status is undecided until Wednesday.",
+  "summary": "Quinn called the win a complementary-football game, helped by a +1 turnover margin and strong line-of-scrimmage play. The big change was the run game, which started fast in overtime, converted a fourth-and-one and had about 30 carries. Jacory Croskey-Merritt (called 'Bill') ran behind his pads and broke a long run, and John Bates had one of his better run-blocking games. Quinn said the offense is still searching for an identity and wants more explosive plays, especially off run action on early downs. He wants pre-snap penalties cleaned up and said Lucas Patrick will fix his erratic snaps. On injuries, a receiver he was asked about with a sore knee is out this week and could miss several games, with IR possible. Antonio Williams will be assessed Wednesday, and Brandon Aiyuk is making excellent progress and is 'right on the cusp'. Samuel Cosmi rolled his ankle, had imaging and will likely be limited, with more news Wednesday. Quinn praised rookie Sonny Styles as consistent, vocal and a growing leader, and said the focus now turns to Atlanta.",
+  "injuries": [
+   {
+    "player": "Unclear receiver (captioned 'Army')",
+    "status": "out",
+    "detail": "Sore knee. Quinn said he will be out this week and likely miss a few games, and IR is a possibility. The caption garbles the name, so the player is not identified.",
+    "player_id": ""
+   },
+   {
+    "player": "Antonio Williams",
+    "status": "unclear",
+    "detail": "Working hard to return from an injury. Quinn will give a better sense Wednesday, when the team meets on what his week looks like.",
+    "player_id": "00-0041040"
+   },
+   {
+    "player": "Brandon Aiyuk",
+    "status": "returning",
+    "detail": "Quinn is encouraged and says he is making excellent progress and is 'right on the cusp'. There is no date, and he still needs practice reps. He is not on the provided roster.",
+    "player_id": ""
+   },
+   {
+    "player": "Samuel Cosmi",
+    "status": "limited",
+    "detail": "Rolled his ankle in the game, wore a boot, had imaging and is sore. Quinn expects him to be limited this week and will update Wednesday.",
+    "player_id": "00-0036618"
+   },
+   {
+    "player": "Odafe Oweh",
+    "status": "unclear",
+    "detail": "Quinn said a recurring ankle issue for 'Tio' keeps flaring up, but he finds a way to get back and keep playing. The identification is likely, not certain.",
+    "player_id": ""
+   }
+  ],
+  "signals": [
+   {
+    "player": "Jacory Croskey-Merritt",
+    "topic": "usage",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Croskey-Merritt will remain the focal point of a run-heavy, downhill offense.",
+    "note": "He had the long run and the short-yardage success, and the team showed it will lean on the run when it is working.",
+    "quote": "I felt him running behind his pads, trusting the reads.",
+    "player_id": "00-0040242",
+    "t": 255,
+    "t_exact": true
+   },
+   {
+    "player": "John Bates",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Bates will keep a role as a blocking tight end in the run game and in jumbo looks.",
+    "note": "He is a blocker, so his fantasy value is limited, but he is part of the heavy packages that support the run game.",
+    "quote": "I thought he had one of his better games in the run game",
+    "player_id": "00-0036628",
+    "t": 475,
+    "t_exact": true
+   },
+   {
+    "player": "Ben Sinnott",
+    "topic": "scheme",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "Sinnott will keep getting snaps in two-back/pistol packages, kicking out ends and getting to the second level.",
+    "note": "He is a run-game piece with little fantasy upside unless the package grows. The 'Senate' in the transcript is read as Sinnott.",
+    "quote": "it is a package that I like Senate in especially",
+    "player_id": "00-0039912",
+    "t": 669,
+    "t_exact": true
+   },
+   {
+    "player": "Sonny Styles",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Styles will keep an every-down role and is close to producing more takeaways.",
+    "note": "Good for IDP managers. His speed and length in coverage and his growing leadership suggest his production will keep rising.",
+    "quote": "he can get to locations that other guys can't",
+    "player_id": "",
+    "t": 527,
+    "t_exact": true
+   },
+   {
+    "player": "Antonio Williams",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Williams' availability for the Atlanta game will be clearer after Wednesday's meeting.",
+    "note": "Hold off on lineup decisions until Wednesday's practice and injury report.",
+    "quote": "he's worked hard, like ever since this injury occurred to push to get there.",
+    "player_id": "00-0041040",
+    "t": 142,
+    "t_exact": true
+   },
+   {
+    "player": "Samuel Cosmi",
+    "topic": "injury",
+    "signal": "down",
+    "tone": "hedged",
+    "claim": "Cosmi will likely be limited in practice this week, with an update on Wednesday.",
+    "note": "A right tackle on a bad ankle could affect the run game and pass protection, so watch his practice status.",
+    "quote": "He's definitely sore today.",
+    "player_id": "00-0036618",
+    "t": 1134,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Run game",
+    "detail": "Quinn liked the downhill, physical approach, the fast start to overtime and the fourth-and-one conversion. Early success extended drives and brought around 30 carries. He said it was a step forward but wants it sustained."
+   },
+   {
+    "topic": "Offensive identity",
+    "detail": "Quinn says the team is tough but is still nailing down its identity. He wants more explosives off run action and play-action on early downs. The pass game is built on play-action, quick game and screens."
+   },
+   {
+    "topic": "Jumbo/short-yardage package",
+    "detail": "Washington used a more intentional jumbo package, with Andrew Wylie as an extra blocker, after practicing short yardage heavily. The strength of in-line blockers mattered against defensive ends who penetrate."
+   },
+   {
+    "topic": "Penalties",
+    "detail": "Quinn's main fix is pre-snap penalties such as offside and an illegal snap or offside call on Lucas Patrick in the red zone. He accepts post-snap technique penalties."
+   },
+   {
+    "topic": "Lucas Patrick snaps",
+    "detail": "Patrick was critical of his own erratic snaps, including a botched exchange. Quinn backs him to fix it and said they already talked about it."
+   },
+   {
+    "topic": "Playoff mindset",
+    "detail": "Washington is one game back in the division. Quinn says the mindset is unchanged, with backs against the wall, and the focus is on Atlanta."
+   },
+   {
+    "topic": "Offensive coordinator",
+    "detail": "Quinn praised David Blough for staying committed to the run despite injuries and not knowing beforehand that it would be a 30-carry game."
+   }
+  ],
+  "opponent": "Atlanta"
  }
 ]

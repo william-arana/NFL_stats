@@ -1,0 +1,225 @@
+[
+ {
+  "id": "SF:shanahan-morris-preview-chargers-talk-jerry-grays-impact-ji-ayir-browns-big-season-49ers",
+  "team": "SF",
+  "url": "https://www.49ers.com/video/shanahan-morris-preview-chargers-talk-jerry-grays-impact-ji-ayir-browns-big-season-49ers",
+  "title": "Shanahan, Morris Preview Chargers, Talk Jerry Gray's Impact, Ji'Ayir Brown's Big Season",
+  "date": "2026-12-16",
+  "duration": 1144,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/49ers/rq3pqcuzhwe0asfcqtb4.jpg",
+  "kind": "first_practice",
+  "after_week": 14,
+  "coach": "Kyle Shanahan",
+  "words": 4506,
+  "model": "claude-sonnet-5-5",
+  "headline": "Mike Evans is realistic but not certain for Thursday's short-week game vs. the Chargers. Deommodore Lenoir (knee sprain) isn't ruled out. Kaelon Black has earned Shanahan's trust as a rookie, and the Niners' defense is rolling.",
+  "summary": "The first part of the session is DC Raheem Morris. He said the Chargers simplified their offense and executed at a high level last week, praised Ji'Ayir Brown as the 'closer' with four interceptions in four weeks, and credited Upton Stout, Malik Mustapha and Marques Sigle. He also said the interior pass rush (Buckner, Keion White, Sebastian Valdez) is working well. Shanahan's part starts with the injury list: several players were limited, and a player captioned 'D-mo' (read here as Deommodore Lenoir) has a knee sprain that Shanahan called fortunate and not season-ending. Shanahan said Mike Evans playing Thursday is realistic but unconfirmed, since it depends on how his body reacts. He called the Chargers a team that can beat anyone, with a great quarterback performance last week, a good runner and a big D-line, and said Derwin James has a good chance to return. He said Brock Purdy is quicker this year because last year's toe injury lingered. He said Nick Bosa is back to elite form and having a 'hell of a year', and that rookie RB Kaelon Black showed veteran-like maturity from day one. He also explained the short-week approach (accelerate the install and scrap weak ideas) and the second-and-one QB sneaks (short-yardage strength of the opponent), and he defended the kicker.",
+  "injuries": [
+   {
+    "player": "Deommodore Lenoir",
+    "status": "questionable",
+    "detail": "Caption reads 'D-mo' and 'Demos'; read here as Lenoir. Knee sprain, did not practice Wednesday. Shanahan said they are 'not ruling him out yet', have a chance this week, and expect it not to be long term if he misses time.",
+    "player_id": ""
+   },
+   {
+    "player": "Mike Evans",
+    "status": "limited",
+    "detail": "Achilles. Shanahan listed him as limited (the report context shows DNP). Playing Thursday is 'realistic' but not certain, and depends on how his body reacts and whether he can be limited by Thursday.",
+    "player_id": "00-0031408"
+   },
+   {
+    "player": "Deebo Samuel Sr.",
+    "status": "limited",
+    "detail": "Shoulder, limited Wednesday.",
+    "player_id": "00-0035719"
+   },
+   {
+    "player": "Mac Jones",
+    "status": "limited",
+    "detail": "Ankle, limited Wednesday.",
+    "player_id": "00-0036972"
+   },
+   {
+    "player": "Garret Wallow",
+    "status": "limited",
+    "detail": "Ankle, limited.",
+    "player_id": ""
+   },
+   {
+    "player": "Luke Gifford",
+    "status": "limited",
+    "detail": "Neck and knee, limited (as heard in the caption).",
+    "player_id": ""
+   },
+   {
+    "player": "Upton Stout",
+    "status": "limited",
+    "detail": "Shoulder, limited.",
+    "player_id": ""
+   },
+   {
+    "player": "Dre Greenlaw",
+    "status": "limited",
+    "detail": "Neck, limited.",
+    "player_id": ""
+   },
+   {
+    "player": "Siran Neal",
+    "status": "limited",
+    "detail": "Knee and foot, limited.",
+    "player_id": ""
+   },
+   {
+    "player": "Unclear (captioned 'John Sterling')",
+    "status": "unclear",
+    "detail": "A player returning from injury has a practice window expected around the Kansas City game. Shanahan said there have been no setbacks and he is on track, but the name is garbled and can't be matched to the roster.",
+    "player_id": ""
+   }
+  ],
+  "signals": [
+   {
+    "player": "Mike Evans",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Evans could be ready and play Thursday vs. the Chargers, but it is not yet confirmed.",
+    "note": "Achilles issue with a game-time-style decision on a short week; check Thursday's status before locking him in.",
+    "quote": "It is realistic. Not sure yet.",
+    "player_id": "00-0031408",
+    "t": 392,
+    "t_exact": true
+   },
+   {
+    "player": "Deommodore Lenoir",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Lenoir has a chance to play this week but is not guaranteed; the knee sprain isn't expected to be long term.",
+    "note": "Corner availability for Thursday is uncertain, though the injury is not season-ending (assumes 'D-mo' is Lenoir).",
+    "quote": "not ruling him out yet.",
+    "player_id": "",
+    "t": 371,
+    "t_exact": true
+   },
+   {
+    "player": "Kaelon Black",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Black will keep serving as the backup who spells Christian McCaffrey.",
+    "note": "Shanahan trusts the rookie RB's maturity and readiness, which supports a real complementary role.",
+    "quote": "he acted like a ten year veteran just coming in as a rookie",
+    "player_id": "00-0041052",
+    "t": 844,
+    "t_exact": true
+   },
+   {
+    "player": "Nick Bosa",
+    "topic": "injury",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Bosa is back to his top form after the calf setback and will keep producing at an elite level.",
+    "note": "Healthy and elite against the run and rushing the passer; a strong IDP and DST contributor.",
+    "quote": "he's having a hell of a year.",
+    "player_id": "",
+    "t": 921,
+    "t_exact": true
+   },
+   {
+    "player": "Brock Purdy",
+    "topic": "injury",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Purdy is fully healthy and quicker than last year, when his toe injury lingered.",
+    "note": "A healthy foot restores his mobility, which helps his scrambling and rushing floor.",
+    "quote": "it's been good to get him back fully healthy in that way.",
+    "player_id": "00-0037834",
+    "t": 459,
+    "t_exact": true
+   },
+   {
+    "player": "Ji'Ayir Brown",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Brown will keep playing a major role in the secondary after four interceptions in four games (DC Raheem Morris).",
+    "note": "Turnover-producing safety with a sound all-around game; a strong IDP option.",
+    "quote": "he's been our closer.",
+    "player_id": "",
+    "t": 111,
+    "t_exact": true
+   },
+   {
+    "player": "Upton Stout",
+    "topic": "usage",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Stout is back to near full strength after a limited stretch and is producing (a pick and a sack recently) (DC Raheem Morris).",
+    "note": "Production is rising, but his shoulder is still on the limited list.",
+    "quote": "He fires me up getting the sack last week.",
+    "player_id": "",
+    "t": 181,
+    "t_exact": true
+   },
+   {
+    "player": "Malik Mustapha",
+    "topic": "usage",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Mustapha is one of three safeties getting the majority of the work and is making big plays (DC Raheem Morris).",
+    "note": "Safety snaps are concentrated among Brown, Mustapha and Sigle, so all three have a steady IDP floor.",
+    "quote": "those three guys been out there getting the majority of the work.",
+    "player_id": "",
+    "t": 225,
+    "t_exact": true
+   },
+   {
+    "player": "Marques Sigle",
+    "topic": "usage",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Sigle is part of the three-safety group and has been effective on blitzes and in run support (DC Raheem Morris).",
+    "note": "A physical safety in a rotating role, with some upside on blitzes.",
+    "quote": "",
+    "player_id": "",
+    "t": 210,
+    "t_exact": false
+   },
+   {
+    "player": "DeForest Buckner",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Buckner will keep rushing from the interior and has been a big positive on the line since arriving (DC Raheem Morris).",
+    "note": "The interior pass rush has been clicking, which helps sack and pressure upside for the defense.",
+    "quote": "the addition of Buck definitely makes that a glaring, you know, positive for us.",
+    "player_id": "",
+    "t": 309,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Chargers offense",
+    "detail": "Raheem Morris said the Chargers simplified their scheme last week and played fast and free. Shanahan called them a team that can beat anyone, praised Herbert's game and the run game, called their D-line big and physical, and said Derwin James has a good chance to return."
+   },
+   {
+    "topic": "Short week",
+    "detail": "Shanahan said the short week is both a physical and mental challenge. The team accelerates its install, and some late ideas get scrapped by Thursday. He grouped the season into three-game segments to help the team handle rest and travel."
+   },
+   {
+    "topic": "Jerry Gray",
+    "detail": "Shanahan praised Gray's experience and his work teaching the defensive backs situational football and what quarterbacks are looking at, saying it has shown on tape."
+   },
+   {
+    "topic": "Offensive tendencies",
+    "detail": "The recent second-and-one QB sneaks come from the opponent's short-yardage strength and the aim of avoiding third down. The trick-looking plays are 'just screens' dressed up."
+   },
+   {
+    "topic": "Kicker",
+    "detail": "Shanahan still believes in the kicker despite a down year and a recent big miss, and expects him to improve."
+   }
+  ],
+  "opponent": "Los Angeles Chargers"
+ }
+]

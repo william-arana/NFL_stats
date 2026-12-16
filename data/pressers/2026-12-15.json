@@ -643,5 +643,457 @@
    }
   ],
   "opponent": "Kansas City Chiefs"
+ },
+ {
+  "id": "PHI:nick-sirianni-press-conference-december-15-2026-eagles",
+  "team": "PHI",
+  "url": "https://www.philadelphiaeagles.com/video/nick-sirianni-press-conference-december-15-2026-eagles",
+  "title": "Nick Sirianni Press Conference: December 15, 2026",
+  "date": "2026-12-15",
+  "duration": 942,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/eagles/wjngxomu3sfc0mkszzrv.jpg",
+  "kind": "day_after",
+  "after_week": 14,
+  "coach": "Nick Sirianni",
+  "words": 3001,
+  "model": "claude-sonnet-5-5",
+  "headline": "Sirianni says Joe Milton's late-game benching was just about the blowout score, with no change at QB hinted, and he stayed vague on whether young players will see more playing time after the 27-0 loss to the Colts.",
+  "summary": "Two days after the 27-0 loss to the Colts, Sirianni took responsibility for the poor product and said the offense never got into its game plan because it ran so few plays. He blamed third-down execution and his own coaching on third down, and the time of possession and play counts were lopsided. He explained the third-and-long flea flicker as a way to create one-on-one throws against defenders sitting at the sticks, and admitted it didn't work. He said Joe Milton was pulled late purely because of the score, and that Jordan Mailata, Landon Dickerson and DeVonta Smith (\"Smitty\") came out too, so it was not a starter change. Asked whether playing time will shift toward younger players, he gave a non-answer: the best players will play, young or veteran. He said Johnny Mundt and Grant Calcaterra are used in run-blocking tight end roles because of how he fills the \"buckets\" in the game plan, and that they have had some positives. He praised Jalen Carter's disruption, forced fumbles and the attention he draws from offensive lines, saying the stats understate his impact. He also declined to discuss a team medical staff change, calling it a personal matter.",
+  "injuries": [],
+  "signals": [
+   {
+    "player": "Joe Milton III",
+    "topic": "depth_chart",
+    "signal": "watch",
+    "tone": "neutral",
+    "claim": "Milton's removal late in the game was due to the score, not a change as the starting QB",
+    "note": "Milton stays the starter for now, though Sirianni never explicitly committed to him for next week.",
+    "quote": "Yeah. Yes.",
+    "player_id": "00-0039398",
+    "t": 91,
+    "t_exact": false
+   },
+   {
+    "player": "Johnny Mundt",
+    "topic": "role",
+    "signal": "watch",
+    "tone": "neutral",
+    "claim": "Mundt will keep a role as a run-blocking tight end in the offense",
+    "note": "He is used in blocking-focused roles, which limits his receiving upside.",
+    "quote": "there's definitely they've had positives, you know, and done some really good things as well.",
+    "player_id": "00-0033246",
+    "t": 513,
+    "t_exact": true
+   },
+   {
+    "player": "Grant Calcaterra",
+    "topic": "role",
+    "signal": "watch",
+    "tone": "neutral",
+    "claim": "Calcaterra will keep a run-blocking tight end role alongside Mundt",
+    "note": "He is used mainly as a blocker, so his fantasy value stays low.",
+    "quote": "there's definitely they've had positives, you know, and done some really good things as well.",
+    "player_id": "00-0037086",
+    "t": 513,
+    "t_exact": true
+   },
+   {
+    "player": "Jalen Carter",
+    "topic": "usage",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Carter will keep creating havoc and drawing extra blockers, and his forced fumbles haven't all been recovered because of bounces",
+    "note": "Strong praise for an IDP/DST-relevant player; his impact is bigger than his stats show.",
+    "quote": "he's a guy that can wreck the game.",
+    "player_id": "",
+    "t": 794,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Flea flicker",
+    "detail": "The flea flicker on third-and-long was meant to create a one-on-one against defenders sitting at the sticks. Sirianni said the look was basic and the play simply didn't work."
+   },
+   {
+    "topic": "Third-down offense",
+    "detail": "Poor execution and coaching on third down led to a lopsided time of possession and play count, which kept the offense from running much of its game plan."
+   },
+   {
+    "topic": "Young players vs. veterans",
+    "detail": "Sirianni would not commit to a youth movement. He said he'll play whoever gives the team the best chance, and that he feels no pressure from ownership to do otherwise."
+   },
+   {
+    "topic": "Medical staff",
+    "detail": "Sirianni declined to discuss the departure of the chief medical officer, calling it a personal matter, and said backup plans are in place for player care."
+   }
+  ],
+  "opponent": ""
+ },
+ {
+  "id": "PIT:watch-mccarthy-on-the-loss-to-the-jaguars",
+  "team": "PIT",
+  "url": "https://www.steelers.com/video/watch-mccarthy-on-the-loss-to-the-jaguars",
+  "title": "WATCH: McCarthy on the loss to the Jaguars",
+  "date": "2026-12-15",
+  "duration": 333,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/steelers/wsxfehpypbs2sxnot64n.jpg",
+  "kind": "postgame",
+  "after_week": 14,
+  "coach": "Mike McCarthy",
+  "words": 1253,
+  "model": "claude-sonnet-5-5",
+  "headline": "Steelers' run game and red-zone offense stalled in a 27-9 loss; McCarthy admits the offense is a 'work in progress' with Mason Rudolph and says Jaylen Warren is a defensive focal point.",
+  "summary": "McCarthy was disappointed in the result but not in the players' effort, saying the offense was not clean: penalties, missed assignments, and poor first-down production left Pittsburgh in second-and-long most of the night. He singled out the red zone, where early trips produced no touchdowns, and said he starts any self-critique with his own play calling and the run game. He said the run game is key to the team's identity and it never got going. Asked about Jaylen Warren, he said Warren is a focal point for defenses and that his production was extremely high early in the season. He credited Jacksonville for sticking with its five-man-front base look on first down. He praised the defense for keeping the Steelers in the game. On Mason Rudolph, he described up-and-down play with some extended plays and tough looks, and called the quarterback and offensive staff, himself included, a work in progress still finding the right concepts. He acknowledged slow road starts (fourth time trailing by double digits at half) and said the staff will apply self-scout corrections in Wednesday's game plan ahead of Baltimore.",
+  "injuries": [],
+  "signals": [
+   {
+    "player": "Jaylen Warren",
+    "topic": "usage",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Warren remains a focal point of opposing defenses, and the Steelers need to get their run game going",
+    "note": "Warren's early-season production has been stifled by defenses keying on him, and McCarthy offered no concrete fix beyond improving the run game overall.",
+    "quote": "he's definitely a focal point. You know his production early was was extremely high.",
+    "player_id": "00-0037228",
+    "t": 112,
+    "t_exact": true
+   },
+   {
+    "player": "Mason Rudolph",
+    "topic": "role",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Rudolph will keep working with the offensive staff to find concepts he is comfortable with and that beat defenses",
+    "note": "McCarthy called the Rudolph-led offense a work in progress, so expect continued inconsistency in the passing game.",
+    "quote": "a little bit of a work in progress.",
+    "player_id": "00-0034771",
+    "t": 74,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Red zone and first down",
+    "detail": "The offense failed to score touchdowns on early red-zone trips and played from second-and-long most of the game; McCarthy will start by reviewing his play calling."
+   },
+   {
+    "topic": "Run game",
+    "detail": "Jacksonville stuck with a five-man front on first down, and Pittsburgh never established the run. McCarthy called it a key part of the team's identity."
+   },
+   {
+    "topic": "Slow road starts",
+    "detail": "This was the fourth time this season Pittsburgh trailed by double digits at halftime. McCarthy said two road games remain and that the staff will apply corrections and self-scout in Wednesday's game plan."
+   },
+   {
+    "topic": "Defense",
+    "detail": "McCarthy said the defense did a really good job keeping the Steelers in the game."
+   }
+  ],
+  "opponent": "Baltimore"
+ },
+ {
+  "id": "PIT:watch-mccarthy-previews-week-15-against-ravens",
+  "team": "PIT",
+  "url": "https://www.steelers.com/video/watch-mccarthy-previews-week-15-against-ravens",
+  "title": "WATCH: McCarthy Previews Week 15 against Ravens",
+  "date": "2026-12-15",
+  "duration": 904,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/steelers/zkd9iwailpqb64xlk0ac.jpg",
+  "kind": "day_after",
+  "after_week": 14,
+  "coach": "Mike McCarthy",
+  "words": 3196,
+  "model": "claude-sonnet-5-5",
+  "headline": "Mason Rudolph remains the starter vs. Baltimore, but McCarthy admits the offense is still a work in progress. The run game has slipped, the passing game is not where it needs to be, and Roman Wilson and Max Hurleman are in line for more snaps.",
+  "summary": "McCarthy was candid after the road loss, saying the offense was bad on first down and in situational football, with too many second-and-longs and seven first-half penalties. He tied the slower play to the quarterback change and said the run game is not executing some concepts as cleanly as it did early in the year. He plans to make adjustments, such as not tossing the ball on wide zone in the rain. He does not expect offensive line changes and says the group is healthy. He stressed that consistent five-man line continuity drives winning. He shut down any idea of giving Will a series and said the focus is Mason going out to beat Baltimore. He said Roman Wilson deserves more opportunities, and that Max is one of the players who has earned more playing time. McCarthy defended DK Metcalf's passion and big plays, called the hot-route mix-up with Mason a competitive moment rather than a negative, and declined to discuss the back-and-forth with Travis Hunter. He praised Spencer Anderson's versatility, said the defense started well but struggled on third down, and said the team needs its ninth win.",
+  "injuries": [
+   {
+    "player": "Mason McCormick",
+    "status": "unclear",
+    "detail": "McCarthy said 'Mason' was in the building today and is 'ahead of schedule' while discussing the offensive line. It is unclear whether he meant McCormick or Rudolph, so this is not confirmed. He also said the whole offensive line is 'very healthy'.",
+    "player_id": "00-0039358"
+   },
+   {
+    "player": "Roman Wilson",
+    "status": "returning",
+    "detail": "McCarthy said he likes what Wilson has done since coming back. Wilson was making strides before he got hurt.",
+    "player_id": "00-0039739"
+   }
+  ],
+  "signals": [
+   {
+    "player": "Mason Rudolph",
+    "topic": "role",
+    "signal": "watch",
+    "tone": "neutral",
+    "claim": "Rudolph will start against Baltimore, with no planned series for Will.",
+    "note": "Rudolph's job is safe for now, but McCarthy says the offense is still building rhythm and a go-to call sheet around him, so expect a limited ceiling.",
+    "quote": "We're preparing for Mason to to go beat Baltimore.",
+    "player_id": "00-0034771",
+    "t": 482,
+    "t_exact": true
+   },
+   {
+    "player": "Roman Wilson",
+    "topic": "usage",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Roman Wilson will get more opportunities in the passing game.",
+    "note": "Wilson has had a couple of big plays on few targets, and the coach is publicly saying he deserves more work, which makes him a bench or stash watch.",
+    "quote": "definitely he deserves more opportunities.",
+    "player_id": "00-0039739",
+    "t": 356,
+    "t_exact": true
+   },
+   {
+    "player": "Max Hurleman",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Max has earned more playing time in the rotating personnel groups.",
+    "note": "McCarthy only said 'Max' while discussing receiver playing time, so this is likely Hurleman. If so, he could cut into other receivers' snaps.",
+    "quote": "some guys have earned more playing time. You know Max is one of them.",
+    "player_id": "00-0040618",
+    "t": 340,
+    "t_exact": true
+   },
+   {
+    "player": "DK Metcalf",
+    "topic": "other",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "",
+    "note": "McCarthy backed Metcalf's play and big plays and said the hot-route reaction with Rudolph was proper. His emotions and the back-and-forth with Travis Hunter stay a discipline risk, but no role change was suggested.",
+    "quote": "he plays with tremendous passion and energy.",
+    "player_id": "00-0035640",
+    "t": 413,
+    "t_exact": true
+   },
+   {
+    "player": "Jaylen Warren",
+    "topic": "usage",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "The staff will adjust run concepts, such as not tossing the ball on wide zone in rain.",
+    "note": "The run game has dipped over the last five games, and McCarthy blamed execution and strong defenses rather than a role change. Expect scheme tweaks, not a shift in backfield usage. The question said 'Jalen', which is assumed to mean Warren.",
+    "quote": "we're being defended within the nature of the defense.",
+    "player_id": "00-0037228",
+    "t": 70,
+    "t_exact": true
+   },
+   {
+    "player": "Spencer Anderson",
+    "topic": "depth_chart",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "Anderson will keep playing on the left side of the offensive line after earlier reps on the right side.",
+    "note": "Anderson's versatility keeps him in the lineup, but the line, and the run game with it, is still adjusting.",
+    "quote": "the way he's able to play multiple positions has been impressive.",
+    "player_id": "00-0038645",
+    "t": 828,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Offensive struggles",
+    "detail": "McCarthy blamed first-down production, too many second-and-longs, seven first-half penalties, and poor situational football. He called the offense a work in progress after the quarterback change and said the passing game 'is not where we need it to be'."
+   },
+   {
+    "topic": "Offensive line",
+    "detail": "McCarthy does not anticipate line changes and said the group is healthy. He argued that consecutive starts by the same five linemen correlate with winning."
+   },
+   {
+    "topic": "Red zone and third down",
+    "detail": "He said the staff is leaning on the run in the red zone and called the third-and-short conversion rate fair criticism. He said the team has actually run the ball better on third down over the last month."
+   },
+   {
+    "topic": "Road struggles",
+    "detail": "McCarthy called the road struggles part of a team's growth and stressed communication. He said the defense started well, but the offense had too many penalties and second-and-longs. The next two games are at home, and the team needs its ninth win."
+   },
+   {
+    "topic": "End-of-half clock management",
+    "detail": "McCarthy said the team was not clean enough in the end-of-first-half situation, including a fumble and confusion about the ball being moved, and never wants to rely on the officials."
+   },
+   {
+    "topic": "Defense",
+    "detail": "He said the defense started the game well, but the opponent did a good job chipping the ends and won on third down."
+   }
+  ],
+  "opponent": "Baltimore Ravens"
+ },
+ {
+  "id": "SEA:head-coach-mike-macdonald-talks-week-14-win-looks-ahead-to-matchup-vs-eagles",
+  "team": "SEA",
+  "url": "https://www.seahawks.com/video/head-coach-mike-macdonald-talks-week-14-win-looks-ahead-to-matchup-vs-eagles",
+  "title": "Head Coach Mike Macdonald Talks Week 14 Win, Looks Ahead To Matchup vs. Eagles",
+  "date": "2026-12-15",
+  "duration": 1145,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/seahawks/zebazglrqvjh7jkkrcxs.jpg",
+  "kind": "first_practice",
+  "after_week": 14,
+  "coach": "Mike Macdonald",
+  "words": 3915,
+  "model": "claude-sonnet-5-5",
+  "headline": "Safety Ty Okada is out this week and week-to-week after re-imaging, so Rodney Thomas II is expected to fill in; Abe Lucas is day-to-day and Devon Witherspoon is being moved closer to the ball.",
+  "summary": "Macdonald said Ty Okada will miss this week's game against the Eagles. The team will re-image the injury late this week or early next week, and he is week-to-week with no IR move for now. Macdonald called the positive news after the scary on-field moment an answered prayer. He praised Rodney Thomas II's preparation and practice habits, and said Thomas will be ready to go. On the offensive line, Abe Lucas is touch-and-go and day-to-day, Quenton Nelson is on a plan similar to last week's, and Josh Jones is the fallback if Lucas can't play. Macdonald also praised Grey Zabel's learning curve on the right side. He described second-half success as a series of small in-game adjustments, not big halftime overhauls, and said the red zone defense has improved over the last 5-6 weeks. He said the staff has made a concerted effort over about half the season to get Devon Witherspoon closer to the ball, partly by moving Nick Emmanwori to dime or boundary corner and Witherspoon to nickel. Looking ahead, he praised the Eagles' Joe Milton for his arm and his ability to extend plays, and spoke warmly of his former corner Riq Woolen.",
+  "injuries": [
+   {
+    "player": "Ty Okada",
+    "status": "out",
+    "detail": "Out this week. The team will re-image the injury late this week or early next week and call him week-to-week. He is not on IR. Macdonald said there's a good chance he returns at some point.",
+    "player_id": ""
+   },
+   {
+    "player": "Abraham Lucas",
+    "status": "questionable",
+    "detail": "Described as touch-and-go and day-to-day, to be taken throughout the week.",
+    "player_id": "00-0037812"
+   },
+   {
+    "player": "Quenton Nelson",
+    "status": "unclear",
+    "detail": "Macdonald said he'll be on a plan similar to last week's, without giving specifics.",
+    "player_id": "00-0034342"
+   }
+  ],
+  "signals": [
+   {
+    "player": "Ty Okada",
+    "topic": "injury",
+    "signal": "down",
+    "tone": "hedged",
+    "claim": "Okada will miss this week's game against the Eagles and is week-to-week after re-imaging.",
+    "note": "The safety is out at least this week with no firm return date, so downgrade him in IDP leagues.",
+    "quote": "he's going to be out this week.",
+    "player_id": "",
+    "t": 59,
+    "t_exact": true
+   },
+   {
+    "player": "Rodney Thomas II",
+    "topic": "depth_chart",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Thomas will take over at safety with Okada out and will be ready to go this week.",
+    "note": "He is the next man up at safety and should see a bigger IDP role while Okada is out.",
+    "quote": "he'll do the same thing this week and he'll be ready to go.",
+    "player_id": "",
+    "t": 377,
+    "t_exact": true
+   },
+   {
+    "player": "Grey Zabel",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Zabel will keep playing on the right side of the line.",
+    "note": "His steady development on the right side supports more stable offensive line play.",
+    "quote": "very impressed with like, the learning curve that he's taken on the right",
+    "player_id": "00-0040639",
+    "t": 390,
+    "t_exact": true
+   },
+   {
+    "player": "Abraham Lucas",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Lucas's availability this week will be decided day by day.",
+    "note": "His status affects pass protection for Sam Darnold and the receivers, so check the injury report later in the week.",
+    "quote": "kind of a day by day",
+    "player_id": "00-0037812",
+    "t": 476,
+    "t_exact": true
+   },
+   {
+    "player": "Quenton Nelson",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Nelson will follow a practice plan similar to last week's.",
+    "note": "His return has coincided with far fewer sacks on Darnold, so any setback would matter.",
+    "quote": "Q will be on a Similar plan as last week.",
+    "player_id": "00-0034342",
+    "t": 480,
+    "t_exact": true
+   },
+   {
+    "player": "Josh Jones",
+    "topic": "depth_chart",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Jones will step in on the offensive line if Lucas can't play.",
+    "note": "He is the fallback tackle if Lucas is out, and Macdonald said he is improving each game.",
+    "quote": "if we need Josh to be ready to go",
+    "player_id": "00-0036363",
+    "t": 512,
+    "t_exact": true
+   },
+   {
+    "player": "Derick Hall",
+    "topic": "other",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "",
+    "note": "Macdonald stood by Hall despite a costly 15-yard penalty and signaled no change to his role.",
+    "quote": "he made a poor decision in that moment.",
+    "player_id": "",
+    "t": 455,
+    "t_exact": true
+   },
+   {
+    "player": "Devon Witherspoon",
+    "topic": "scheme",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Witherspoon will keep being moved around, including to nickel, to get him closer to the ball.",
+    "note": "More snaps near the ball raise his chances for tackles, sacks and takeaways in IDP formats.",
+    "quote": "we've made a more concerted effort over the last maybe half the season",
+    "player_id": "",
+    "t": 782,
+    "t_exact": true
+   },
+   {
+    "player": "Nick Emmanwori",
+    "topic": "role",
+    "signal": "watch",
+    "tone": "neutral",
+    "claim": "Emmanwori will keep lining up at dime and sometimes at boundary corner so Witherspoon can play nickel.",
+    "note": "His alignment is flexible, which could affect his usage and stat profile week to week.",
+    "quote": "We've moved Nick a little bit now to like boundary corner on some situations",
+    "player_id": "",
+    "t": 815,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Halftime and in-game adjustments",
+    "detail": "Macdonald said halftime is only about two minutes of scheme talk. He said the staff makes many small in-game adjustments, helped by tablets and new tendency-tracking tech, instead of sweeping changes."
+   },
+   {
+    "topic": "Red zone defense",
+    "detail": "Macdonald said teams were running on Seattle early in the season. The recent improvement came from fixing that and keeping calls within the defense's wheelhouse. Touchdowns allowed lately have mostly come on third down, and a goal-line takeaway in the last game helped seal the win."
+   },
+   {
+    "topic": "Blitz design",
+    "detail": "A blitz the staff nearly dropped was one the players liked in practice. Defensive coordinator Aden Durde suggested it as the first third-down call of the game, and it produced a sack. Macdonald said Seattle is not a big man-coverage team, so man calls serve as change-ups."
+   },
+   {
+    "topic": "Offensive line and protection",
+    "detail": "Macdonald credited Quenton Nelson's return for the improved pass protection (Darnold was sacked nine times against San Francisco). He stressed that the whole group's unselfish decisions mattered too."
+   },
+   {
+    "topic": "Short-week schedule",
+    "detail": "This is the second short week in a row, and Tuesday works as a de facto Wednesday with a walk-through. The outline of the week will be similar to last week's."
+   },
+   {
+    "topic": "Eagles matchup",
+    "detail": "Macdonald praised Joe Milton's decisiveness, strong arm and ability to extend plays and still throw downfield. He called Saquon Barkley a dang good back on tape. He spoke fondly of his former corner Riq Woolen, who is on the other side."
+   }
+  ],
+  "opponent": "Philadelphia Eagles"
  }
 ]
