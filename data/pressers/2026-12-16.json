@@ -1,5 +1,1419 @@
 [
  {
+  "id": "DAL:brian-schottenheimer-we-ve-got-four-games-to-clean-it-up-press-conference",
+  "team": "DAL",
+  "url": "https://www.dallascowboys.com/video/brian-schottenheimer-we-ve-got-four-games-to-clean-it-up-press-conference",
+  "title": "Brian Schottenheimer: “We’ve Got Four Games to Clean It Up” | Press Conference",
+  "date": "2026-12-16",
+  "duration": 776,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/cowboys/aacacoy4u0rxuly8zxqp.jpg",
+  "kind": "midweek",
+  "after_week": 13,
+  "coach": "Brian Schottenheimer",
+  "words": 2870,
+  "model": "claude-sonnet-5-5",
+  "headline": "Tight end Jake Ferguson and WR Jonathan Mingo return to limited practice, Terence Steele is still out of practice, and Dallas expects a run-heavy Rams game plan.",
+  "summary": "Schottenheimer previewed the Rams as a committed running team. They lean on 13 personnel and two-back 'pony' looks with Kyren Williams and Corum, and they use duo and 'turn' schemes to win time of possession. He called run fits, gap integrity, tackling and block destruction the keys. He said Dallas matches up well inside with Quinnen Williams, Kenny Clark and Otito Ogbonnia, but must be sharper on the edges against 13 personnel. On injuries, Jake Ferguson will be limited at practice and Mingo will get some work. Steele is still out of practice but progressing, and his game-day availability is uncertain. Jaishawn Barham will earn playing time through practice performance, not a guaranteed role. The coach praised George Pickens as talented and still productive, while saying CeeDee Lamb's incredible year overshadowed him. He stressed fundamentals and individual periods for the last four games, and called out penalties, sloppy hands, turnovers and finishing games in all three phases. He also spoke highly of Matthew Stafford, Sean McVay, and Rams defenders Quentin Lake and Chris Shula's scheme.",
+  "injuries": [
+   {
+    "player": "Jake Ferguson",
+    "status": "limited",
+    "detail": "Will be limited in practice today but will get some work in.",
+    "player_id": "00-0038041"
+   },
+   {
+    "player": "Jonathan Mingo",
+    "status": "limited",
+    "detail": "Will get some work in at practice today.",
+    "player_id": "00-0039062"
+   },
+   {
+    "player": "Terence Steele",
+    "status": "unclear",
+    "detail": "Nicknamed 'Terp' in the press conference. Still out of practice, doing some work off to the side and progressing well. Game-day availability is uncertain, with the coach saying 'still early in the week.'",
+    "player_id": "00-0036036"
+   }
+  ],
+  "signals": [
+   {
+    "player": "Jake Ferguson",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Ferguson will be limited in Wednesday's practice but will participate.",
+    "note": "He is practicing, which is a good sign, but the limited status means his Week 16 availability should be tracked through the rest of the week's reports.",
+    "quote": "Ferg is going to be limited. But he'll get some work in today.",
+    "player_id": "00-0038041",
+    "t": 365,
+    "t_exact": true
+   },
+   {
+    "player": "Terence Steele",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Steele remains out of practice but is progressing; whether he plays on game day is undecided.",
+    "note": "If Steele is out, the offensive line shifts, which could affect pass protection and the run game.",
+    "quote": "But will it be enough for game day? We'll see.",
+    "player_id": "00-0036036",
+    "t": 376,
+    "t_exact": true
+   },
+   {
+    "player": "Jaishawn Barham",
+    "topic": "depth_chart",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Barham must earn game-day snaps through practice performance, assignments and communication.",
+    "note": "His role is conditional on practice performance, so he is a watch-only defensive piece until he is confirmed active.",
+    "quote": "They have to show us by performing well in practice",
+    "player_id": "",
+    "t": 239,
+    "t_exact": true
+   },
+   {
+    "player": "George Pickens",
+    "topic": "role",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "",
+    "note": "The coach is happy with Pickens' production and off-field work, but he framed CeeDee Lamb's season as the bigger story, so there is no signal of a role change.",
+    "quote": "creating problems for people, but still a really good year",
+    "player_id": "00-0037247",
+    "t": 129,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Rams run game",
+    "detail": "Dallas expects a heavy run diet from the Rams, with 13 personnel, two-back 'pony' looks and duo/turn schemes. Schottenheimer says they try to bleed the clock."
+   },
+   {
+    "topic": "Dallas run defense",
+    "detail": "He pointed to run fits, hesitation, tackling and block destruction as the issues, and said they are not just a linebacker problem. He likes the interior matchup but wants better edge play against 13 personnel."
+   },
+   {
+    "topic": "Practice and fundamentals",
+    "detail": "Dallas is back to a normal practice schedule after the bye, with a full day Wednesday and full pads Thursday. Individual periods and technique are the focus because fundamentals matter late in the season."
+   },
+   {
+    "topic": "Season outlook",
+    "detail": "He says the team is 'not where we want to be' but has four games to clean up penalties, sloppy hands, and turnovers to finish strong."
+   },
+   {
+    "topic": "Rams defense",
+    "detail": "He praised their deep front rotation, Quentin Lake's versatility and coordinator Chris Shula. He expects plenty of overload pressures and DB blitzes."
+   },
+   {
+    "topic": "Linebacker usage",
+    "detail": "Asked whether a linebacker is an inside or outside player, the coach said he can do both, stopping the run inside and setting edges or rushing the passer. The player's identity is unclear in the transcript, so no signal is attached."
+   }
+  ],
+  "opponent": "Los Angeles Rams"
+ },
+ {
+  "id": "DET:campbell-on-week-15-matchup",
+  "team": "DET",
+  "url": "https://www.detroitlions.com/video/campbell-on-week-15-matchup",
+  "title": "Campbell on Week 15 matchup",
+  "date": "2026-12-16",
+  "duration": 710,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/lions/lgnufugi2xiy03jubygm.jpg",
+  "kind": "first_practice",
+  "after_week": 14,
+  "coach": "Dan Campbell",
+  "words": 2334,
+  "model": "claude-sonnet-5-5",
+  "headline": "Lions' offensive line is banged up for Sunday night at Minnesota, with a new tackle plan due by Thursday. Goff's QB sneak remains a regular tool behind the Ratledge/Scruggs/Mahogany interior.",
+  "summary": "Campbell called the Vikings a strong divisional opponent playing in a very loud building. He praised their defense for creating chaos and pressure, even without Van Ginkel. He said the offense is better and more explosive with Cousins back and No. 18 as dynamic as ever, and he singled out their backfield, an improved line, and Pryce as a dangerous returner. On the Lions' own offensive line, he said they will set a starting plan on Wednesday, add pads on Thursday, and use the next two days to see whether they need to change anything. He said he won't mandate knee braces and that Cochran's meniscus tear was not something a brace could have prevented. He credited the front office and coaches for the team's depth and said players may take on different jobs to spread the load across the roster. He explained the recent success on quarterback sneaks by pointing to Goff's knack for it and the interior line's leverage. He told offensive coordinator Drew Petzing not to restrict the offense, but to find what the players do best and adjust once the new line pieces are settled.",
+  "injuries": [
+   {
+    "player": "Devin Cochran",
+    "status": "out",
+    "detail": "Campbell described his injury as a meniscus tear that happened on a routine set. He said a brace would not have prevented it.",
+    "player_id": "00-0037414"
+   }
+  ],
+  "signals": [
+   {
+    "player": "Jared Goff",
+    "topic": "scheme",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Goff will keep running quarterback sneaks when the Lions need short yardage.",
+    "note": "Goff's sneak ability keeps the offense efficient in short yardage and goal-line spots, which helps his and the offense's touchdown upside.",
+    "quote": "Goff's got a knack, you know, if you need it.",
+    "player_id": "00-0033106",
+    "t": 448,
+    "t_exact": true
+   },
+   {
+    "player": "Tate Ratledge",
+    "topic": "role",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "Ratledge remains part of the starting interior line trio.",
+    "note": "A stable, well-regarded interior helps the run game and sneaks while the tackle spots are in flux.",
+    "quote": "they get off the ball. They play with leverage.",
+    "player_id": "00-0040728",
+    "t": 443,
+    "t_exact": true
+   },
+   {
+    "player": "Juice Scruggs",
+    "topic": "role",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "Scruggs remains part of the starting interior line trio.",
+    "note": "Interior stability matters more with tackle injuries elsewhere on the line.",
+    "quote": "they get off the ball. They play with leverage.",
+    "player_id": "00-0038936",
+    "t": 443,
+    "t_exact": true
+   },
+   {
+    "player": "Christian Mahogany",
+    "topic": "role",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "Mahogany remains part of the starting interior line trio.",
+    "note": "The coach trusts the interior line, which supports the run game and quarterback sneaks.",
+    "quote": "they get off the ball. They play with leverage.",
+    "player_id": "00-0039408",
+    "t": 443,
+    "t_exact": true
+   },
+   {
+    "player": "Devin Cochran",
+    "topic": "injury",
+    "signal": "down",
+    "tone": "negative",
+    "claim": "Cochran is out with a torn meniscus.",
+    "note": "His loss adds to the offensive line injuries and forces reshuffling at tackle.",
+    "quote": "Like Cochran was meniscus.",
+    "player_id": "00-0037414",
+    "t": 223,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Offensive line",
+    "detail": "The coaches will set a starting point for the tackle spots on Wednesday, then pad up Thursday to get reps for players who haven't played in a while. They will decide by the end of the week whether to change the plan. Campbell did not name the tackles."
+   },
+   {
+    "topic": "Knee braces",
+    "detail": "Campbell doesn't require braces and leaves the choice to players. He said they can't prevent every injury, such as Cochran's meniscus tear."
+   },
+   {
+    "topic": "Depth and roster approach",
+    "detail": "Campbell credited the front office and position coaches for depth built after earlier injuries. He said some players may take on different jobs, spreading the load across the active roster."
+   },
+   {
+    "topic": "Offensive approach",
+    "detail": "He told Petzing not to restrict the offense, and the plan is to do what the players do best. Any changes will depend on how the new offensive line pieces look in practice over the next two to three days."
+   },
+   {
+    "topic": "Vikings",
+    "detail": "He called the Vikings' defense very good at pressure and forcing errors. On offense, he said they are better and more explosive with Cousins back, with Jefferson (No. 18) still dynamic. He also noted Pryce is a dangerous returner."
+   },
+   {
+    "topic": "Backup linemen",
+    "detail": "Two linemen who are not on the roster list, referred to as Hubbard and Beecham, are filling in. Campbell said Hubbard knows the terminology from last year and Beecham is a quick learner, and he expects no mental lapses from either."
+   }
+  ],
+  "opponent": "Minnesota Vikings"
+ },
+ {
+  "id": "GB:matt-lafleur-vs-jeff-hafley-will-come-down-to-who-can-execute-the-best-dec-16-2026",
+  "team": "GB",
+  "url": "https://www.packers.com/video/matt-lafleur-vs-jeff-hafley-will-come-down-to-who-can-execute-the-best-dec-16-2026",
+  "title": "Matt LaFleur vs. Jeff Hafley will come down to ‘who can execute the best'",
+  "date": "2026-12-16",
+  "duration": 732,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/packers/ffmdyfa7idsjbncn8vdw.jpg",
+  "kind": "first_practice",
+  "after_week": 14,
+  "coach": "Matt LaFleur",
+  "words": 2362,
+  "model": "claude-sonnet-5-5",
+  "headline": "Packers are back to a healthy two-back look with Josh Jacobs and Chris Brooks both available, and Savion Williams' receiving growth is earning him third-down targets. Kevin Zeitler is expected to practice after the best O-line game of the season.",
+  "summary": "LaFleur framed the Week 15 game against Jeff Hafley's Dolphins as coming down to execution, since the two coaches know each other well from two years of working together. He said the Packers weren't detailed enough in some critical moments of the loss to Buffalo and that the responsibility falls on coaches first, then players. He praised Savion Williams' growth as a big, physical receiver with good hands who has come through when the ball goes his way on third downs. He said Jacobs and Brooks both being healthy again lets the offense bring back more two-back looks, which gives defenses another layer to prepare for. Kevin Zeitler came out of the game fine and will practice. LaFleur called the offensive line's performance the best of the year, with the offense in rhythm, efficient in the run game, and giving Jordan Love time. He pushed back on a Bills lineman's claim that the Packers' defensive line quit, conceding Buffalo got the better of them but saying the tape showed effort. Wednesday was a non-padded jog-through day, and he said the sports-science balance of health versus padded reps guides how he schedules practice.",
+  "injuries": [
+   {
+    "player": "Kevin Zeitler",
+    "status": "full",
+    "detail": "Came out of the Buffalo game okay and is expected to practice Wednesday, per LaFleur's 'Yes.' Wednesday was a jog-through day, so his workload is not fully clear.",
+    "player_id": "00-0029592"
+   },
+   {
+    "player": "Josh Jacobs",
+    "status": "returning",
+    "detail": "LaFleur said he missed time earlier, is now back and healthy, and is contributing again.",
+    "player_id": "00-0035700"
+   },
+   {
+    "player": "Chris Brooks",
+    "status": "returning",
+    "detail": "LaFleur said he missed a lot of time earlier, is now back and healthy, and is contributing again.",
+    "player_id": "00-0038685"
+   }
+  ],
+  "signals": [
+   {
+    "player": "Savion Williams",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Will keep getting targets on third downs as a physical receiver, with defenses focused on Matthew Golden and Christian Watson.",
+    "note": "He's become a trusted third-down target, but LaFleur said the ball goes where the play design sends it, so his volume is not guaranteed.",
+    "quote": "He's a big physical guy that can run and he's got really good hands.",
+    "player_id": "00-0040009",
+    "t": 86,
+    "t_exact": true
+   },
+   {
+    "player": "Josh Jacobs",
+    "topic": "scheme",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "With Jacobs and Chris Brooks both healthy, the offense will use more two-back sets.",
+    "note": "More two-back looks could cut into Jacobs' touches, or open up his lanes, depending on how the carries split.",
+    "quote": "now having them both back and they're doing a good job and being healthy",
+    "player_id": "00-0035700",
+    "t": 339,
+    "t_exact": true
+   },
+   {
+    "player": "Chris Brooks",
+    "topic": "usage",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Will be used alongside Josh Jacobs in two-back sets now that he is healthy.",
+    "note": "His healthy return gives him a defined complementary role, but the touch split is unclear.",
+    "quote": "I think it just adds another layer that the defense has to prepare for.",
+    "player_id": "00-0038685",
+    "t": 342,
+    "t_exact": true
+   },
+   {
+    "player": "Kevin Zeitler",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Zeitler will practice Wednesday and remain a key starter on the line.",
+    "note": "The line played its best game of the year with him, which helps Jordan Love's protection and the run game.",
+    "quote": "I thought that was the best our O line's played this year.",
+    "player_id": "00-0029592",
+    "t": 526,
+    "t_exact": true
+   },
+   {
+    "player": "Jordan Love",
+    "topic": "usage",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "",
+    "note": "LaFleur was non-committal on whether Love should have run on a third-and-5 instead of throwing, so his designed or scramble rushing upside remains situational.",
+    "quote": "if you think you can move the sticks or not with your legs",
+    "player_id": "00-0036264",
+    "t": 166,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Dolphins quarterbacks",
+    "detail": "LaFleur said he has a lot of love for both Malik Willis and Kyle McCord. He called Willis a dual threat who gave Green Bay problems in the past and praised McCord's poise. Hafley hasn't said who will start."
+   },
+   {
+    "topic": "Bills lineman's comments",
+    "detail": "LaFleur disputed a Bills offensive lineman's claim that the defensive line quit, saying the tape showed it was not the case, though execution was far from perfect and Buffalo won the matchup."
+   },
+   {
+    "topic": "Practice approach",
+    "detail": "Wednesday was a jog-through, non-padded day focused on recovery and extra reps. LaFleur said he'd like to practice in pads daily but is balancing health, using advice from sports-science staff."
+   },
+   {
+    "topic": "Late-game execution",
+    "detail": "He said the Packers lacked detail in a few critical moments of the last game, including secondary miscommunications, and that it falls on coaches first and then players."
+   }
+  ],
+  "opponent": "Miami Dolphins"
+ },
+ {
+  "id": "IND:indianapolis-colts-head-coach-shane-steichen-midweek-update-colts-at-tennessee-titans",
+  "team": "IND",
+  "url": "https://www.colts.com/video/indianapolis-colts-head-coach-shane-steichen-midweek-update-colts-at-tennessee-titans",
+  "title": "Shane Steichen: Midweek update, Colts at Titans",
+  "date": "2026-12-16",
+  "duration": 547,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/colts/weoksw1ch158oyxe0v5a.jpg",
+  "kind": "first_practice",
+  "after_week": 14,
+  "coach": "Shane Steichen",
+  "words": 2076,
+  "model": "claude-sonnet-5-5",
+  "headline": "Sauce Gardner is out for the year on IR with a neck fracture, Alec Pierce is not practicing yet, and Anthony Richardson is the clear QB1 going forward.",
+  "summary": "Steichen opened by confirming Sauce Gardner goes on IR for the rest of the season with a fractured vertebra in his neck, suffered on the fumble recovery. It won't need surgery and will heal on its own. Alec Pierce is not practicing right now. Steichen praised Anthony Gould for making plays down the field and playing with confidence in his new receiver role, including his first career touchdown. On the backfield, Seth McGowan may return and is a good change of pace, but Jonathan Taylor is running well and plays will be tagged for McGowan if he is up for it. Steichen explained that he saw a look on tape and put Tyler Warren in the backfield for the option trick play. He spent much of the session praising Anthony Richardson's recent play: the blitz-zero check, taking the easy completions, pocket poise and maturity. He wants that trend to continue over the next four games. He also said the defense is hungry to build on the shutout in Philadelphia, and that the Titans' Cam Ward is playing at a high level.",
+  "injuries": [
+   {
+    "player": "Sauce Gardner",
+    "status": "ir",
+    "detail": "Out for the rest of the season with a fractured vertebra in his neck from the fumble recovery. No surgery is needed and it will heal on its own.",
+    "player_id": ""
+   },
+   {
+    "player": "Alec Pierce",
+    "status": "questionable",
+    "detail": "Asked if he could practice this week, Steichen said 'not right now'. No injury details were given.",
+    "player_id": "00-0037664"
+   },
+   {
+    "player": "Seth McGowan",
+    "status": "questionable",
+    "detail": "Asked if he is likely to play this week, Steichen would only say 'we'll see how it goes'. No injury details were given.",
+    "player_id": "00-0041125"
+   }
+  ],
+  "signals": [
+   {
+    "player": "Anthony Richardson",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Richardson will keep playing over the next four games, and his recent play is sustainable.",
+    "note": "Steichen is clearly backing Richardson as the QB, citing his growth in reading blitzes, poise and decision-making.",
+    "quote": "really looking forward to him to continue that trend",
+    "player_id": "00-0039164",
+    "t": 331,
+    "t_exact": true
+   },
+   {
+    "player": "Anthony Gould",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Gould will keep getting opportunities as a receiver and making plays down the field.",
+    "note": "Gould is earning a real receiver role after his first career touchdown, and he becomes more relevant with Pierce not practicing.",
+    "quote": "now getting his opportunity as a receiver. He's making plays down the field.",
+    "player_id": "00-0039816",
+    "t": 80,
+    "t_exact": true
+   },
+   {
+    "player": "Alec Pierce",
+    "topic": "injury",
+    "signal": "down",
+    "tone": "hedged",
+    "claim": "Pierce will not practice early this week.",
+    "note": "Pierce's availability for Sunday is in doubt, which would push more targets to Gould and others.",
+    "quote": "Uh, not right now.",
+    "player_id": "00-0037664",
+    "t": 44,
+    "t_exact": true
+   },
+   {
+    "player": "Seth McGowan",
+    "topic": "usage",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "If McGowan is healthy he will serve as a change-of-pace back, with plays tagged for him.",
+    "note": "McGowan's return would be a minor handcuff-type threat to Taylor's touches, and he may have value only if he plays.",
+    "quote": "obviously Seth is a good change of pace for us.",
+    "player_id": "00-0041125",
+    "t": 117,
+    "t_exact": true
+   },
+   {
+    "player": "Jonathan Taylor",
+    "topic": "usage",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "Taylor remains the lead back, with McGowan getting some tagged plays if he is up for it.",
+    "note": "Taylor's workload looks safe, though some touches could be trimmed if McGowan returns.",
+    "quote": "JT is running well.",
+    "player_id": "00-0036223",
+    "t": 119,
+    "t_exact": true
+   },
+   {
+    "player": "Tyler Warren",
+    "topic": "scheme",
+    "signal": "watch",
+    "tone": "neutral",
+    "claim": "Warren can be shifted into the backfield in red-zone packages, as on the option trick play.",
+    "note": "Warren's versatility could create occasional unconventional red-zone usage.",
+    "quote": "let's shift Tyler to the backfield",
+    "player_id": "00-0040128",
+    "t": 217,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Defense",
+    "detail": "After the shutout in Philadelphia, which included holding the opponent to 0-for-8 on third down, Steichen says the defense is very hungry to repeat it. He stressed consistency in preparation."
+   },
+   {
+    "topic": "Titans / Cam Ward",
+    "detail": "Steichen said Ward is playing on rhythm and timing with tempo, with 9 TD to 1 INT and about 73% completions. The Titans' top receiver is averaging about 113 yards a game. The Titans beat the Colts earlier this year and Steichen is using that as motivation."
+   },
+   {
+    "topic": "Richardson development",
+    "detail": "Steichen pointed to the blitz-zero check on third down, taking the easy checkdown to Taylor instead of forcing a post, and Richardson's maturity in owning mistakes. He declined to talk about Richardson's future or free agency."
+   }
+  ],
+  "opponent": "Tennessee Titans"
+ },
+ {
+  "id": "JAX:liam-coen-on-big-opportunity-to-respond-in-divisional-matchup-with-texans-press-conference",
+  "team": "JAX",
+  "url": "https://www.jaguars.com/video/liam-coen-on-big-opportunity-to-respond-in-divisional-matchup-with-texans-press-conference",
+  "title": "Liam Coen on Big Opportunity to Respond in Divisional Matchup with Texans | Press Conference",
+  "date": "2026-12-16",
+  "duration": 992,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/jaguars/qylxq1epk4k8g4ia8l4i.jpg",
+  "kind": "first_practice",
+  "after_week": 14,
+  "coach": "Liam Coen",
+  "words": 2953,
+  "model": "claude-sonnet-5-5",
+  "headline": "Trevor Lawrence is improving within the protocol but his Week 15 status at Houston is still unresolved; Quinn Ewers is the fallback and the game plan stays nearly the same either way.",
+  "summary": "Coen framed the Houston game as a chance to respond, with the division within reach. He said the team was proud of how it responded last week. Lawrence is getting better each day and attended install meetings, but he is still working through the protocol, so his availability is open. Coen said the plan would be very similar whether Lawrence or Quinn Ewers plays, because the offense wants few moving parts on the road. He wants fewer communication errors away from home and a full 60 minutes of physical play. He praised Lawrence's accuracy and zip against Tennessee, especially over the middle on third downs, and pointed to one late throw to Jakobi Meyers that was slightly off. He said Houston may show five-man down fronts and heavy personnel again, adding that the Texans just added to their defensive front. He also praised an offensive lineman's recent leadership and effort, and singled out Jordan Davis for his technique and for helping the linebackers behind him.",
+  "injuries": [
+   {
+    "player": "Trevor Lawrence",
+    "status": "questionable",
+    "detail": "Still in the protocol. Coen said he 'seems good today,' is getting better each day and was in meetings for the install. No decision on his availability for Houston.",
+    "player_id": "00-0036971"
+   },
+   {
+    "player": "Unclear (player Coen called 'Barker')",
+    "status": "unclear",
+    "detail": "A player was asked about after getting more practice last week. He told Coen 'don't ease me in' and is eager to get back out there. The name in the captions could not be matched confidently to one roster player (Parker Washington or Quinn Ewers are possibilities), so he is left out of signals.",
+    "player_id": ""
+   }
+  ],
+  "signals": [
+   {
+    "player": "Trevor Lawrence",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Lawrence continues through the protocol and may or may not start at Houston; the game plan is the same either way.",
+    "note": "He is trending the right way but not cleared, so his start is a late-week decision for QB-dependent lineups.",
+    "quote": "getting better each day, it seems like",
+    "player_id": "00-0036971",
+    "t": 47,
+    "t_exact": true
+   },
+   {
+    "player": "Quinn Ewers",
+    "topic": "role",
+    "signal": "watch",
+    "tone": "neutral",
+    "claim": "If Lawrence cannot play, Ewers would play with only minor tweaks to the game plan.",
+    "note": "He is the contingency starter, and Coen expects no major offensive changes if he plays.",
+    "quote": "it'll be a very similar game plan",
+    "player_id": "00-0040234",
+    "t": 121,
+    "t_exact": true
+   },
+   {
+    "player": "Jordan Davis",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Davis keeps disrupting the run game at nose tackle and helps the linebackers behind him make plays.",
+    "note": "His work helps the linebackers behind him, which helps IDP value for Foyesade Oluokun and Ventrell Miller.",
+    "quote": "he's extremely technical",
+    "player_id": "",
+    "t": 957,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Houston defense",
+    "detail": "Houston may again use five-down fronts and heavy personnel (12, 13, jumbo) to dare Jacksonville to throw. Coen said they just made an addition on the defensive front, which changes how the Jaguars attack with zone, gap or perimeter runs."
+   },
+   {
+    "topic": "Road game approach",
+    "detail": "Coen wants a limited inventory to avoid communication and alignment errors on the road. He wants the team to play a full 60 minutes of physical football like last week."
+   },
+   {
+    "topic": "Lawrence's play last week",
+    "detail": "Coen said Lawrence started about 2-for-8 in the rain, then found his accuracy and zip on a drive that included a throw to Josh Cameron over the middle. The one throw Coen wanted back was a late second-window ball to Jakobi Meyers."
+   },
+   {
+    "topic": "Offensive line leadership",
+    "detail": "Coen praised an offensive lineman for strong play against Jeffery Simmons, calling it one of his best games as a Jaguar. He credited recent leadership conversations and said the player set the tone for run and pass protection. The captions make the player's identity unclear (Ezra Cleveland is mentioned in the conversations)."
+   },
+   {
+    "topic": "Roster decisions",
+    "detail": "Coen said the staff makes personnel changes based on what is best 'on the grass,' while being honest with players. He said the locker room puts team success ahead of individual stats."
+   },
+   {
+    "topic": "Defensive front",
+    "detail": "Danny Striggow had a tackle for loss on a gun run with a tackle pull. Davis was the nose tackle who beat a single block on the play."
+   }
+  ],
+  "opponent": "Houston Texans"
+ },
+ {
+  "id": "LV:klint-kubiak-broncos-nfl-week-15-2026-season-x3717",
+  "team": "LV",
+  "url": "https://www.raiders.com/video/klint-kubiak-broncos-nfl-week-15-2026-season-x3717",
+  "title": "Klint Kubiak: ‘The focus is on ourselves, being detailed and enthusiastic’",
+  "date": "2026-12-16",
+  "duration": 439,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/raiders/s3crojuxmfsk7qvji7ts.jpg",
+  "kind": "first_practice",
+  "after_week": 14,
+  "coach": "Klint Kubiak",
+  "words": 1737,
+  "model": "claude-sonnet-5-5",
+  "headline": "Kubiak confirmed Spencer Burford and Jack Bech are in the concussion protocol. He also took Fernando Mendoza out last game, called it his own decision, and gave no further explanation.",
+  "summary": "Kubiak opened by saying guard Spencer Burford and receiver Jack Bech are in the protocol. He said the team has moved on from a rough loss and has three practice days before Sunday's game against Denver. He said several linemen can fill in if Burford can't play, and he did not name a replacement. He backed Jalen Nailor, saying Nailor will get his plays and is a player the team counts on. On Mendoza, he said it is about details and that he and the staff will coach everyone, not only him. He said Mendoza competed in a tough road environment in the first Denver game. He declined to explain why he pulled Mendoza for Aidan O'Connell last game, saying only that it was his decision. He praised O'Connell as a mature leader and a major asset to the offense. He declined to blame any single cause for the 30th-ranked defense, put it on coaches and players, and said the team has a chance this week to get Maxx Crosby less attention. He praised Nakobe Dean's leadership and was excited about the young defenders getting reps, but said winning comes before developing them. He called Denver the best in the league at winning close games.",
+  "injuries": [
+   {
+    "player": "Spencer Burford",
+    "status": "questionable",
+    "detail": "In the protocol. Kubiak gave no Sunday timeline, and said multiple players can fill in if he can't go.",
+    "player_id": "00-0037829"
+   },
+   {
+    "player": "Jack Bech",
+    "status": "questionable",
+    "detail": "In the protocol. No further detail or Sunday timeline was given.",
+    "player_id": "00-0040729"
+   }
+  ],
+  "signals": [
+   {
+    "player": "Fernando Mendoza",
+    "topic": "role",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "",
+    "note": "Kubiak pulled his young QB last game and refused to explain why, so the Mendoza/O'Connell split bears watching despite the starter's long-term outlook.",
+    "quote": "that was my decision. You know, I'll just leave it at that.",
+    "player_id": "00-0041562",
+    "t": 322,
+    "t_exact": true
+   },
+   {
+    "player": "Aidan O'Connell",
+    "topic": "role",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "O'Connell remains the primary backup to Mendoza and is valued as a leader.",
+    "note": "Strong praise for the backup who replaced Mendoza, though Kubiak framed him as a non-starter who aspires to play.",
+    "quote": "He's been a joy to coach.",
+    "player_id": "00-0038579",
+    "t": 397,
+    "t_exact": true
+   },
+   {
+    "player": "Jalen Nailor",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Nailor will keep getting opportunities and make plays going forward.",
+    "note": "Kubiak backed him despite inconsistent production, so his role looks safe.",
+    "quote": "he's going to get his plays",
+    "player_id": "00-0037291",
+    "t": 46,
+    "t_exact": true
+   },
+   {
+    "player": "Maxx Crosby",
+    "topic": "scheme",
+    "signal": "up",
+    "tone": "hedged",
+    "claim": "The defense will try to create opportunities for Crosby by drawing attention away from him this week.",
+    "note": "Kubiak sidestepped why it hasn't worked, but suggested a scheme push to free up the edge rusher against Denver.",
+    "quote": "we have a great opportunity this week to make that happen.",
+    "player_id": "",
+    "t": 157,
+    "t_exact": true
+   },
+   {
+    "player": "Nakobe Dean",
+    "topic": "other",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "",
+    "note": "He is a defensive leader and Kubiak lavished praise on him, which is relevant for IDP managers.",
+    "quote": "a thumb pointer instead of a finger pointer",
+    "player_id": "",
+    "t": 301,
+    "t_exact": true
+   },
+   {
+    "player": "Spencer Burford",
+    "topic": "injury",
+    "signal": "down",
+    "tone": "neutral",
+    "claim": "Burford is in the protocol and his availability for Sunday is uncertain.",
+    "note": "A missing starting guard could hurt the run game and pass protection.",
+    "quote": "are in the protocol",
+    "player_id": "00-0037829",
+    "t": 3,
+    "t_exact": true
+   },
+   {
+    "player": "Jack Bech",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "neutral",
+    "claim": "Bech is in the protocol and his availability for Sunday is uncertain.",
+    "note": "A protocol stay can threaten his availability for Sunday, which matters for receiver depth.",
+    "quote": "are in the protocol",
+    "player_id": "00-0040729",
+    "t": 3,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Defense",
+    "detail": "Asked about the 30th-ranked defense despite a big free-agency spend, Kubiak would not name one cause and said responsibility sits with coaches and players. He is optimistic about the three rookies with interceptions, saying the experience will pay off for the future."
+   },
+   {
+    "topic": "Offense",
+    "detail": "He credited cumulative reps for the recent improved rushing games. He said negative plays on first and second down create the third-and-long red-zone struggles, and that the issue is a mix of execution and game plan."
+   },
+   {
+    "topic": "Young players vs. winning",
+    "detail": "Kubiak said they always look to develop young players, but never at the expense of winning the game. He was asked whether a player named 'Dante' could get game reps in the final four weeks, but the name does not match the roster. Kubiak answered only that such players must earn it in practice."
+   },
+   {
+    "topic": "Home struggles and schedule",
+    "detail": "He gave no specific reason for the home struggles, only that the final two home games are chances to make count for the fans."
+   }
+  ],
+  "opponent": "Denver Broncos"
+ },
+ {
+  "id": "MIA:hc-jeff-hafley-dec-16-press-conference",
+  "team": "MIA",
+  "url": "https://www.miamidolphins.com/video/hc-jeff-hafley-dec-16-press-conference",
+  "title": "HC Jeff Hafley - Dec 16 | Press Conference",
+  "date": "2026-12-16",
+  "duration": 832,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/dolphins/kozv7zdlndgas854yhhv.jpg",
+  "kind": "first_practice",
+  "after_week": 14,
+  "coach": "Jeff Hafley",
+  "words": 3023,
+  "model": "claude-sonnet-5-5",
+  "headline": "RB Ollie Gordon will not practice Wednesday and is day to day, and QB Malik Willis (groin) will be decided by how he feels after practice. Austin Jackson is back.",
+  "summary": "Hafley opened by saying Ollie Gordon will not practice Wednesday and is day to day. A player the transcript renders as \"the leak\" had a good workout Sunday, and the team will handle him the same way and revisit it Thursday. Austin Jackson is back at practice after working through injuries, and Hafley thinks he has a chance to play. Malik Willis' groin will be judged on how he feels, his talks with the training staff, and whether he can play at a winning level, with more clarity expected after Wednesday's practice. His reps will stay the same as last week, and Hafley dismissed the 30-degree Lambeau weather as irrelevant. Hafley said he is hopeful an unnamed injured player returns this season. He praised the Packers' offense (Jordan Love, Golden, Watson, Josh Jacobs), says the defense must stop the run and the deep ball, and wants Chop Robinson to generate pressure. The defense has held up against the run despite losing three interior linemen (apparently Sieler, Phillips and Biggers) a month ago. Hafley said Jalen Tolbert's role has grown and the receivers had one of their best games Sunday. He also strongly praised rookies Kadyn Proctor and Jacob Rodriguez for all-rookie team consideration.",
+  "injuries": [
+   {
+    "player": "Ollie Gordon",
+    "status": "questionable",
+    "detail": "Will not practice Wednesday; Hafley called him day to day and said they will see how he feels.",
+    "player_id": ""
+   },
+   {
+    "player": "Austin Jackson",
+    "status": "returning",
+    "detail": "Back at practice Wednesday after working through injuries; Hafley thinks he has a chance to play.",
+    "player_id": "00-0036248"
+   },
+   {
+    "player": "Malik Willis",
+    "status": "questionable",
+    "detail": "Groin injury. Availability depends on how he feels and on talks with the training staff. More will be known after Wednesday's practice, and his reps will match last week's.",
+    "player_id": "00-0038128"
+   },
+   {
+    "player": "Zach Sieler",
+    "status": "out",
+    "detail": "Apparently one of three interior defenders hurt about a month ago (the transcript has \"sealer\"). No return timeline given.",
+    "player_id": ""
+   },
+   {
+    "player": "Jordan Phillips",
+    "status": "out",
+    "detail": "Apparently one of three interior defenders hurt about a month ago. No return timeline given.",
+    "player_id": ""
+   },
+   {
+    "player": "Zeek Biggers",
+    "status": "out",
+    "detail": "Apparently one of three interior defenders hurt about a month ago (the transcript has \"burgers\"). No return timeline given.",
+    "player_id": ""
+   },
+   {
+    "player": "Unnamed player",
+    "status": "unclear",
+    "detail": "Hafley is hopeful a player expected to be a key contributor returns this season, ideally soon. The transcript does not make clear who he meant.",
+    "player_id": ""
+   }
+  ],
+  "signals": [
+   {
+    "player": "Ollie Gordon",
+    "topic": "injury",
+    "signal": "down",
+    "tone": "hedged",
+    "claim": "Will not practice Wednesday; availability for Sunday is uncertain (day to day).",
+    "note": "A non-practice day with only a day-to-day label makes his Week 15 status a risk, so check Thursday's and Friday's reports.",
+    "quote": "He will not be able to practice today.",
+    "player_id": "",
+    "t": 9,
+    "t_exact": true
+   },
+   {
+    "player": "Malik Willis",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Willis' Sunday availability will be determined by how his groin feels after Wednesday's practice, with the same reps as last week.",
+    "note": "The QB's status is unresolved, so wait for post-practice news before setting lineups.",
+    "quote": "Malik has to physically be able to play.",
+    "player_id": "00-0038128",
+    "t": 93,
+    "t_exact": true
+   },
+   {
+    "player": "Austin Jackson",
+    "topic": "injury",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Jackson returns to practice Wednesday and has a chance to play Sunday.",
+    "note": "His return helps the offensive line; Caedan Wallace was not confirmed as a starter.",
+    "quote": "Austin will be back.",
+    "player_id": "00-0036248",
+    "t": 46,
+    "t_exact": true
+   },
+   {
+    "player": "Jalen Tolbert",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Tolbert's receiving role has grown and he will keep working on route details.",
+    "note": "A bigger role makes him a more viable WR option if the passing game keeps improving.",
+    "quote": "he's played a role and now his role got bigger.",
+    "player_id": "00-0037666",
+    "t": 715,
+    "t_exact": true
+   },
+   {
+    "player": "Chop Robinson",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Robinson will be relied on to create pass-rush pressure against Green Bay on Sunday.",
+    "note": "For IDP leagues, he is expected to be a key pass rusher this week.",
+    "quote": "we're going to need him to do that on Sunday.",
+    "player_id": "",
+    "t": 620,
+    "t_exact": true
+   },
+   {
+    "player": "Jacob Rodriguez",
+    "topic": "other",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Hafley thinks Rodriguez deserves rookie-of-the-year consideration and an all-rookie spot.",
+    "note": "He has produced consistently on a heavy snap load, which supports his IDP value.",
+    "quote": "Jacob for sure should be up for the rookie of the year.",
+    "player_id": "",
+    "t": 793,
+    "t_exact": true
+   },
+   {
+    "player": "Kadyn Proctor",
+    "topic": "other",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Proctor, a rookie, has held up well against top interior defensive linemen.",
+    "note": "He is a trusted starter on the line, and his play could help the offense.",
+    "quote": "And proctor should certainly be on every all rookie team.",
+    "player_id": "00-0041521",
+    "t": 820,
+    "t_exact": true
+   },
+   {
+    "player": "Kenneth Grant",
+    "topic": "role",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "Grant keeps taking on double teams and doing dirty work in the interior.",
+    "note": "His contributions don't show in the box score, so his IDP value is limited.",
+    "quote": "he is a guy that we've relied on to do that stuff.",
+    "player_id": "",
+    "t": 580,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Packers offense",
+    "detail": "Hafley praised Green Bay's play calling, Jordan Love, receivers Golden and Watson, and Josh Jacobs' return from injury. He said Miami must stop the run and the deep ball, and that the loss of Tucker hurts the Packers."
+   },
+   {
+    "topic": "Return to Lambeau",
+    "detail": "Hafley, a former Packers defensive coordinator, said he is grateful for his time there but that the game is about the players. He also dismissed the cold weather and the team's reported 16-game losing streak in sub-40 temperatures."
+   },
+   {
+    "topic": "Interior defensive line depth",
+    "detail": "Hafley said the defense has played the run well despite losing three interior linemen a month ago, and the young players are gaining experience that builds depth."
+   },
+   {
+    "topic": "Receivers",
+    "detail": "He said the receivers looked more confident and physical and blocked better in the run game, in one of the offense's better games."
+   },
+   {
+    "topic": "Former Packers on the roster",
+    "detail": "Hafley said players who recently came from Green Bay can help with signals and tendencies, but that it matters less this late in the season."
+   }
+  ],
+  "opponent": "Green Bay Packers"
+ },
+ {
+  "id": "MIN:kevin-oconnell-kirk-cousins-detroit-lions-week-15-2026",
+  "team": "MIN",
+  "url": "https://www.vikings.com/video/kevin-oconnell-kirk-cousins-detroit-lions-week-15-2026",
+  "title": "Kevin O’Connell on Preparing for Primetime Game vs. Lions, Protecting Kirk Cousins & Injury Updates",
+  "date": "2026-12-16",
+  "duration": 878,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/vikings/yw2eywbvfp2xaakfuotb.jpg",
+  "kind": "first_practice",
+  "after_week": 14,
+  "coach": "Kevin O'Connell",
+  "words": 3058,
+  "model": "claude-sonnet-5-5",
+  "headline": "T.J. Hockenson is sick and also left the last game with a chest injury, but O'Connell hopes he is back at practice Wednesday. Isaiah Rodgers and Myles Price return to practice with their Week 15 status tied to workload.",
+  "summary": "O'Connell opened by saying the players got a well-earned break and came back with energy for a Week 15 Sunday Night Football game against the Lions at home. Detroit beat Minnesota the first time and handed them their only division loss. His only injury news was that T.J. Hockenson has an illness and also left the last game with a chest injury. The team is hopeful he can practice tomorrow, and Isaiah Rodgers and Myles Price will both practice today, with their availability depending on how they handle the week's workload. Most of the session covered pass protection against Detroit's pressure. Aidan Hutchinson is out, but O'Connell praised interior rusher Liam McNeil and the Lions' designer pressures and sticky coverage. He said Kirk Cousins needs to get the ball out quickly, the offense needs to give him as many eligible receivers as it can, and protection is at a premium. He took 100% responsibility for the protection plan against the Patriots on Thursday, saying the turnovers and free runners hurt. He also explained that running on second-and-long is meant to get the offense back on track and avoid giving defenses two chances to play third down. On Blake Cashman's contract situation, he heaped praise on him and said the front office, led by Nolan, will handle contracts while he focuses the team on the task at hand.",
+  "injuries": [
+   {
+    "player": "T.J. Hockenson",
+    "status": "questionable",
+    "detail": "Dealing with an illness and also left the last game with a chest injury. The team hopes he can practice Wednesday.",
+    "player_id": "00-0035229"
+   },
+   {
+    "player": "Isaiah Rodgers",
+    "status": "limited",
+    "detail": "Will practice Wednesday. His availability for Sunday depends on how he handles the workload.",
+    "player_id": ""
+   },
+   {
+    "player": "Myles Price",
+    "status": "limited",
+    "detail": "Will practice Wednesday. His availability for Sunday depends on how he handles the workload.",
+    "player_id": "00-0040506"
+   }
+  ],
+  "signals": [
+   {
+    "player": "T.J. Hockenson",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Hockenson may return to practice Wednesday if he gets past the illness.",
+    "note": "An illness on top of a chest injury makes his Sunday night availability worth tracking through the practice reports.",
+    "quote": "see if we can get him back out there tomorrow",
+    "player_id": "00-0035229",
+    "t": 80,
+    "t_exact": true
+   },
+   {
+    "player": "Isaiah Rodgers",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Rodgers will practice Wednesday, and his Week 15 availability depends on how he handles the workload.",
+    "note": "His Sunday status is still open, so check the Thursday and Friday practice reports.",
+    "quote": "Isaiah Rogers and Myles Price will both practice today",
+    "player_id": "",
+    "t": 85,
+    "t_exact": true
+   },
+   {
+    "player": "Myles Price",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Price will practice Wednesday, and his Week 15 availability depends on how he handles the workload.",
+    "note": "His Sunday status is uncertain, which matters for anyone relying on him in a return or depth role.",
+    "quote": "Isaiah Rogers and Myles Price will both practice today",
+    "player_id": "00-0040506",
+    "t": 85,
+    "t_exact": true
+   },
+   {
+    "player": "Kirk Cousins",
+    "topic": "scheme",
+    "signal": "watch",
+    "tone": "neutral",
+    "claim": "The offense will aim to get the ball out of Cousins' hands quickly and give him as many eligible receivers as possible against Detroit's pressure.",
+    "note": "Expect a quick-game, protection-focused plan against Detroit, which could cap deep shots.",
+    "quote": "we got to give him as many eligibles as we can",
+    "player_id": "00-0029604",
+    "t": 181,
+    "t_exact": true
+   },
+   {
+    "player": "Blake Cashman",
+    "topic": "trade_or_roster",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "",
+    "note": "O'Connell praised Cashman, who is heading into a contract situation, but said contracts are handled by the front office and are hard to resolve in December.",
+    "quote": "he has had a phenomenal year",
+    "player_id": "",
+    "t": 385,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Lions pass rush",
+    "detail": "Hutchinson is out, but O'Connell praised Liam McNeil's interior disruption and the Lions' designer pressures and sticky coverage on third down. He says Minnesota's plan must win within the rhythm of the play."
+   },
+   {
+    "topic": "Protection issues vs. Patriots",
+    "detail": "O'Connell took 100% of the responsibility for the plan on Thursday. He cited free runners, protection breakdowns and two turnovers, and expects opponents to copy it, so he wants the issues cleaned up in a full week of practice."
+   },
+   {
+    "topic": "Second-and-long runs",
+    "detail": "Running on second-and-long is meant to get the offense back on track and avoid defenses playing third down twice. He also ties it to a focus on ball control, avoiding turnovers and keeping the defense off the field, while saying the offense still needs explosive plays."
+   },
+   {
+    "topic": "Contracts",
+    "detail": "O'Connell says an open-door policy means contract talk comes up, but the front office handles it. He wants players focused on the task at hand and hopes to retain as many players as possible. He added that the team is 10-win and in the thick of things with four games left."
+   }
+  ],
+  "opponent": "Detroit Lions"
+ },
+ {
+  "id": "NE:head-coach-mike-vrabel-12-16-this-will-be-a-huge-tackling-game-for-us",
+  "team": "NE",
+  "url": "https://www.patriots.com/video/head-coach-mike-vrabel-12-16-this-will-be-a-huge-tackling-game-for-us",
+  "title": "Head Coach Mike Vrabel 12/16: \"This will be a huge tackling game for us\"",
+  "date": "2026-12-16",
+  "duration": 821,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/patriots/vmeoyzg875tuzub5pxiu.jpg",
+  "kind": "first_practice",
+  "after_week": 14,
+  "coach": "Mike Vrabel",
+  "words": 2805,
+  "model": "claude-sonnet-5-5",
+  "headline": "TreVeyon Henderson was given the last return-to-play spot and could play Monday at Kansas City. A.J. Brown was passed over because he is about 1-2 games from being healthy, and Drake Maye will travel but not play.",
+  "summary": "Vrabel said the team had one return-to-play spot left. The choice was between A.J. Brown and TreVeyon Henderson, and the team went with Henderson after meeting with the doctors and trainers. Vrabel said Brown was probably only going to be healthy for 1-2 more games, so it came down to timing. On Henderson, he said anyone placed on return to play could potentially play Monday night, though that is not guaranteed. Drake Maye is a month into his injury and is improving, moving around better and still attending meetings. He will travel to Kansas City and be on the sidelines, and Vrabel pushed back on the idea that he is week to week. Kyle Williams was a healthy scratch last week, and Vrabel said all players prepare as starters before the active list is set. Vrabel called the Chiefs game a big tackling game because of their yards after the catch and perimeter blocking, and he praised Mahomes' pace, Kelce's savvy and Chris Jones. He also said the offense has not run the ball consistently enough because of blocking and penetration, and that Maye's pre-injury downfield passing led the league in yards per completion.",
+  "injuries": [
+   {
+    "player": "Drake Maye",
+    "status": "out",
+    "detail": "About a month into his injury and improving, moving around better and still in meetings. He will travel to Kansas City and be on the sidelines, but no return to play was suggested.",
+    "player_id": "00-0039851"
+   },
+   {
+    "player": "TreVeyon Henderson",
+    "status": "returning",
+    "detail": "Apparently given the last return-to-play spot. Vrabel said players on return to play could potentially play Monday night, but nothing is decided.",
+    "player_id": "00-0040734"
+   },
+   {
+    "player": "A.J. Brown",
+    "status": "unclear",
+    "detail": "Not given the return-to-play spot. Vrabel said he was probably only going to be healthy for 1-2 more games.",
+    "player_id": "00-0035676"
+   },
+   {
+    "player": "Dell Pettus",
+    "status": "unclear",
+    "detail": "Vrabel talked about Dell as no longer here because of roster numbers and return-to-play rules, and said he would love to see him back. His exact status is unclear from the captions.",
+    "player_id": ""
+   }
+  ],
+  "signals": [
+   {
+    "player": "TreVeyon Henderson",
+    "topic": "injury",
+    "signal": "up",
+    "tone": "hedged",
+    "claim": "Henderson was given the last return-to-play spot and could be available for Monday night's game at Kansas City.",
+    "note": "A possible Monday return puts Henderson back in the RB mix, but Vrabel gave no certainty.",
+    "quote": "everybody that gets on a return to play would potentially have a chance now",
+    "player_id": "00-0040734",
+    "t": 385,
+    "t_exact": true
+   },
+   {
+    "player": "A.J. Brown",
+    "topic": "injury",
+    "signal": "down",
+    "tone": "negative",
+    "claim": "Brown was passed over for the final return-to-play spot because he would only be healthy for about 1-2 more games this season.",
+    "note": "Brown is not expected back soon and may offer little or nothing the rest of the season.",
+    "quote": "it really was going to be about one game",
+    "player_id": "00-0035676",
+    "t": 62,
+    "t_exact": true
+   },
+   {
+    "player": "Drake Maye",
+    "topic": "injury",
+    "signal": "down",
+    "tone": "positive",
+    "claim": "Maye will travel to Kansas City and be on the sidelines, not play; he is improving but has no stated return date.",
+    "note": "The QB1 is not expected back for Monday's game, so New England's passing game stays capped.",
+    "quote": "Drake's going to travel and be on the sidelines.",
+    "player_id": "00-0039851",
+    "t": 151,
+    "t_exact": true
+   },
+   {
+    "player": "Kyle Williams",
+    "topic": "role",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Williams will prepare as a starter, but his game-day status will be decided at the end of the week; he was a healthy scratch last week.",
+    "note": "His role is uncertain and he could be inactive again, so he is not a safe fantasy option.",
+    "quote": "prepare as a starter and, you know, find ways to help us",
+    "player_id": "00-0040131",
+    "t": 588,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Chiefs defense and tackling",
+    "detail": "Vrabel said the Chiefs lead the league in yards after the catch and create explosives on short throws, so the Patriots must tackle well in space and set the edge. He called Mahomes' cadence and pace at the line challenging."
+   },
+   {
+    "topic": "Chiefs run game",
+    "detail": "He said the Chiefs' success starts with two good backs plus consistent blocking from the line and receivers."
+   },
+   {
+    "topic": "Patriots offense",
+    "detail": "He said New England has not run the ball consistently enough because of penetration and missed blocks. He said Maye's yards per completion led the NFL before the injury, and that yards after the catch depend on blocking on screens and the perimeter."
+   },
+   {
+    "topic": "Kansas City crowd noise",
+    "detail": "The offense is preparing for a silent count and loud environment, stressing poise, production and communication through Monday."
+   },
+   {
+    "topic": "Chiefs personnel",
+    "detail": "Vrabel praised Travis Kelce's savvy, suddenness and rapport with Mahomes. He also praised Spagnuolo's fundamentally sound, disguised pressures and Chris Jones' athleticism."
+   }
+  ],
+  "opponent": "Kansas City Chiefs (Monday night)"
+ },
+ {
+  "id": "NYG:coach-john-harbaugh-previews-week-15-vs-browns",
+  "team": "NYG",
+  "url": "https://www.giants.com/video/coach-john-harbaugh-previews-week-15-vs-browns",
+  "title": "Coach John Harbaugh previews Week 15 vs. Browns",
+  "date": "2026-12-16",
+  "duration": 585,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/giants/krk4gwuvnubjl4noyrbl.jpg",
+  "kind": "first_practice",
+  "after_week": 14,
+  "coach": "John Harbaugh",
+  "words": 2077,
+  "model": "claude-sonnet-5-5",
+  "headline": "Jevon Holland is expected to play Sunday after a full practice, Darnell Mooney didn't practice and Harbaugh wouldn't say more, and Bryan Hudson (high ankle sprain) is unlikely to return this week.",
+  "summary": "Harbaugh opened by confirming a kicker change: the team signed a kicker called \"Sal\" in the captions, who will kick Sunday, and Dominic will keep his roster spot but is not competing. He said the move came after Dominic's latest miss, his eighth missed field goal. Bryan Hudson has a high ankle sprain and will have a hard time returning this week. Jevon Holland practiced fully and Harbaugh expects him to play. Harbaugh declined to say anything on Darnell Mooney, who did not practice. He praised a player the captions call \"James\" (most likely Jameis Winston) as a model for handling a demotion, and said he's ready and the team is lucky to have him up for the game. Jaxson Dart is around the team a lot but is mostly rehabbing. Harbaugh called the team ready after two losses and said the noise around the team isn't an issue. For Cleveland he stressed the passing game's yards after the catch, quarterback extension plays and a strong run game. He said the Giants' offensive line has to block better against a very good Browns front.",
+  "injuries": [
+   {
+    "player": "Bryan Hudson",
+    "status": "out",
+    "detail": "High ankle sprain; Harbaugh said it will be tough for him to get back this week and they'll see after that.",
+    "player_id": "00-0039446"
+   },
+   {
+    "player": "Jevon Holland",
+    "status": "full",
+    "detail": "Practiced fully Wednesday; Harbaugh expects him to play Sunday.",
+    "player_id": ""
+   },
+   {
+    "player": "Darnell Mooney",
+    "status": "unclear",
+    "detail": "Did not practice Wednesday; Harbaugh said 'I don't know. We'll see' and wouldn't elaborate.",
+    "player_id": "00-0036309"
+   },
+   {
+    "player": "Jaxson Dart",
+    "status": "unclear",
+    "detail": "Doing a lot of rehab and not in every team meeting; his main job right now is rehab. No return timeline was given.",
+    "player_id": "00-0040691"
+   }
+  ],
+  "signals": [
+   {
+    "player": "Bryan Hudson",
+    "topic": "injury",
+    "signal": "down",
+    "tone": "negative",
+    "claim": "Will likely miss this week's game with a high ankle sprain.",
+    "note": "Unlikely to be available Sunday, and the longer-term timeline is open.",
+    "quote": "it'd be tough for him to get back this week",
+    "player_id": "00-0039446",
+    "t": 125,
+    "t_exact": true
+   },
+   {
+    "player": "Jevon Holland",
+    "topic": "injury",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Will play Sunday against the Browns.",
+    "note": "A full practice and Harbaugh's confidence point to him playing, which helps for IDP lineups.",
+    "quote": "He practiced fully today.",
+    "player_id": "",
+    "t": 192,
+    "t_exact": true
+   },
+   {
+    "player": "Darnell Mooney",
+    "topic": "injury",
+    "signal": "down",
+    "tone": "hedged",
+    "claim": "",
+    "note": "A missed Wednesday practice with no explanation makes his Sunday status uncertain, so check later injury reports.",
+    "quote": "I don't know. We'll see.",
+    "player_id": "00-0036309",
+    "t": 203,
+    "t_exact": true
+   },
+   {
+    "player": "Jameis Winston",
+    "topic": "depth_chart",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "Winston will be active and ready for Sunday's game.",
+    "note": "Harbaugh praised him after a demotion and said he is ready, so his role is worth watching, but no starter was named.",
+    "quote": "James has been kind of a model for how you handle adversity",
+    "player_id": "00-0031503",
+    "t": 230,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Kicker change",
+    "detail": "The Giants signed a kicker (\"Sal\" in the captions, who was with them in the offseason) after a workout, and he will kick Sunday. Dominic keeps his roster spot but is no longer in a competition. Harbaugh said the timing came after his latest miss, his eighth missed field goal."
+   },
+   {
+    "topic": "Browns offense",
+    "detail": "Cleveland's passing game relies on yards after the catch, quick throws and a quarterback who extends plays. Harbaugh said it works almost like an extension of their good running game, and that this combination is the biggest challenge for the Giants' defense."
+   },
+   {
+    "topic": "Offensive line",
+    "detail": "Harbaugh said the Giants have to block better after last week, and that they worked on specifics in practice and meetings. He called the Browns' front and defense very good, as they have been for years."
+   },
+   {
+    "topic": "Team mindset",
+    "detail": "Harbaugh said the team is ready after two losses and called outside narratives and noise irrelevant. They plan to go full speed every week."
+   },
+   {
+    "topic": "Jaxson Dart",
+    "detail": "Dart brings energy around the building and is fully committed to his rehab, but he is not in every meeting."
+   }
+  ],
+  "opponent": "Cleveland Browns"
+ },
+ {
+  "id": "NYJ:aaron-glenn-jets-press-conference-12-16-2026",
+  "team": "NYJ",
+  "url": "https://www.newyorkjets.com/video/aaron-glenn-jets-press-conference-12-16-2026",
+  "title": "Aaron Glenn Press Conference (12/16) | Week 15",
+  "date": "2026-12-16",
+  "duration": 682,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/jets/ituk0xk2bdfwq4lpuzdm.jpg",
+  "kind": "first_practice",
+  "after_week": 14,
+  "coach": "Aaron Glenn",
+  "words": 2612,
+  "model": "claude-sonnet-5-5",
+  "headline": "Jets get Max Mitchell and Tyler Baron back to open practice windows and expect Harrison Phillips to be fine; slot corner D'Angelo Ponds is trending up after Jarvis Brownlee was cut.",
+  "summary": "Glenn opened by saying he is happy with the injury picture ahead of Cardinals week. Max Mitchell and Tyler Baron are opening their practice windows, and Glenn is certain Harrison Phillips will be okay. He praised Arizona coach Mike LaFleur and warned about their returning rookie running back, their tight end and safety Budda Baker. The team leaves Friday to travel early. He said the team plays hard against good opponents and expects no drop-off after the loss to Denver. He listed improvements in pass defense, turnovers, run defense, the two-minute drill and third-down defense, crediting winning early downs, and said special teams are climbing back. He praised Azareye'h Thomas's growth in man coverage and press, and said D'Angelo Ponds took off once he was kept in the slot. He explained cutting Jarvis Brownlee as a consequence of Ponds earning playing time, which left Brownlee inactive.",
+  "injuries": [
+   {
+    "player": "Max Mitchell",
+    "status": "returning",
+    "detail": "Opening his practice window this week. Glenn said he will be out of today's practice.",
+    "player_id": "00-0038114"
+   },
+   {
+    "player": "Tyler Baron",
+    "status": "returning",
+    "detail": "Opening his practice window and out of today's practice. He is not on the provided roster.",
+    "player_id": ""
+   },
+   {
+    "player": "Omar Cooper Jr.",
+    "status": "limited",
+    "detail": "Glenn said 'Cooper' and another player ('Leno') are still in their practice window and will be monitored as the week goes on. The 'Cooper' identification is likely but not certain.",
+    "player_id": "00-0041511"
+   },
+   {
+    "player": "Harrison Phillips",
+    "status": "full",
+    "detail": "Glenn said he 'knows' Phillips will be okay and that 'we should be all good there.'",
+    "player_id": ""
+   },
+   {
+    "player": "Eddie Mitchell",
+    "status": "unclear",
+    "detail": "Glenn named him alongside Phillips as someone who will be fine. The name is not on the roster and the caption is likely garbled.",
+    "player_id": ""
+   }
+  ],
+  "signals": [
+   {
+    "player": "Azareye'h Thomas",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Will keep playing a lot of man coverage and press at corner, and continue to progress this season.",
+    "note": "Glenn trusts him in a heavy man-coverage role, which matters for IDP and opposing receivers' matchups.",
+    "quote": "he's a damn good player for us.",
+    "player_id": "",
+    "t": 426,
+    "t_exact": true
+   },
+   {
+    "player": "D'Angelo Ponds",
+    "topic": "depth_chart",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Ponds is the Jets' slot corner and will keep his playing time.",
+    "note": "He has earned regular snaps in the slot, which matters for IDP and opposing slot receivers.",
+    "quote": "he's going to be a really good player for us.",
+    "player_id": "",
+    "t": 636,
+    "t_exact": true
+   },
+   {
+    "player": "Jarvis Brownlee",
+    "topic": "trade_or_roster",
+    "signal": "down",
+    "tone": "neutral",
+    "claim": "Brownlee was cut because Ponds took playing time and he had become inactive.",
+    "note": "He is off the roster and has no fantasy value with the Jets.",
+    "quote": "he wasn't even being active",
+    "player_id": "",
+    "t": 673,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Opponent",
+    "detail": "Glenn respects Mike LaFleur's rebuild in Arizona. He flagged their returning rookie running back as a tough runner, their athletic tight end as a game-changer, and safety Budda Baker as a 'heat seeking missile'."
+   },
+   {
+    "topic": "Defense",
+    "detail": "He credits the improved third-down defense to winning first and second down against the run, which has forced one-dimensional offenses. He cited eight sacks and three interceptions over the last two weeks."
+   },
+   {
+    "topic": "Pass rush",
+    "detail": "Glenn praised an edge player, referred to as 'Barry' in the captions, who had a big game with six quarterback hits. The Jets set the edge with him and move him inside on passing downs. The name does not match the roster, so he is not tagged."
+   },
+   {
+    "topic": "Two-minute offense",
+    "detail": "Glenn says the two-minute operation has improved and the team is building toward ending halves with a field goal."
+   },
+   {
+    "topic": "Season outlook",
+    "detail": "Glenn expects no drop-off after the loss to Denver. He said the team will evaluate the season after the last four games and noted special teams dipped early but are recovering."
+   }
+  ],
+  "opponent": "Arizona Cardinals"
+ },
+ {
+  "id": "PIT:watch-mike-mccarthy-media-availability-dec-16",
+  "team": "PIT",
+  "url": "https://www.steelers.com/video/watch-mike-mccarthy-media-availability-dec-16",
+  "title": "WATCH: Mike McCarthy Media Availability (Dec. 16)",
+  "date": "2026-12-16",
+  "duration": 329,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/steelers/qrdohh2jfwpi1vtiwjmo.jpg",
+  "kind": "first_practice",
+  "after_week": 14,
+  "coach": "Mike McCarthy",
+  "words": 1153,
+  "model": "claude-sonnet-5-5",
+  "headline": "Steelers' run game needs more attempts and better blocking; OL Mason McCormick won't return this week, and Sebastian Joseph-Day is back and progressing.",
+  "summary": "McCarthy opened with injury updates. Mason McCormick is ahead of schedule and making good progress, but he will not be back this week and McCarthy would not give a timeline. Sebastian Joseph-Day looks good and is progressing, and McCarthy said it is great to have him back. On offense, McCarthy said the run game was not at its best against the last opponent. The run blocking needs to improve on fundamentals, and the team needs more rushing attempts, which depends on better situational offense. He described Baltimore as a scheme challenge. Their defense moves between base, nickel and a productive big nickel group, and he praised its versatility. He also praised the Ravens' quarterback (called 'Jacoby') as a tough fastball thrower who has been through many systems. McCarthy called this a physical rivalry and said the team watched a rivalry highlight tape. He framed the last four games as the fourth quarter of the season and stressed urgency and fundamentals. He noted the short, late-night turnaround after a Monday night road game and said players' body clocks won't normalize until Friday.",
+  "injuries": [
+   {
+    "player": "Mason McCormick",
+    "status": "unclear",
+    "detail": "Ahead of schedule and making really good progress, but won't return this week. McCarthy gave no exact timeline.",
+    "player_id": "00-0039358"
+   },
+   {
+    "player": "Sebastian Joseph-Day",
+    "status": "returning",
+    "detail": "Looks good and is progressing. McCarthy said it's great to have him back but gave no timeline.",
+    "player_id": ""
+   }
+  ],
+  "signals": [
+   {
+    "player": "Mason McCormick",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Will not return this week; progressing ahead of schedule with no firm timeline.",
+    "note": "The Steelers' interior line stays thinner this week, which matters for run-game efficiency, and he is not returning imminently.",
+    "quote": "he's definitely making really good progress, but I don't have the exact timeline",
+    "player_id": "00-0039358",
+    "t": 9,
+    "t_exact": true
+   },
+   {
+    "player": "Sebastian Joseph-Day",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "Is back and progressing, with no stated timeline for full workload.",
+    "note": "A returning run-stuffing defensive tackle could help against a Ravens rushing attack, though his workload is unclear.",
+    "quote": "it's great to have him back",
+    "player_id": "",
+    "t": 34,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Run game",
+    "detail": "McCarthy said last game was not the run-blocking unit's best outing. The fix is better fundamentals and more rushing attempts, which depends on improved situational offense, rather than just adding variety."
+   },
+   {
+    "topic": "Baltimore defense",
+    "detail": "The Ravens use base, nickel and a productive big nickel package. McCarthy called them a scheme challenge and praised their versatility."
+   },
+   {
+    "topic": "Baltimore offense",
+    "detail": "McCarthy praised the Ravens' quarterback (called 'Jacoby') as a veteran who can make every throw. He called him a fastball thrower who has played in many systems."
+   },
+   {
+    "topic": "Schedule and practice",
+    "detail": "After a Monday night road game and a very late return, Tuesday through early Thursday are handled carefully. McCarthy said body clocks won't be normal until Friday."
+   },
+   {
+    "topic": "Team mindset",
+    "detail": "McCarthy framed the final four games as the fourth quarter, with urgency on fundamentals. He praised the team's resiliency and its focus in December."
+   }
+  ],
+  "opponent": "Baltimore Ravens"
+ },
+ {
   "id": "SF:shanahan-morris-preview-chargers-talk-jerry-grays-impact-ji-ayir-browns-big-season-49ers",
   "team": "SF",
   "url": "https://www.49ers.com/video/shanahan-morris-preview-chargers-talk-jerry-grays-impact-ji-ayir-browns-big-season-49ers",
@@ -221,5 +1635,271 @@
    }
   ],
   "opponent": "Los Angeles Chargers"
+ },
+ {
+  "id": "TB:todd-bowles-talks-bucky-irving-saints-matchup-press-conference",
+  "team": "TB",
+  "url": "https://www.buccaneers.com/video/todd-bowles-talks-bucky-irving-saints-matchup-press-conference",
+  "title": "Todd Bowles Talks Bucky Irving, Saints Matchup | Press Conference",
+  "date": "2026-12-16",
+  "duration": 682,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/buccaneers/wfl9svswlbqwnccqi8ee.jpg",
+  "kind": "first_practice",
+  "after_week": 14,
+  "coach": "Todd Bowles",
+  "words": 2343,
+  "model": "claude-sonnet-5-5",
+  "headline": "Bucky Irving is uncertain for Sunday vs. the Saints: Bowles called it a sore ankle but an ongoing, fluid situation, and Sean Tucker is set to start if Irving can't play, with Josh Williams in the mix.",
+  "summary": "Most of the session was about Bucky Irving, who posted on social media after the Ravens game. Bowles confirmed a sore ankle but said little else, calling the situation ongoing and fluid, and he would not say whether Irving could play this week. Irving had an excused absence today, but Bowles said the point at which absences become unexcused has been discussed. He defended making Irving the bell cow, noting he has over 1,000 yards, and said other backs must be ready to play right now. Sean Tucker will be ready to go this week if Irving can't, Josh Williams has been coming on over the last two weeks, and the team is thinking about promoting a practice-squad back. Bowles said the offense would be tweaked to fit Tucker's strengths. On the injury report, Chris Godwin was full, while Alex Anzalone and Antoine Winfield did not practice. Bowles praised Baker Mayfield's sharp, focused game against the Ravens, and he admitted the team has to fix protection against twists and blitzes, which affects both the interior line and the backs. He also previewed the Saints' offense and defense.",
+  "injuries": [
+   {
+    "player": "Bucky Irving",
+    "status": "unclear",
+    "detail": "Bowles confirmed a sore ankle but said it's an ongoing, fluid situation. He excused Irving from practice today and would not say whether he could play Sunday.",
+    "player_id": "00-0039361"
+   },
+   {
+    "player": "Chris Godwin Jr.",
+    "status": "full",
+    "detail": "Full participant in Wednesday's practice.",
+    "player_id": "00-0033921"
+   },
+   {
+    "player": "Alex Anzalone",
+    "status": "unclear",
+    "detail": "Did not practice Wednesday; Bowles said 'we'll see' about Sunday.",
+    "player_id": ""
+   },
+   {
+    "player": "Antoine Winfield Jr.",
+    "status": "unclear",
+    "detail": "Did not practice Wednesday; Bowles said 'we'll see' about Sunday.",
+    "player_id": ""
+   }
+  ],
+  "signals": [
+   {
+    "player": "Bucky Irving",
+    "topic": "injury",
+    "signal": "down",
+    "tone": "hedged",
+    "claim": "Irving's availability for Sunday vs. the Saints is uncertain, and he may miss the game.",
+    "note": "Irving is a real risk to miss Week 15 given the ankle, the excused absence and the off-field situation, so have a fallback RB ready.",
+    "quote": "I don't know yet. Everything's fluid right now.",
+    "player_id": "00-0039361",
+    "t": 78,
+    "t_exact": true
+   },
+   {
+    "player": "Sean Tucker",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Tucker will start at RB against the Saints if Irving can't play.",
+    "note": "Tucker becomes a strong RB2 or flex option with a likely lead role if Irving is out.",
+    "quote": "he'll be up for us this week if Bucky's not able to go.",
+    "player_id": "00-0038951",
+    "t": 349,
+    "t_exact": true
+   },
+   {
+    "player": "Josh Williams",
+    "topic": "usage",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Williams will keep a role in the backfield, probably behind Tucker, if Irving is out.",
+    "note": "He is a handcuff-type stash who is gaining the staff's trust, though he is likely behind Tucker.",
+    "quote": "We trust Josh a great deal. He's been coming on the last two weeks",
+    "player_id": "00-0040429",
+    "t": 343,
+    "t_exact": true
+   },
+   {
+    "player": "Baker Mayfield",
+    "topic": "other",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Mayfield is playing sharper and healthier, and the passing game is trending up.",
+    "note": "His best game in a long time came against the Ravens, which supports starting him in a matchup against a Saints defense that scored a lot recently.",
+    "quote": "he's just settling in. He's probably feeling a little bit healthier",
+    "player_id": "00-0034855",
+    "t": 644,
+    "t_exact": true
+   },
+   {
+    "player": "Chris Godwin Jr.",
+    "topic": "injury",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Godwin was a full participant on Wednesday and is on track to play Sunday.",
+    "note": "A full practice is a good sign for his Week 15 availability.",
+    "quote": "Godwin was full today.",
+    "player_id": "00-0033921",
+    "t": 575,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Irving situation",
+    "detail": "Bowles repeatedly said the team supports Irving and that the statement stands. He said an unexcused-absence and fine timeline has been discussed but isn't set. He called the sideline blowup football-related and not a disciplinary matter."
+   },
+   {
+    "topic": "Pass protection",
+    "detail": "Baltimore sacked the Bucs six times, using blitzes and twists inside. Bowles said communication has to be sharper and the running backs need to pick up blitzers better."
+   },
+   {
+    "topic": "Saints scouting",
+    "detail": "Bowles called the Saints wide open on offense, praising Olave, Tyson and Delp coming back from injury, and a good running game with Etienne back. He said the defense is led by Grandison and Chase Young, and that Tristan Wirfs and Luke Goedeke will have their hands full. He also praised Spencer Rattler's arm and legs."
+   },
+   {
+    "topic": "Roster",
+    "detail": "Bowles said Craig Reynolds is a practice-squad RB who might be promoted if needed. Demonte Capehart was released and cleared waivers, and the team wants him back on the practice squad."
+   }
+  ],
+  "opponent": "New Orleans Saints"
+ },
+ {
+  "id": "TEN:robert-saleh-press-conference-tennessee-titans-x0234",
+  "team": "TEN",
+  "url": "https://www.tennesseetitans.com/video/robert-saleh-press-conference-tennessee-titans-x0234",
+  "title": "Robert Saleh Press Conference | Tennessee Titans",
+  "date": "2026-12-16",
+  "duration": 668,
+  "thumb": "https://static.clubs.nfl.com/image/upload/w_250,h_250,c_pad,q_auto,b_rgb:2196f3,f_jpg/titans/xjv5aal0tgwx0vvyuvr9.jpg",
+  "kind": "first_practice",
+  "after_week": 14,
+  "coach": "Robert Saleh",
+  "words": 2365,
+  "model": "claude-sonnet-5-5",
+  "headline": "Saleh calls Carnell Tate the clear Offensive Rookie of the Year and says Cam Ward's play has lifted the building. JC Latham (shoulder) is hopeful for Sunday vs. IND, and Peter Skoronski is being eased back.",
+  "summary": "Saleh opened with the injury and maintenance list: John Franklin-Myers had his usual Wednesday maintenance, Truman Jones still has a hamstring issue, JC Latham has a shoulder issue, and a \"Tony\" had ankle maintenance. The team is hopeful Latham can play Sunday, but it depends on how the week goes. Peter Skoronski made the trip and wants to play, so the team will test his conditioning this week while being careful with him. Fernando Carmona has been getting his legs back under him after a lot of injuries and is trending in the right direction. Saleh praised an unnamed lead back as the reason the team didn't trade him, citing vision, contact balance and a steady stream of explosive runs. He said Cam Ward's improvement gives the locker room hope, though the defense has struggled against top offenses. He called Carnell Tate the clear Offensive Rookie of the Year while stressing that Tate still has a lot to work on. On Indianapolis, he said the Colts offense is a much tougher challenge than in the first meeting. He pointed to Shane Steichen's play design, the young quarterback's legs and arm, and Jonathan Taylor's running. He also spent time defending how he picks defensive captains and said he is proud of how a player handled Sunday's scuffle.",
+  "injuries": [
+   {
+    "player": "JC Latham",
+    "status": "questionable",
+    "detail": "Shoulder issue. The team is hopeful he can play Sunday but will see how the week goes.",
+    "player_id": "00-0039731"
+   },
+   {
+    "player": "Truman Jones",
+    "status": "unclear",
+    "detail": "Still dealing with a hamstring injury. No game-status update was given.",
+    "player_id": ""
+   },
+   {
+    "player": "John Franklin-Myers",
+    "status": "limited",
+    "detail": "Described as normal Wednesday maintenance, with no real concern raised.",
+    "player_id": ""
+   },
+   {
+    "player": "Peter Skoronski",
+    "status": "returning",
+    "detail": "Made the trip and wants to play. The team will push him this week to check his conditioning but be judicious about his return.",
+    "player_id": "00-0039034"
+   },
+   {
+    "player": "Fernando Carmona",
+    "status": "returning",
+    "detail": "Back from multiple injuries and still regaining his legs and game shape, but trending in the right direction. Saleh said injury is not a factor in his playing time.",
+    "player_id": "00-0040881"
+   },
+   {
+    "player": "Tony Pollard",
+    "status": "unclear",
+    "detail": "Saleh said only \"Tony\" is on ankle maintenance. It is unclear whether he meant Pollard or Tony Adams.",
+    "player_id": "00-0035261"
+   }
+  ],
+  "signals": [
+   {
+    "player": "Carnell Tate",
+    "topic": "role",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "Tate remains the offense's top rookie producer and the Offensive Rookie of the Year frontrunner.",
+    "note": "The coach is fully behind Tate's production, which supports his continued high target share.",
+    "quote": "I think Carnell's hands down the NFL Offensive Rookie of the year",
+    "player_id": "00-0041438",
+    "t": 574,
+    "t_exact": true
+   },
+   {
+    "player": "Cam Ward",
+    "topic": "other",
+    "signal": "up",
+    "tone": "positive",
+    "claim": "",
+    "note": "Saleh credits Ward's recent jump with lifting the whole team and says he is confident and not discouraged.",
+    "quote": "it gives the entire building and all the players in the locker room hope",
+    "player_id": "00-0040676",
+    "t": 198,
+    "t_exact": true
+   },
+   {
+    "player": "JC Latham",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Latham may be available for Sunday's game but it depends on his shoulder this week.",
+    "note": "Offensive line availability affects the run game and pass protection.",
+    "quote": "We'll see how this week goes.",
+    "player_id": "00-0039731",
+    "t": 28,
+    "t_exact": true
+   },
+   {
+    "player": "Peter Skoronski",
+    "topic": "injury",
+    "signal": "watch",
+    "tone": "hedged",
+    "claim": "Skoronski could return to game action soon, but the team will manage his workload carefully.",
+    "note": "His return would help the offensive line, but expect a cautious ramp-up.",
+    "quote": "we're hopeful that he's in pretty good condition",
+    "player_id": "00-0039034",
+    "t": 75,
+    "t_exact": true
+   },
+   {
+    "player": "Fernando Carmona",
+    "topic": "depth_chart",
+    "signal": "watch",
+    "tone": "positive",
+    "claim": "Carmona is working his way back to game speed on the offensive line.",
+    "note": "A minor line-rotation detail that may affect blocking quality.",
+    "quote": "overall I think he's trending in the right direction",
+    "player_id": "00-0040881",
+    "t": 62,
+    "t_exact": true
+   }
+  ],
+  "topics": [
+   {
+    "topic": "Unnamed lead back",
+    "detail": "Saleh raved about a running back's vision, contact balance and explosive plays, after a 37-carry game last week, and said \"it's why we didn't trade him.\" He never named the player (likely Tony Pollard), so no signal is attributed."
+   },
+   {
+    "topic": "Roster addition",
+    "detail": "Demonte Capehart, a big, long, athletic defensive tackle, is a new addition. Saleh liked him in the draft process and is looking forward to seeing what he can do."
+   },
+   {
+    "topic": "Defense and leadership",
+    "detail": "No defensive captain was named last week. Saleh mentioned Solomon Thomas, Jacob Martin, Cody Barton and Cedric Gray as good candidates and said leadership is not the same as production. He said the defense has struggled against elite offenses."
+   },
+   {
+    "topic": "Opponent scouting",
+    "detail": "Saleh praised Indianapolis's offense under Shane Steichen. He highlighted the quarterback's explosive plays with his legs and arm, the quarterback run game, and Jonathan Taylor. He called it a much different challenge than the first meeting."
+   },
+   {
+    "topic": "JC's on-field incident",
+    "detail": "Saleh said he understood where the player was coming from after Sunday's scuffle. He was proud that the player kept his composure, avoided throwing a punch or being ejected, and returned to the huddle, and the offense scored on the drive."
+   },
+   {
+    "topic": "Jackson Slater",
+    "detail": "The question was garbled. Saleh said only that the player has been good and the team will keep working with him and decide next steps."
+   }
+  ],
+  "opponent": "Indianapolis Colts"
  }
 ]
