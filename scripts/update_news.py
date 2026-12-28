@@ -17,7 +17,7 @@ import requests
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "site" / "news.json"
-UA = {"User-Agent": "Mozilla/5.0 (GameDay_stats personal dashboard; +https://thegameday.zone/)"}
+UA = {"User-Agent": "Mozilla/5.0 (GameDay_stats personal dashboard; +https://nfl.thegameday.zone/)"}
 MAX = 20
 
 
