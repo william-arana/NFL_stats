@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>GameDay_stats</title>
+<script>
+/* Receives saved settings from the old address, thegameday.zone (see home/public/move.js). */
+(function () {
+  var to = "/";
+  try {
+    var d = JSON.parse(decodeURIComponent(location.hash.slice(1)));
+    if (/^\/(?!\/)/.test(d.to) && new URL(d.to, location.origin).origin === location.origin) to = d.to;
+    if (new URL(document.referrer).origin === "https://thegameday.zone") {
+      Object.keys(d.s).forEach(function (k) {
+        if (/^(nfls-|nflv-|newsFilter$)/.test(k) && k !== "nfls-askcode" && typeof d.s[k] === "string" && localStorage.getItem(k) === null) localStorage.setItem(k, d.s[k]);
+      });
+    }
+  } catch (e) { /* nothing to carry over */ }
+  location.replace(to);
+})();
+</script>
+</head>
+<body><p>Opening <a href="/">GameDay_stats NFL</a>…</p></body>
+</html>
