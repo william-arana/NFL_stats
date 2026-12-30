@@ -10,6 +10,7 @@ const OWN = new Set(["/", "/move.js", "/favicon.ico", "/icons/favicon-32.png", "
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.hostname.startsWith("www.")) return Response.redirect(`https://${url.hostname.slice(4)}${url.pathname}${url.search}`, 301);
     if (OWN.has(url.pathname)) return env.ASSETS.fetch(request);
     if (/^\/[a-z-]+\.html$/.test(url.pathname) && request.method === "GET") return new Response(forward(url.pathname === "/index.html" ? "/" : url.pathname), { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-cache" } });
     return Response.redirect(NFL + url.pathname + url.search, 301);
